@@ -22829,6 +22829,7 @@
 ./poc/auth/keyring_2.yaml
 ./poc/auth/keyring_3.yaml
 ./poc/auth/keyring_4.yaml
+./poc/auth/keyrock.yaml
 ./poc/auth/keys-js.yaml
 ./poc/auth/keys-js_1.yaml
 ./poc/auth/keys-js_2.yaml
@@ -497805,6 +497806,7 @@
 ./poc/microsoft/csz-cms-sqli.yaml
 ./poc/microsoft/csz-cms-sqli_1.yaml
 ./poc/microsoft/csz-cms-sqli_2.yaml
+./poc/microsoft/cszcms.yaml
 ./poc/microsoft/ctcms-detect.yaml
 ./poc/microsoft/ctcms-detect_1.yaml
 ./poc/microsoft/cubewp-forms-adba285f4b9d23e87711c98d2c951234.yaml
@@ -571649,6 +571651,7 @@
 ./poc/other/axis-happyaxis_2.yaml
 ./poc/other/axis-happyaxis_3.yaml
 ./poc/other/axis-happyaxis_4.yaml
+./poc/other/axis.yaml
 ./poc/other/axis2.yaml
 ./poc/other/axis2_1.yaml
 ./poc/other/axis2_2.yaml
@@ -582089,6 +582092,7 @@
 ./poc/other/bt-control-pane.yaml
 ./poc/other/bt-control-pane_1.yaml
 ./poc/other/bt-control-pane_3.yaml
+./poc/other/btcpayserver.yaml
 ./poc/other/bu-section-editing-4d4c7e2eba29ed2734c69a2e3479162c.yaml
 ./poc/other/bu-section-editing-4d4c7e2eba29ed2734c69a2e3479162c_1.yaml
 ./poc/other/bu-section-editing-4d4c7e2eba29ed2734c69a2e3479162c_2.yaml
@@ -604298,6 +604302,7 @@
 ./poc/other/dapr_dashboard_1.yaml
 ./poc/other/dapr_dashboard_2.yaml
 ./poc/other/dapr_dashboard_3.yaml
+./poc/other/daptin.yaml
 ./poc/other/dar-8000-10_firmware.yaml
 ./poc/other/dar-8000-10_firmware_1.yaml
 ./poc/other/dar-8000-10_firmware_2.yaml
@@ -658593,6 +658598,7 @@
 ./poc/other/kredeum-nfts.yaml
 ./poc/other/kredeum_nfts-3eb74ac2-ac5d-477b-8142-3e42953f859b.yaml
 ./poc/other/kriya-59b949ef-6ab2-4381-abf9-aa0c72b654c3.yaml
+./poc/other/kroki.yaml
 ./poc/other/krowd-7c33f0c193d388a916d8e76a9c980e87.yaml
 ./poc/other/krowd-7c33f0c193d388a916d8e76a9c980e87_1.yaml
 ./poc/other/krowd-7c33f0c193d388a916d8e76a9c980e87_2.yaml
@@ -668258,6 +668264,7 @@
 ./poc/other/mapplic_3.yaml
 ./poc/other/mapplic_4.yaml
 ./poc/other/mapplic_lite-a19e1713-1a64-46dc-8b30-b53045b2e01d.yaml
+./poc/other/mappress.yaml
 ./poc/other/mapproxy-file-read.yaml
 ./poc/other/mapproxy-file-read_1.yaml
 ./poc/other/mapproxy-file-read_2.yaml
@@ -683726,6 +683733,7 @@
 ./poc/other/nuxeo-platform-panel_3_2.yaml
 ./poc/other/nuxeo-platform-panel_3_3.yaml
 ./poc/other/nuxeo-platform-panel_5.yaml
+./poc/other/nuxeo.yaml
 ./poc/other/nuxt.yaml
 ./poc/other/nuxt_fs.yaml
 ./poc/other/nuxt_fs_1.yaml
@@ -691682,6 +691690,7 @@
 ./poc/other/phoenix-media-rename_2.yaml
 ./poc/other/phoenix-media-rename_3.yaml
 ./poc/other/phoenix-media-rename_4.yaml
+./poc/other/phoenix.yaml
 ./poc/other/phoenix_media_rename-c9032d18-203b-42d5-93d3-2d18c49a00e1.yaml
 ./poc/other/phoenix_media_rename-d75d0f16-015b-49cd-a0d1-41e007fc7398.yaml
 ./poc/other/phonenumber.yaml
