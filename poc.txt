@@ -2746,6 +2746,7 @@
 ./poc/apache/apache-rocketmq-broker-unauth_3_3.yaml
 ./poc/apache/apache-rocketmq-broker-unauth_4.yaml
 ./poc/apache/apache-rocketmq-broker-unauth_5.yaml
+./poc/apache/apache-roller-xmlrpc-extensions.yaml
 ./poc/apache/apache-server-info-disclosure.yaml
 ./poc/apache/apache-server-info-disclosure_.yaml
 ./poc/apache/apache-server-info-disclosure_2.yaml
@@ -14038,6 +14039,7 @@
 ./poc/auth/bonita-default-login_2.yaml
 ./poc/auth/bonita-default-login_3.yaml
 ./poc/auth/bonita-default-login_4.yaml
+./poc/auth/bookstack-default-login.yaml
 ./poc/auth/boundary-api-anonymous-auth-methods.yaml
 ./poc/auth/braintree-access-token-771.yaml
 ./poc/auth/braintree-access-token-772.yaml
@@ -27464,6 +27466,7 @@
 ./poc/auth/openwrt-login_7.yaml
 ./poc/auth/openwrt-login_8.yaml
 ./poc/auth/openwrt-login_9.yaml
+./poc/auth/optuna-dashboard-unauth.yaml
 ./poc/auth/oracle-bi-default-credentials.yaml
 ./poc/auth/oracle-bi-default-credentials_1.yaml
 ./poc/auth/oracle-bi-default-credentials_2.yaml
@@ -29657,6 +29660,7 @@
 ./poc/auth/routeros-login_6.yaml
 ./poc/auth/routeros-login_7.yaml
 ./poc/auth/routeros-login_8.yaml
+./poc/auth/rqlite-unauth.yaml
 ./poc/auth/rsa-authmgr.yaml
 ./poc/auth/rseenet-default-login-9913.yaml
 ./poc/auth/rseenet-default-login-9913_1.yaml
@@ -30166,6 +30170,7 @@
 ./poc/auth/schneider-link150-login_2.yaml
 ./poc/auth/schneider-link150-login_3.yaml
 ./poc/auth/schneider-pm8000-default-login.yaml
+./poc/auth/scrapyd-unauth.yaml
 ./poc/auth/script-compressor-2d6719bd3fa64e0bb1ab17add5c82d6e.yaml
 ./poc/auth/script-compressor-2d6719bd3fa64e0bb1ab17add5c82d6e_1.yaml
 ./poc/auth/script-compressor-2d6719bd3fa64e0bb1ab17add5c82d6e_2.yaml
@@ -32916,6 +32921,7 @@
 ./poc/auth/tg8-pre-auth-rce.yaml
 ./poc/auth/tg8preauthrce-220331-222435.yaml
 ./poc/auth/tg8preauthrce-220331-222435_3.yaml
+./poc/auth/thehive-default-login.yaml
 ./poc/auth/theme-my-login-30153aa5a56c5e3aeca98d0e663457f2.yaml
 ./poc/auth/theme-my-login-30153aa5a56c5e3aeca98d0e663457f2_1.yaml
 ./poc/auth/theme-my-login-30153aa5a56c5e3aeca98d0e663457f2_2.yaml
@@ -49424,6 +49430,7 @@
 ./poc/config/travis-config_1_2.yaml
 ./poc/config/trueconf-bdu-2025-10116.yaml
 ./poc/config/trueconf-server-panel.yaml
+./poc/config/trueconf_server.yaml
 ./poc/config/truffle-config-exposure.yaml
 ./poc/config/truffle-config-exposure_2.yaml
 ./poc/config/truffle-config-exposure_3.yaml
@@ -211185,6 +211192,7 @@
 ./poc/cve/CVE-2022-4776_1_1.yaml
 ./poc/cve/CVE-2022-4776_1_2.yaml
 ./poc/cve/CVE-2022-4776_1_3.yaml
+./poc/cve/CVE-2022-4776_2.yaml
 ./poc/cve/CVE-2022-4776_2_1.yaml
 ./poc/cve/CVE-2022-4776_3.yaml
 ./poc/cve/CVE-2022-4776_3_1.yaml
@@ -211368,6 +211376,7 @@
 ./poc/cve/CVE-2022-4788_1_1.yaml
 ./poc/cve/CVE-2022-4788_1_2.yaml
 ./poc/cve/CVE-2022-4788_1_3.yaml
+./poc/cve/CVE-2022-4788_2.yaml
 ./poc/cve/CVE-2022-4788_2_1.yaml
 ./poc/cve/CVE-2022-4788_3.yaml
 ./poc/cve/CVE-2022-4788_3_1.yaml
@@ -211409,6 +211418,7 @@
 ./poc/cve/CVE-2022-4791_1.yaml
 ./poc/cve/CVE-2022-4791_1_1.yaml
 ./poc/cve/CVE-2022-4791_1_3.yaml
+./poc/cve/CVE-2022-4791_2.yaml
 ./poc/cve/CVE-2022-4791_2_1.yaml
 ./poc/cve/CVE-2022-4791_4.yaml
 ./poc/cve/CVE-2022-4792-17947cb642b2d6a43c6471652a2eb5d3.yaml
@@ -211419,6 +211429,7 @@
 ./poc/cve/CVE-2022-4792_1.yaml
 ./poc/cve/CVE-2022-4792_1_1.yaml
 ./poc/cve/CVE-2022-4792_1_2.yaml
+./poc/cve/CVE-2022-4792_2.yaml
 ./poc/cve/CVE-2022-4792_2_1.yaml
 ./poc/cve/CVE-2022-4792_3.yaml
 ./poc/cve/CVE-2022-4792_3_2.yaml
@@ -211433,6 +211444,7 @@
 ./poc/cve/CVE-2022-4793_1.yaml
 ./poc/cve/CVE-2022-4793_1_1.yaml
 ./poc/cve/CVE-2022-4793_1_2.yaml
+./poc/cve/CVE-2022-4793_2.yaml
 ./poc/cve/CVE-2022-4793_3.yaml
 ./poc/cve/CVE-2022-4794-7ccac30d152c6153e53bd05b628d3abc.yaml
 ./poc/cve/CVE-2022-4794-7ccac30d152c6153e53bd05b628d3abc_1.yaml
@@ -211603,6 +211615,7 @@
 ./poc/cve/CVE-2022-4824_1_1.yaml
 ./poc/cve/CVE-2022-4824_1_2.yaml
 ./poc/cve/CVE-2022-4824_1_3.yaml
+./poc/cve/CVE-2022-4824_2.yaml
 ./poc/cve/CVE-2022-4824_2_1.yaml
 ./poc/cve/CVE-2022-4824_3.yaml
 ./poc/cve/CVE-2022-4824_3_1.yaml
@@ -211659,6 +211672,7 @@
 ./poc/cve/CVE-2022-4828_1.yaml
 ./poc/cve/CVE-2022-4828_1_1.yaml
 ./poc/cve/CVE-2022-4828_1_3.yaml
+./poc/cve/CVE-2022-4828_2.yaml
 ./poc/cve/CVE-2022-4828_4.yaml
 ./poc/cve/CVE-2022-4829-a64179b560837030acc65bd579581a0f.yaml
 ./poc/cve/CVE-2022-4829-a64179b560837030acc65bd579581a0f_1.yaml
@@ -211740,6 +211754,7 @@
 ./poc/cve/CVE-2022-4833_1_1.yaml
 ./poc/cve/CVE-2022-4833_1_2.yaml
 ./poc/cve/CVE-2022-4833_1_3.yaml
+./poc/cve/CVE-2022-4833_2.yaml
 ./poc/cve/CVE-2022-4833_3.yaml
 ./poc/cve/CVE-2022-4833_4.yaml
 ./poc/cve/CVE-2022-4834-1488d0665914f401d63ab70feef47a9d.yaml
@@ -211931,6 +211946,7 @@
 ./poc/cve/CVE-2022-4932_1_1.yaml
 ./poc/cve/CVE-2022-4932_1_2.yaml
 ./poc/cve/CVE-2022-4932_1_3.yaml
+./poc/cve/CVE-2022-4932_2.yaml
 ./poc/cve/CVE-2022-4932_2_1.yaml
 ./poc/cve/CVE-2022-4932_3.yaml
 ./poc/cve/CVE-2022-4932_3_1.yaml
@@ -211978,6 +211994,7 @@
 ./poc/cve/CVE-2022-4937_1_1.yaml
 ./poc/cve/CVE-2022-4937_1_2.yaml
 ./poc/cve/CVE-2022-4937_1_3.yaml
+./poc/cve/CVE-2022-4937_2.yaml
 ./poc/cve/CVE-2022-4937_2_1.yaml
 ./poc/cve/CVE-2022-4937_3.yaml
 ./poc/cve/CVE-2022-4938-3c741516cedf768d6e83366e2c255923.yaml
@@ -212041,6 +212058,7 @@
 ./poc/cve/CVE-2022-4943_1_1.yaml
 ./poc/cve/CVE-2022-4943_1_2.yaml
 ./poc/cve/CVE-2022-4943_1_3.yaml
+./poc/cve/CVE-2022-4943_2.yaml
 ./poc/cve/CVE-2022-4943_2_1.yaml
 ./poc/cve/CVE-2022-4943_3.yaml
 ./poc/cve/CVE-2022-4943_3_1.yaml
@@ -212056,6 +212074,7 @@
 ./poc/cve/CVE-2022-4946_1_1.yaml
 ./poc/cve/CVE-2022-4946_1_2.yaml
 ./poc/cve/CVE-2022-4946_1_3.yaml
+./poc/cve/CVE-2022-4946_2.yaml
 ./poc/cve/CVE-2022-4946_4.yaml
 ./poc/cve/CVE-2022-4948-19dffd061b39e085620a99c4ff56abeb.yaml
 ./poc/cve/CVE-2022-4948-19dffd061b39e085620a99c4ff56abeb_1.yaml
@@ -214047,6 +214066,7 @@
 ./poc/cve/CVE-2023-0059_1_1.yaml
 ./poc/cve/CVE-2023-0059_1_2.yaml
 ./poc/cve/CVE-2023-0059_1_3.yaml
+./poc/cve/CVE-2023-0059_2.yaml
 ./poc/cve/CVE-2023-0059_3.yaml
 ./poc/cve/CVE-2023-0059_4.yaml
 ./poc/cve/CVE-2023-0060-b63e2b821f3583d2b52347eca7d5bba4.yaml
@@ -214069,6 +214089,7 @@
 ./poc/cve/CVE-2023-0061_1.yaml
 ./poc/cve/CVE-2023-0061_1_1.yaml
 ./poc/cve/CVE-2023-0061_1_2.yaml
+./poc/cve/CVE-2023-0061_2.yaml
 ./poc/cve/CVE-2023-0061_2_1.yaml
 ./poc/cve/CVE-2023-0061_3.yaml
 ./poc/cve/CVE-2023-0062-b68736439cecba60c1b3dd01a788b2c5.yaml
@@ -214081,6 +214102,7 @@
 ./poc/cve/CVE-2023-0062_1_1.yaml
 ./poc/cve/CVE-2023-0062_1_2.yaml
 ./poc/cve/CVE-2023-0062_1_3.yaml
+./poc/cve/CVE-2023-0062_2.yaml
 ./poc/cve/CVE-2023-0062_3.yaml
 ./poc/cve/CVE-2023-0062_3_2.yaml
 ./poc/cve/CVE-2023-0062_3_3.yaml
@@ -214109,6 +214131,7 @@
 ./poc/cve/CVE-2023-0064_1.yaml
 ./poc/cve/CVE-2023-0064_1_1.yaml
 ./poc/cve/CVE-2023-0064_1_3.yaml
+./poc/cve/CVE-2023-0064_2.yaml
 ./poc/cve/CVE-2023-0064_2_1.yaml
 ./poc/cve/CVE-2023-0065-b475db76f11c4260b23d8bd3535b6728.yaml
 ./poc/cve/CVE-2023-0065-b475db76f11c4260b23d8bd3535b6728_1.yaml
@@ -214150,6 +214173,7 @@
 ./poc/cve/CVE-2023-0067_1_1.yaml
 ./poc/cve/CVE-2023-0067_1_2.yaml
 ./poc/cve/CVE-2023-0067_1_3.yaml
+./poc/cve/CVE-2023-0067_2.yaml
 ./poc/cve/CVE-2023-0067_2_1.yaml
 ./poc/cve/CVE-2023-0067_3.yaml
 ./poc/cve/CVE-2023-0067_3_1.yaml
@@ -214191,6 +214215,7 @@
 ./poc/cve/CVE-2023-0070_1_1.yaml
 ./poc/cve/CVE-2023-0070_1_2.yaml
 ./poc/cve/CVE-2023-0070_1_3.yaml
+./poc/cve/CVE-2023-0070_2.yaml
 ./poc/cve/CVE-2023-0070_3.yaml
 ./poc/cve/CVE-2023-0070_3_1.yaml
 ./poc/cve/CVE-2023-0070_3_2.yaml
@@ -214271,6 +214296,7 @@
 ./poc/cve/CVE-2023-0076_1.yaml
 ./poc/cve/CVE-2023-0076_1_1.yaml
 ./poc/cve/CVE-2023-0076_1_3.yaml
+./poc/cve/CVE-2023-0076_2.yaml
 ./poc/cve/CVE-2023-0076_2_1.yaml
 ./poc/cve/CVE-2023-0076_3.yaml
 ./poc/cve/CVE-2023-0076_3_1.yaml
@@ -214301,6 +214327,7 @@
 ./poc/cve/CVE-2023-0079_1.yaml
 ./poc/cve/CVE-2023-0079_1_2.yaml
 ./poc/cve/CVE-2023-0079_1_3.yaml
+./poc/cve/CVE-2023-0079_2.yaml
 ./poc/cve/CVE-2023-0079_2_1.yaml
 ./poc/cve/CVE-2023-0079_3.yaml
 ./poc/cve/CVE-2023-0079_3_1.yaml
@@ -214316,6 +214343,7 @@
 ./poc/cve/CVE-2023-0080_1_1.yaml
 ./poc/cve/CVE-2023-0080_1_2.yaml
 ./poc/cve/CVE-2023-0080_1_3.yaml
+./poc/cve/CVE-2023-0080_2.yaml
 ./poc/cve/CVE-2023-0080_3.yaml
 ./poc/cve/CVE-2023-0080_4.yaml
 ./poc/cve/CVE-2023-0081-f1b02555e2ee1c49175456c4c4003991.yaml
@@ -214338,6 +214366,7 @@
 ./poc/cve/CVE-2023-0082_1_1.yaml
 ./poc/cve/CVE-2023-0082_1_2.yaml
 ./poc/cve/CVE-2023-0082_1_3.yaml
+./poc/cve/CVE-2023-0082_2.yaml
 ./poc/cve/CVE-2023-0082_3.yaml
 ./poc/cve/CVE-2023-0082_3_1.yaml
 ./poc/cve/CVE-2023-0082_3_2.yaml
@@ -214439,6 +214468,7 @@
 ./poc/cve/CVE-2023-0095_1.yaml
 ./poc/cve/CVE-2023-0095_1_1.yaml
 ./poc/cve/CVE-2023-0095_1_2.yaml
+./poc/cve/CVE-2023-0095_2.yaml
 ./poc/cve/CVE-2023-0095_2_1.yaml
 ./poc/cve/CVE-2023-0095_3.yaml
 ./poc/cve/CVE-2023-0096-2d2a5aa204acab8da0c01cd8dba3ba21.yaml
@@ -214571,6 +214601,7 @@
 ./poc/cve/CVE-2023-0146_1.yaml
 ./poc/cve/CVE-2023-0146_1_2.yaml
 ./poc/cve/CVE-2023-0146_1_3.yaml
+./poc/cve/CVE-2023-0146_2.yaml
 ./poc/cve/CVE-2023-0146_3.yaml
 ./poc/cve/CVE-2023-0146_4.yaml
 ./poc/cve/CVE-2023-0147-fc0a481a8673acc3406513ba62e94384.yaml
@@ -214582,6 +214613,7 @@
 ./poc/cve/CVE-2023-0147_1.yaml
 ./poc/cve/CVE-2023-0147_1_1.yaml
 ./poc/cve/CVE-2023-0147_1_3.yaml
+./poc/cve/CVE-2023-0147_2.yaml
 ./poc/cve/CVE-2023-0147_3.yaml
 ./poc/cve/CVE-2023-0147_3_1.yaml
 ./poc/cve/CVE-2023-0147_3_2.yaml
@@ -214675,6 +214707,7 @@
 ./poc/cve/CVE-2023-0153_1_1.yaml
 ./poc/cve/CVE-2023-0153_1_2.yaml
 ./poc/cve/CVE-2023-0153_1_3.yaml
+./poc/cve/CVE-2023-0153_2.yaml
 ./poc/cve/CVE-2023-0153_2_1.yaml
 ./poc/cve/CVE-2023-0153_4.yaml
 ./poc/cve/CVE-2023-0154-cf2830b7e06400b24adfe79c8a99ea9f.yaml
@@ -214750,6 +214783,7 @@
 ./poc/cve/CVE-2023-0162_1.yaml
 ./poc/cve/CVE-2023-0162_1_1.yaml
 ./poc/cve/CVE-2023-0162_1_3.yaml
+./poc/cve/CVE-2023-0162_2.yaml
 ./poc/cve/CVE-2023-0162_2_1.yaml
 ./poc/cve/CVE-2023-0162_3.yaml
 ./poc/cve/CVE-2023-0165-6b3583e7d6cf2b3272e892d2067f54ee.yaml
@@ -214835,6 +214869,7 @@
 ./poc/cve/CVE-2023-0170_1.yaml
 ./poc/cve/CVE-2023-0170_1_1.yaml
 ./poc/cve/CVE-2023-0170_1_3.yaml
+./poc/cve/CVE-2023-0170_2.yaml
 ./poc/cve/CVE-2023-0170_3.yaml
 ./poc/cve/CVE-2023-0171-10935b220278494911c090ea023bce76.yaml
 ./poc/cve/CVE-2023-0171-10935b220278494911c090ea023bce76_1.yaml
@@ -214863,6 +214898,7 @@
 ./poc/cve/CVE-2023-0172_1_1.yaml
 ./poc/cve/CVE-2023-0172_1_2.yaml
 ./poc/cve/CVE-2023-0172_1_3.yaml
+./poc/cve/CVE-2023-0172_2.yaml
 ./poc/cve/CVE-2023-0172_2_1.yaml
 ./poc/cve/CVE-2023-0172_3.yaml
 ./poc/cve/CVE-2023-0173-6468e47966ebb748e3dcfa362ee52d37.yaml
@@ -214888,6 +214924,7 @@
 ./poc/cve/CVE-2023-0174_1_1.yaml
 ./poc/cve/CVE-2023-0174_1_2.yaml
 ./poc/cve/CVE-2023-0174_1_3.yaml
+./poc/cve/CVE-2023-0174_2.yaml
 ./poc/cve/CVE-2023-0174_2_1.yaml
 ./poc/cve/CVE-2023-0174_3.yaml
 ./poc/cve/CVE-2023-0174_3_1.yaml
@@ -215024,6 +215061,7 @@
 ./poc/cve/CVE-2023-0231_1_1.yaml
 ./poc/cve/CVE-2023-0231_1_2.yaml
 ./poc/cve/CVE-2023-0231_1_3.yaml
+./poc/cve/CVE-2023-0231_2.yaml
 ./poc/cve/CVE-2023-0231_2_1.yaml
 ./poc/cve/CVE-2023-0231_3.yaml
 ./poc/cve/CVE-2023-0231_3_2.yaml
@@ -215247,6 +215285,7 @@
 ./poc/cve/CVE-2023-0267_1_1.yaml
 ./poc/cve/CVE-2023-0267_1_2.yaml
 ./poc/cve/CVE-2023-0267_1_3.yaml
+./poc/cve/CVE-2023-0267_2.yaml
 ./poc/cve/CVE-2023-0267_3.yaml
 ./poc/cve/CVE-2023-0267_3_1.yaml
 ./poc/cve/CVE-2023-0267_3_2.yaml
@@ -215326,6 +215365,7 @@
 ./poc/cve/CVE-2023-0273_1_1.yaml
 ./poc/cve/CVE-2023-0273_1_2.yaml
 ./poc/cve/CVE-2023-0273_1_3.yaml
+./poc/cve/CVE-2023-0273_2.yaml
 ./poc/cve/CVE-2023-0273_2_1.yaml
 ./poc/cve/CVE-2023-0273_4.yaml
 ./poc/cve/CVE-2023-0274-eb1733929c5e028b42a846db2412827f.yaml
@@ -215337,6 +215377,7 @@
 ./poc/cve/CVE-2023-0274_1.yaml
 ./poc/cve/CVE-2023-0274_1_1.yaml
 ./poc/cve/CVE-2023-0274_1_2.yaml
+./poc/cve/CVE-2023-0274_2.yaml
 ./poc/cve/CVE-2023-0274_2_1.yaml
 ./poc/cve/CVE-2023-0274_3.yaml
 ./poc/cve/CVE-2023-0274_3_1.yaml
@@ -215352,6 +215393,7 @@
 ./poc/cve/CVE-2023-0275_1_1.yaml
 ./poc/cve/CVE-2023-0275_1_2.yaml
 ./poc/cve/CVE-2023-0275_1_3.yaml
+./poc/cve/CVE-2023-0275_2.yaml
 ./poc/cve/CVE-2023-0275_3.yaml
 ./poc/cve/CVE-2023-0275_3_2.yaml
 ./poc/cve/CVE-2023-0275_5.yaml
@@ -215572,6 +215614,7 @@
 ./poc/cve/CVE-2023-0329_1_1.yaml
 ./poc/cve/CVE-2023-0329_1_2.yaml
 ./poc/cve/CVE-2023-0329_1_3.yaml
+./poc/cve/CVE-2023-0329_2.yaml
 ./poc/cve/CVE-2023-0329_2_1.yaml
 ./poc/cve/CVE-2023-0329_3.yaml
 ./poc/cve/CVE-2023-0331-adafd0252b8419d66b32eea054d6d2e5.yaml
@@ -215643,6 +215686,7 @@
 ./poc/cve/CVE-2023-0336_1_1.yaml
 ./poc/cve/CVE-2023-0336_1_2.yaml
 ./poc/cve/CVE-2023-0336_1_3.yaml
+./poc/cve/CVE-2023-0336_2.yaml
 ./poc/cve/CVE-2023-0336_2_1.yaml
 ./poc/cve/CVE-2023-0336_3.yaml
 ./poc/cve/CVE-2023-0336_3_1.yaml
@@ -215657,6 +215701,7 @@
 ./poc/cve/CVE-2023-0340_1.yaml
 ./poc/cve/CVE-2023-0340_1_1.yaml
 ./poc/cve/CVE-2023-0340_1_3.yaml
+./poc/cve/CVE-2023-0340_2.yaml
 ./poc/cve/CVE-2023-0340_2_1.yaml
 ./poc/cve/CVE-2023-0340_3.yaml
 ./poc/cve/CVE-2023-0360-5e9e75cbb9446cbe676dd8880461eaac.yaml
@@ -215668,6 +215713,7 @@
 ./poc/cve/CVE-2023-0360_1.yaml
 ./poc/cve/CVE-2023-0360_1_1.yaml
 ./poc/cve/CVE-2023-0360_1_3.yaml
+./poc/cve/CVE-2023-0360_2.yaml
 ./poc/cve/CVE-2023-0360_3.yaml
 ./poc/cve/CVE-2023-0362-b4d8323b15f8e4d73640fb990999fcec.yaml
 ./poc/cve/CVE-2023-0362-b4d8323b15f8e4d73640fb990999fcec_1.yaml
@@ -215713,6 +215759,7 @@
 ./poc/cve/CVE-2023-0365_1_1.yaml
 ./poc/cve/CVE-2023-0365_1_2.yaml
 ./poc/cve/CVE-2023-0365_1_3.yaml
+./poc/cve/CVE-2023-0365_2.yaml
 ./poc/cve/CVE-2023-0365_3.yaml
 ./poc/cve/CVE-2023-0365_3_1.yaml
 ./poc/cve/CVE-2023-0365_3_2.yaml
@@ -215743,6 +215790,7 @@
 ./poc/cve/CVE-2023-0367_1_1.yaml
 ./poc/cve/CVE-2023-0367_1_2.yaml
 ./poc/cve/CVE-2023-0367_1_3.yaml
+./poc/cve/CVE-2023-0367_2.yaml
 ./poc/cve/CVE-2023-0367_3.yaml
 ./poc/cve/CVE-2023-0367_4.yaml
 ./poc/cve/CVE-2023-0368-1288351db012058f823c6190ee4499f6.yaml
@@ -215884,6 +215932,7 @@
 ./poc/cve/CVE-2023-0377_1_1.yaml
 ./poc/cve/CVE-2023-0377_1_2.yaml
 ./poc/cve/CVE-2023-0377_1_3.yaml
+./poc/cve/CVE-2023-0377_2.yaml
 ./poc/cve/CVE-2023-0377_3.yaml
 ./poc/cve/CVE-2023-0377_3_1.yaml
 ./poc/cve/CVE-2023-0377_3_2.yaml
@@ -215908,6 +215957,7 @@
 ./poc/cve/CVE-2023-0379_1.yaml
 ./poc/cve/CVE-2023-0379_1_2.yaml
 ./poc/cve/CVE-2023-0379_1_3.yaml
+./poc/cve/CVE-2023-0379_2.yaml
 ./poc/cve/CVE-2023-0379_2_1.yaml
 ./poc/cve/CVE-2023-0379_3.yaml
 ./poc/cve/CVE-2023-0379_3_1.yaml
@@ -216005,6 +216055,7 @@
 ./poc/cve/CVE-2023-0399_1_1.yaml
 ./poc/cve/CVE-2023-0399_1_2.yaml
 ./poc/cve/CVE-2023-0399_1_3.yaml
+./poc/cve/CVE-2023-0399_2.yaml
 ./poc/cve/CVE-2023-0399_3.yaml
 ./poc/cve/CVE-2023-0399_3_1.yaml
 ./poc/cve/CVE-2023-0399_3_2.yaml
@@ -216021,6 +216072,7 @@
 ./poc/cve/CVE-2023-0402_1_1.yaml
 ./poc/cve/CVE-2023-0402_1_2.yaml
 ./poc/cve/CVE-2023-0402_1_3.yaml
+./poc/cve/CVE-2023-0402_2.yaml
 ./poc/cve/CVE-2023-0402_2_1.yaml
 ./poc/cve/CVE-2023-0402_3.yaml
 ./poc/cve/CVE-2023-0402_3_1.yaml
@@ -216062,6 +216114,7 @@
 ./poc/cve/CVE-2023-0405_1.yaml
 ./poc/cve/CVE-2023-0405_1_2.yaml
 ./poc/cve/CVE-2023-0405_1_3.yaml
+./poc/cve/CVE-2023-0405_2.yaml
 ./poc/cve/CVE-2023-0405_3.yaml
 ./poc/cve/CVE-2023-0405_3_1.yaml
 ./poc/cve/CVE-2023-0405_3_2.yaml
@@ -216123,6 +216176,7 @@
 ./poc/cve/CVE-2023-0421_1_1.yaml
 ./poc/cve/CVE-2023-0421_1_2.yaml
 ./poc/cve/CVE-2023-0421_1_3.yaml
+./poc/cve/CVE-2023-0421_2.yaml
 ./poc/cve/CVE-2023-0421_2_1.yaml
 ./poc/cve/CVE-2023-0421_3.yaml
 ./poc/cve/CVE-2023-0421_3_1.yaml
@@ -216136,6 +216190,7 @@
 ./poc/cve/CVE-2023-0422_1.yaml
 ./poc/cve/CVE-2023-0422_1_1.yaml
 ./poc/cve/CVE-2023-0422_1_2.yaml
+./poc/cve/CVE-2023-0422_2.yaml
 ./poc/cve/CVE-2023-0422_2_1.yaml
 ./poc/cve/CVE-2023-0422_3.yaml
 ./poc/cve/CVE-2023-0422_3_1.yaml
@@ -216150,6 +216205,7 @@
 ./poc/cve/CVE-2023-0423_1.yaml
 ./poc/cve/CVE-2023-0423_1_1.yaml
 ./poc/cve/CVE-2023-0423_1_3.yaml
+./poc/cve/CVE-2023-0423_2.yaml
 ./poc/cve/CVE-2023-0423_4.yaml
 ./poc/cve/CVE-2023-0424-4c8775513151a26f9eb956bd0d4eb9ea.yaml
 ./poc/cve/CVE-2023-0424-4c8775513151a26f9eb956bd0d4eb9ea_1.yaml
@@ -216232,6 +216288,7 @@
 ./poc/cve/CVE-2023-0439_1.yaml
 ./poc/cve/CVE-2023-0439_1_1.yaml
 ./poc/cve/CVE-2023-0439_1_3.yaml
+./poc/cve/CVE-2023-0439_2.yaml
 ./poc/cve/CVE-2023-0439_2_1.yaml
 ./poc/cve/CVE-2023-0439_4.yaml
 ./poc/cve/CVE-2023-0441-4be43a3a322879b961f5f1d96b72eb6d.yaml
@@ -216359,6 +216416,7 @@
 ./poc/cve/CVE-2023-0477_1_1.yaml
 ./poc/cve/CVE-2023-0477_1_2.yaml
 ./poc/cve/CVE-2023-0477_1_3.yaml
+./poc/cve/CVE-2023-0477_2.yaml
 ./poc/cve/CVE-2023-0477_3.yaml
 ./poc/cve/CVE-2023-0477_3_1.yaml
 ./poc/cve/CVE-2023-0477_3_2.yaml
@@ -216408,6 +216466,7 @@
 ./poc/cve/CVE-2023-0489_1_1.yaml
 ./poc/cve/CVE-2023-0489_1_2.yaml
 ./poc/cve/CVE-2023-0489_1_3.yaml
+./poc/cve/CVE-2023-0489_2.yaml
 ./poc/cve/CVE-2023-0489_2_1.yaml
 ./poc/cve/CVE-2023-0489_3.yaml
 ./poc/cve/CVE-2023-0489_3_1.yaml
@@ -216475,6 +216534,7 @@
 ./poc/cve/CVE-2023-0496_1_1.yaml
 ./poc/cve/CVE-2023-0496_1_2.yaml
 ./poc/cve/CVE-2023-0496_1_3.yaml
+./poc/cve/CVE-2023-0496_2.yaml
 ./poc/cve/CVE-2023-0496_3.yaml
 ./poc/cve/CVE-2023-0496_3_1.yaml
 ./poc/cve/CVE-2023-0496_3_2.yaml
@@ -216505,6 +216565,7 @@
 ./poc/cve/CVE-2023-0498_1.yaml
 ./poc/cve/CVE-2023-0498_1_2.yaml
 ./poc/cve/CVE-2023-0498_1_3.yaml
+./poc/cve/CVE-2023-0498_2.yaml
 ./poc/cve/CVE-2023-0498_3.yaml
 ./poc/cve/CVE-2023-0498_3_1.yaml
 ./poc/cve/CVE-2023-0498_3_2.yaml
@@ -216660,6 +216721,7 @@
 ./poc/cve/CVE-2023-0522_1_1.yaml
 ./poc/cve/CVE-2023-0522_1_2.yaml
 ./poc/cve/CVE-2023-0522_1_3.yaml
+./poc/cve/CVE-2023-0522_2.yaml
 ./poc/cve/CVE-2023-0522_3.yaml
 ./poc/cve/CVE-2023-0526-524598b929a8c570d2aa5b3d33219393.yaml
 ./poc/cve/CVE-2023-0526-524598b929a8c570d2aa5b3d33219393_1.yaml
@@ -216798,6 +216860,7 @@
 ./poc/cve/CVE-2023-0542_1.yaml
 ./poc/cve/CVE-2023-0542_1_2.yaml
 ./poc/cve/CVE-2023-0542_1_3.yaml
+./poc/cve/CVE-2023-0542_2.yaml
 ./poc/cve/CVE-2023-0542_2_1.yaml
 ./poc/cve/CVE-2023-0542_3.yaml
 ./poc/cve/CVE-2023-0543-3d19db1fe137af9dfb4ab6897c1a008b.yaml
@@ -216980,6 +217043,7 @@
 ./poc/cve/CVE-2023-0557_1.yaml
 ./poc/cve/CVE-2023-0557_1_2.yaml
 ./poc/cve/CVE-2023-0557_1_3.yaml
+./poc/cve/CVE-2023-0557_2.yaml
 ./poc/cve/CVE-2023-0557_2_1.yaml
 ./poc/cve/CVE-2023-0557_3.yaml
 ./poc/cve/CVE-2023-0557_3_1.yaml
@@ -217139,6 +217203,7 @@
 ./poc/cve/CVE-2023-0589_1_1.yaml
 ./poc/cve/CVE-2023-0589_1_2.yaml
 ./poc/cve/CVE-2023-0589_1_3.yaml
+./poc/cve/CVE-2023-0589_2.yaml
 ./poc/cve/CVE-2023-0589_2_1.yaml
 ./poc/cve/CVE-2023-0589_3.yaml
 ./poc/cve/CVE-2023-0589_3_1.yaml
@@ -217200,6 +217265,7 @@
 ./poc/cve/CVE-2023-0603_1.yaml
 ./poc/cve/CVE-2023-0603_1_1.yaml
 ./poc/cve/CVE-2023-0603_1_2.yaml
+./poc/cve/CVE-2023-0603_2.yaml
 ./poc/cve/CVE-2023-0603_2_1.yaml
 ./poc/cve/CVE-2023-0603_3.yaml
 ./poc/cve/CVE-2023-0603_3_1.yaml
@@ -217315,6 +217381,7 @@
 ./poc/cve/CVE-2023-0660_1.yaml
 ./poc/cve/CVE-2023-0660_1_1.yaml
 ./poc/cve/CVE-2023-0660_1_3.yaml
+./poc/cve/CVE-2023-0660_2.yaml
 ./poc/cve/CVE-2023-0660_3.yaml
 ./poc/cve/CVE-2023-0660_3_1.yaml
 ./poc/cve/CVE-2023-0660_3_2.yaml
@@ -217451,6 +217518,7 @@
 ./poc/cve/CVE-2023-0693_1.yaml
 ./poc/cve/CVE-2023-0693_1_1.yaml
 ./poc/cve/CVE-2023-0693_1_3.yaml
+./poc/cve/CVE-2023-0693_2.yaml
 ./poc/cve/CVE-2023-0693_2_1.yaml
 ./poc/cve/CVE-2023-0693_4.yaml
 ./poc/cve/CVE-2023-0694-e1842c934a39064a09cac29ceca79651.yaml
@@ -217495,6 +217563,7 @@
 ./poc/cve/CVE-2023-0708_1_1.yaml
 ./poc/cve/CVE-2023-0708_1_2.yaml
 ./poc/cve/CVE-2023-0708_1_3.yaml
+./poc/cve/CVE-2023-0708_2.yaml
 ./poc/cve/CVE-2023-0708_2_1.yaml
 ./poc/cve/CVE-2023-0708_3.yaml
 ./poc/cve/CVE-2023-0708_3_1.yaml
@@ -217510,6 +217579,7 @@
 ./poc/cve/CVE-2023-0709_1.yaml
 ./poc/cve/CVE-2023-0709_1_1.yaml
 ./poc/cve/CVE-2023-0709_1_3.yaml
+./poc/cve/CVE-2023-0709_2.yaml
 ./poc/cve/CVE-2023-0709_2_1.yaml
 ./poc/cve/CVE-2023-0709_3.yaml
 ./poc/cve/CVE-2023-0709_3_2.yaml
@@ -217523,6 +217593,7 @@
 ./poc/cve/CVE-2023-0710_1.yaml
 ./poc/cve/CVE-2023-0710_1_1.yaml
 ./poc/cve/CVE-2023-0710_1_2.yaml
+./poc/cve/CVE-2023-0710_2.yaml
 ./poc/cve/CVE-2023-0710_3.yaml
 ./poc/cve/CVE-2023-0710_3_1.yaml
 ./poc/cve/CVE-2023-0710_3_3.yaml
@@ -217561,6 +217632,7 @@
 ./poc/cve/CVE-2023-0713_1_1.yaml
 ./poc/cve/CVE-2023-0713_1_2.yaml
 ./poc/cve/CVE-2023-0713_1_3.yaml
+./poc/cve/CVE-2023-0713_2.yaml
 ./poc/cve/CVE-2023-0713_2_1.yaml
 ./poc/cve/CVE-2023-0713_3.yaml
 ./poc/cve/CVE-2023-0713_3_1.yaml
@@ -217594,6 +217666,7 @@
 ./poc/cve/CVE-2023-0716_1_1.yaml
 ./poc/cve/CVE-2023-0716_1_2.yaml
 ./poc/cve/CVE-2023-0716_1_3.yaml
+./poc/cve/CVE-2023-0716_2.yaml
 ./poc/cve/CVE-2023-0716_2_1.yaml
 ./poc/cve/CVE-2023-0716_3.yaml
 ./poc/cve/CVE-2023-0716_3_2.yaml
@@ -217609,6 +217682,7 @@
 ./poc/cve/CVE-2023-0717_1_1.yaml
 ./poc/cve/CVE-2023-0717_1_2.yaml
 ./poc/cve/CVE-2023-0717_1_3.yaml
+./poc/cve/CVE-2023-0717_2.yaml
 ./poc/cve/CVE-2023-0717_2_1.yaml
 ./poc/cve/CVE-2023-0717_3.yaml
 ./poc/cve/CVE-2023-0717_3_1.yaml
@@ -217688,6 +217762,7 @@
 ./poc/cve/CVE-2023-0723_1_1.yaml
 ./poc/cve/CVE-2023-0723_1_2.yaml
 ./poc/cve/CVE-2023-0723_1_3.yaml
+./poc/cve/CVE-2023-0723_2.yaml
 ./poc/cve/CVE-2023-0723_2_1.yaml
 ./poc/cve/CVE-2023-0723_4.yaml
 ./poc/cve/CVE-2023-0724-fc08ca608bfe35d85c36722891a5de3f.yaml
@@ -217713,6 +217788,7 @@
 ./poc/cve/CVE-2023-0725_1_1.yaml
 ./poc/cve/CVE-2023-0725_1_2.yaml
 ./poc/cve/CVE-2023-0725_1_3.yaml
+./poc/cve/CVE-2023-0725_2.yaml
 ./poc/cve/CVE-2023-0725_2_1.yaml
 ./poc/cve/CVE-2023-0725_3.yaml
 ./poc/cve/CVE-2023-0725_3_1.yaml
@@ -217909,6 +217985,7 @@
 ./poc/cve/CVE-2023-0765_1_1.yaml
 ./poc/cve/CVE-2023-0765_1_2.yaml
 ./poc/cve/CVE-2023-0765_1_3.yaml
+./poc/cve/CVE-2023-0765_2.yaml
 ./poc/cve/CVE-2023-0765_4.yaml
 ./poc/cve/CVE-2023-0766-72f7d06580776d6d5b080265ba3c9fd2.yaml
 ./poc/cve/CVE-2023-0766-72f7d06580776d6d5b080265ba3c9fd2_1.yaml
@@ -217952,6 +218029,7 @@
 ./poc/cve/CVE-2023-0769_1_1.yaml
 ./poc/cve/CVE-2023-0769_1_2.yaml
 ./poc/cve/CVE-2023-0769_1_3.yaml
+./poc/cve/CVE-2023-0769_2.yaml
 ./poc/cve/CVE-2023-0769_2_1.yaml
 ./poc/cve/CVE-2023-0769_3.yaml
 ./poc/cve/CVE-2023-0769_3_1.yaml
@@ -217968,6 +218046,7 @@
 ./poc/cve/CVE-2023-0772_1_1.yaml
 ./poc/cve/CVE-2023-0772_1_2.yaml
 ./poc/cve/CVE-2023-0772_1_3.yaml
+./poc/cve/CVE-2023-0772_2.yaml
 ./poc/cve/CVE-2023-0772_2_1.yaml
 ./poc/cve/CVE-2023-0772_3.yaml
 ./poc/cve/CVE-2023-0772_3_1.yaml
@@ -218015,6 +218094,7 @@
 ./poc/cve/CVE-2023-0814_1_1.yaml
 ./poc/cve/CVE-2023-0814_1_2.yaml
 ./poc/cve/CVE-2023-0814_1_3.yaml
+./poc/cve/CVE-2023-0814_2.yaml
 ./poc/cve/CVE-2023-0814_2_1.yaml
 ./poc/cve/CVE-2023-0814_3.yaml
 ./poc/cve/CVE-2023-0814_3_1.yaml
@@ -218123,6 +218203,7 @@
 ./poc/cve/CVE-2023-0844_1.yaml
 ./poc/cve/CVE-2023-0844_1_1.yaml
 ./poc/cve/CVE-2023-0844_1_2.yaml
+./poc/cve/CVE-2023-0844_2.yaml
 ./poc/cve/CVE-2023-0844_2_1.yaml
 ./poc/cve/CVE-2023-0865-3774a92ad1d0f8c8834f7cce046be50b.yaml
 ./poc/cve/CVE-2023-0865-3774a92ad1d0f8c8834f7cce046be50b_1.yaml
@@ -218154,6 +218235,7 @@
 ./poc/cve/CVE-2023-0873_1_1.yaml
 ./poc/cve/CVE-2023-0873_1_2.yaml
 ./poc/cve/CVE-2023-0873_1_3.yaml
+./poc/cve/CVE-2023-0873_2.yaml
 ./poc/cve/CVE-2023-0873_2_1.yaml
 ./poc/cve/CVE-2023-0873_3.yaml
 ./poc/cve/CVE-2023-0873_3_1.yaml
@@ -218170,6 +218252,7 @@
 ./poc/cve/CVE-2023-0874_1_1.yaml
 ./poc/cve/CVE-2023-0874_1_2.yaml
 ./poc/cve/CVE-2023-0874_1_3.yaml
+./poc/cve/CVE-2023-0874_2.yaml
 ./poc/cve/CVE-2023-0874_3.yaml
 ./poc/cve/CVE-2023-0874_3_1.yaml
 ./poc/cve/CVE-2023-0874_3_2.yaml
@@ -218185,6 +218268,7 @@
 ./poc/cve/CVE-2023-0875_1.yaml
 ./poc/cve/CVE-2023-0875_1_1.yaml
 ./poc/cve/CVE-2023-0875_1_3.yaml
+./poc/cve/CVE-2023-0875_2.yaml
 ./poc/cve/CVE-2023-0875_3.yaml
 ./poc/cve/CVE-2023-0875_3_1.yaml
 ./poc/cve/CVE-2023-0875_3_2.yaml
@@ -218229,6 +218313,7 @@
 ./poc/cve/CVE-2023-0890_1_1.yaml
 ./poc/cve/CVE-2023-0890_1_2.yaml
 ./poc/cve/CVE-2023-0890_1_3.yaml
+./poc/cve/CVE-2023-0890_2.yaml
 ./poc/cve/CVE-2023-0890_2_1.yaml
 ./poc/cve/CVE-2023-0890_3.yaml
 ./poc/cve/CVE-2023-0890_3_1.yaml
@@ -218299,6 +218384,7 @@
 ./poc/cve/CVE-2023-0895_1_1.yaml
 ./poc/cve/CVE-2023-0895_1_2.yaml
 ./poc/cve/CVE-2023-0895_1_3.yaml
+./poc/cve/CVE-2023-0895_2.yaml
 ./poc/cve/CVE-2023-0895_2_1.yaml
 ./poc/cve/CVE-2023-0895_3.yaml
 ./poc/cve/CVE-2023-0895_3_1.yaml
@@ -218394,6 +218480,7 @@
 ./poc/cve/CVE-2023-0937_1.yaml
 ./poc/cve/CVE-2023-0937_1_1.yaml
 ./poc/cve/CVE-2023-0937_1_2.yaml
+./poc/cve/CVE-2023-0937_2.yaml
 ./poc/cve/CVE-2023-0937_3.yaml
 ./poc/cve/CVE-2023-0937_4.yaml
 ./poc/cve/CVE-2023-0940-68c8a812a7f4d3db6d4f04bb90d0d9a4.yaml
@@ -218618,6 +218705,7 @@
 ./poc/cve/CVE-2023-1011_1_1.yaml
 ./poc/cve/CVE-2023-1011_1_2.yaml
 ./poc/cve/CVE-2023-1011_1_3.yaml
+./poc/cve/CVE-2023-1011_2.yaml
 ./poc/cve/CVE-2023-1011_2_1.yaml
 ./poc/cve/CVE-2023-1011_3.yaml
 ./poc/cve/CVE-2023-1011_3_1.yaml
@@ -218878,6 +218966,7 @@
 ./poc/cve/CVE-2023-1086_1.yaml
 ./poc/cve/CVE-2023-1086_1_1.yaml
 ./poc/cve/CVE-2023-1086_1_2.yaml
+./poc/cve/CVE-2023-1086_2.yaml
 ./poc/cve/CVE-2023-1086_2_1.yaml
 ./poc/cve/CVE-2023-1086_3.yaml
 ./poc/cve/CVE-2023-1086_3_1.yaml
@@ -218975,6 +219064,7 @@
 ./poc/cve/CVE-2023-1110_1.yaml
 ./poc/cve/CVE-2023-1110_1_1.yaml
 ./poc/cve/CVE-2023-1110_1_2.yaml
+./poc/cve/CVE-2023-1110_2.yaml
 ./poc/cve/CVE-2023-1110_3.yaml
 ./poc/cve/CVE-2023-1110_3_1.yaml
 ./poc/cve/CVE-2023-1110_3_2.yaml
@@ -218991,6 +219081,7 @@
 ./poc/cve/CVE-2023-1112_1_1.yaml
 ./poc/cve/CVE-2023-1112_1_2.yaml
 ./poc/cve/CVE-2023-1112_1_3.yaml
+./poc/cve/CVE-2023-1112_2.yaml
 ./poc/cve/CVE-2023-1112_2_1.yaml
 ./poc/cve/CVE-2023-1112_3.yaml
 ./poc/cve/CVE-2023-1112_3_1.yaml
@@ -219023,6 +219114,7 @@
 ./poc/cve/CVE-2023-1120_1_1.yaml
 ./poc/cve/CVE-2023-1120_1_2.yaml
 ./poc/cve/CVE-2023-1120_1_3.yaml
+./poc/cve/CVE-2023-1120_2.yaml
 ./poc/cve/CVE-2023-1120_2_1.yaml
 ./poc/cve/CVE-2023-1120_3.yaml
 ./poc/cve/CVE-2023-1120_3_1.yaml
@@ -219064,6 +219156,7 @@
 ./poc/cve/CVE-2023-1124_1.yaml
 ./poc/cve/CVE-2023-1124_1_1.yaml
 ./poc/cve/CVE-2023-1124_1_2.yaml
+./poc/cve/CVE-2023-1124_2.yaml
 ./poc/cve/CVE-2023-1124_4.yaml
 ./poc/cve/CVE-2023-1125-c25b9b8d18b77a23e3ec8b626b30e4bf.yaml
 ./poc/cve/CVE-2023-1125-c25b9b8d18b77a23e3ec8b626b30e4bf_1.yaml
@@ -219118,6 +219211,7 @@
 ./poc/cve/CVE-2023-1155_1_1.yaml
 ./poc/cve/CVE-2023-1155_1_2.yaml
 ./poc/cve/CVE-2023-1155_1_3.yaml
+./poc/cve/CVE-2023-1155_2.yaml
 ./poc/cve/CVE-2023-1155_2_1.yaml
 ./poc/cve/CVE-2023-1155_3.yaml
 ./poc/cve/CVE-2023-1155_3_2.yaml
@@ -219150,6 +219244,7 @@
 ./poc/cve/CVE-2023-1166_1_1.yaml
 ./poc/cve/CVE-2023-1166_1_2.yaml
 ./poc/cve/CVE-2023-1166_1_3.yaml
+./poc/cve/CVE-2023-1166_2.yaml
 ./poc/cve/CVE-2023-1166_2_1.yaml
 ./poc/cve/CVE-2023-1166_4.yaml
 ./poc/cve/CVE-2023-1169-24953a41fc62a7255ab81c46622898bc.yaml
@@ -219230,6 +219325,7 @@
 ./poc/cve/CVE-2023-1207_1_1.yaml
 ./poc/cve/CVE-2023-1207_1_2.yaml
 ./poc/cve/CVE-2023-1207_1_3.yaml
+./poc/cve/CVE-2023-1207_2.yaml
 ./poc/cve/CVE-2023-1207_2_1.yaml
 ./poc/cve/CVE-2023-1207_3.yaml
 ./poc/cve/CVE-2023-1207_3_1.yaml
@@ -219250,6 +219346,7 @@
 ./poc/cve/CVE-2023-1259-9223cf3f2b6def50edc4bcb1414b99f4_3.yaml
 ./poc/cve/CVE-2023-1259-hotjar-9c640bcb-b6bf-4865-b713-32ca846e4ed9.yaml
 ./poc/cve/CVE-2023-1259.yaml
+./poc/cve/CVE-2023-1259_1.yaml
 ./poc/cve/CVE-2023-1259_2.yaml
 ./poc/cve/CVE-2023-1259_2_1.yaml
 ./poc/cve/CVE-2023-1259_2_2.yaml
@@ -219585,6 +219682,7 @@
 ./poc/cve/CVE-2023-1344_1_1.yaml
 ./poc/cve/CVE-2023-1344_1_2.yaml
 ./poc/cve/CVE-2023-1344_1_3.yaml
+./poc/cve/CVE-2023-1344_2.yaml
 ./poc/cve/CVE-2023-1344_3.yaml
 ./poc/cve/CVE-2023-1344_4.yaml
 ./poc/cve/CVE-2023-1345-43621904034c59d6838cc307aa793a5a.yaml
@@ -219684,6 +219782,7 @@
 ./poc/cve/CVE-2023-1373_1_1.yaml
 ./poc/cve/CVE-2023-1373_1_2.yaml
 ./poc/cve/CVE-2023-1373_1_3.yaml
+./poc/cve/CVE-2023-1373_2.yaml
 ./poc/cve/CVE-2023-1373_3.yaml
 ./poc/cve/CVE-2023-1374-cfcdb55557ea6b845b6d86f1966301fa.yaml
 ./poc/cve/CVE-2023-1374-cfcdb55557ea6b845b6d86f1966301fa_1.yaml
@@ -219695,6 +219794,7 @@
 ./poc/cve/CVE-2023-1374_1_1.yaml
 ./poc/cve/CVE-2023-1374_1_2.yaml
 ./poc/cve/CVE-2023-1374_1_3.yaml
+./poc/cve/CVE-2023-1374_2.yaml
 ./poc/cve/CVE-2023-1374_2_1.yaml
 ./poc/cve/CVE-2023-1374_3.yaml
 ./poc/cve/CVE-2023-1374_3_1.yaml
@@ -219781,6 +219881,7 @@
 ./poc/cve/CVE-2023-1404_1_1.yaml
 ./poc/cve/CVE-2023-1404_1_2.yaml
 ./poc/cve/CVE-2023-1404_1_3.yaml
+./poc/cve/CVE-2023-1404_2.yaml
 ./poc/cve/CVE-2023-1404_2_1.yaml
 ./poc/cve/CVE-2023-1404_3.yaml
 ./poc/cve/CVE-2023-1405-88bf4bcef26fa56b8bcb9d0c6778e5f8.yaml
@@ -219805,6 +219906,7 @@
 ./poc/cve/CVE-2023-1406_1_1.yaml
 ./poc/cve/CVE-2023-1406_1_2.yaml
 ./poc/cve/CVE-2023-1406_1_3.yaml
+./poc/cve/CVE-2023-1406_2.yaml
 ./poc/cve/CVE-2023-1406_3.yaml
 ./poc/cve/CVE-2023-1406_3_1.yaml
 ./poc/cve/CVE-2023-1406_3_2.yaml
@@ -219854,6 +219956,7 @@
 ./poc/cve/CVE-2023-1414_1_1.yaml
 ./poc/cve/CVE-2023-1414_1_2.yaml
 ./poc/cve/CVE-2023-1414_1_3.yaml
+./poc/cve/CVE-2023-1414_2.yaml
 ./poc/cve/CVE-2023-1414_3.yaml
 ./poc/cve/CVE-2023-1414_3_1.yaml
 ./poc/cve/CVE-2023-1414_3_2.yaml
@@ -219882,6 +219985,7 @@
 ./poc/cve/CVE-2023-1425_1_1.yaml
 ./poc/cve/CVE-2023-1425_1_2.yaml
 ./poc/cve/CVE-2023-1425_1_3.yaml
+./poc/cve/CVE-2023-1425_2.yaml
 ./poc/cve/CVE-2023-1425_3.yaml
 ./poc/cve/CVE-2023-1425_3_1.yaml
 ./poc/cve/CVE-2023-1425_3_2.yaml
@@ -219967,6 +220071,7 @@
 ./poc/cve/CVE-2023-1435_1_1.yaml
 ./poc/cve/CVE-2023-1435_1_2.yaml
 ./poc/cve/CVE-2023-1435_1_3.yaml
+./poc/cve/CVE-2023-1435_2.yaml
 ./poc/cve/CVE-2023-1435_3.yaml
 ./poc/cve/CVE-2023-1435_4.yaml
 ./poc/cve/CVE-2023-1454.yaml
@@ -220016,6 +220121,7 @@
 ./poc/cve/CVE-2023-1470_1_1.yaml
 ./poc/cve/CVE-2023-1470_1_2.yaml
 ./poc/cve/CVE-2023-1470_1_3.yaml
+./poc/cve/CVE-2023-1470_2.yaml
 ./poc/cve/CVE-2023-1470_2_1.yaml
 ./poc/cve/CVE-2023-1470_3.yaml
 ./poc/cve/CVE-2023-1470_3_1.yaml
@@ -220118,6 +220224,7 @@
 ./poc/cve/CVE-2023-1524_1.yaml
 ./poc/cve/CVE-2023-1524_1_1.yaml
 ./poc/cve/CVE-2023-1524_1_2.yaml
+./poc/cve/CVE-2023-1524_2.yaml
 ./poc/cve/CVE-2023-1524_2_1.yaml
 ./poc/cve/CVE-2023-1524_3.yaml
 ./poc/cve/CVE-2023-1524_3_1.yaml
@@ -220133,6 +220240,7 @@
 ./poc/cve/CVE-2023-1525_1_1.yaml
 ./poc/cve/CVE-2023-1525_1_2.yaml
 ./poc/cve/CVE-2023-1525_1_3.yaml
+./poc/cve/CVE-2023-1525_2.yaml
 ./poc/cve/CVE-2023-1525_2_1.yaml
 ./poc/cve/CVE-2023-1525_3.yaml
 ./poc/cve/CVE-2023-1525_3_1.yaml
@@ -220187,6 +220295,7 @@
 ./poc/cve/CVE-2023-1554_1.yaml
 ./poc/cve/CVE-2023-1554_1_1.yaml
 ./poc/cve/CVE-2023-1554_1_3.yaml
+./poc/cve/CVE-2023-1554_2.yaml
 ./poc/cve/CVE-2023-1554_2_1.yaml
 ./poc/cve/CVE-2023-1554_3.yaml
 ./poc/cve/CVE-2023-1554_3_1.yaml
@@ -220215,6 +220324,7 @@
 ./poc/cve/CVE-2023-1596_1_1.yaml
 ./poc/cve/CVE-2023-1596_1_2.yaml
 ./poc/cve/CVE-2023-1596_1_3.yaml
+./poc/cve/CVE-2023-1596_2.yaml
 ./poc/cve/CVE-2023-1596_2_1.yaml
 ./poc/cve/CVE-2023-1596_4.yaml
 ./poc/cve/CVE-2023-1597-7bfc7b49489b51c610e575b1f356ec8a.yaml
@@ -220244,6 +220354,7 @@
 ./poc/cve/CVE-2023-1602_1_1.yaml
 ./poc/cve/CVE-2023-1602_1_2.yaml
 ./poc/cve/CVE-2023-1602_1_3.yaml
+./poc/cve/CVE-2023-1602_2.yaml
 ./poc/cve/CVE-2023-1602_2_1.yaml
 ./poc/cve/CVE-2023-1602_3.yaml
 ./poc/cve/CVE-2023-1604-2eeae440f1555a50ad25121b037a9afa.yaml
@@ -220264,6 +220375,7 @@
 ./poc/cve/CVE-2023-1614_1_1.yaml
 ./poc/cve/CVE-2023-1614_1_2.yaml
 ./poc/cve/CVE-2023-1614_1_3.yaml
+./poc/cve/CVE-2023-1614_2.yaml
 ./poc/cve/CVE-2023-1614_2_1.yaml
 ./poc/cve/CVE-2023-1614_3.yaml
 ./poc/cve/CVE-2023-1614_3_1.yaml
@@ -220330,6 +220442,7 @@
 ./poc/cve/CVE-2023-1650_1.yaml
 ./poc/cve/CVE-2023-1650_1_1.yaml
 ./poc/cve/CVE-2023-1650_1_2.yaml
+./poc/cve/CVE-2023-1650_2.yaml
 ./poc/cve/CVE-2023-1650_3.yaml
 ./poc/cve/CVE-2023-1650_3_1.yaml
 ./poc/cve/CVE-2023-1650_3_2.yaml
@@ -220512,6 +220625,7 @@
 ./poc/cve/CVE-2023-1804_1_1.yaml
 ./poc/cve/CVE-2023-1804_1_2.yaml
 ./poc/cve/CVE-2023-1804_1_3.yaml
+./poc/cve/CVE-2023-1804_2.yaml
 ./poc/cve/CVE-2023-1804_2_1.yaml
 ./poc/cve/CVE-2023-1804_3.yaml
 ./poc/cve/CVE-2023-1804_3_1.yaml
@@ -220568,6 +220682,7 @@
 ./poc/cve/CVE-2023-1809_1_1.yaml
 ./poc/cve/CVE-2023-1809_1_2.yaml
 ./poc/cve/CVE-2023-1809_1_3.yaml
+./poc/cve/CVE-2023-1809_2.yaml
 ./poc/cve/CVE-2023-1809_4.yaml
 ./poc/cve/CVE-2023-1835-c6fe14013ed5c3f5e963f70ab90112af.yaml
 ./poc/cve/CVE-2023-1835-c6fe14013ed5c3f5e963f70ab90112af_1.yaml
@@ -220604,6 +220719,7 @@
 ./poc/cve/CVE-2023-1839_1_1.yaml
 ./poc/cve/CVE-2023-1839_1_2.yaml
 ./poc/cve/CVE-2023-1839_1_3.yaml
+./poc/cve/CVE-2023-1839_2.yaml
 ./poc/cve/CVE-2023-1839_3.yaml
 ./poc/cve/CVE-2023-1839_3_1.yaml
 ./poc/cve/CVE-2023-1839_3_2.yaml
@@ -220636,6 +220752,7 @@
 ./poc/cve/CVE-2023-1843_1_1.yaml
 ./poc/cve/CVE-2023-1843_1_2.yaml
 ./poc/cve/CVE-2023-1843_1_3.yaml
+./poc/cve/CVE-2023-1843_2.yaml
 ./poc/cve/CVE-2023-1843_2_1.yaml
 ./poc/cve/CVE-2023-1843_3.yaml
 ./poc/cve/CVE-2023-1844-8122838652d660d3d5f7fe2d878c05e3.yaml
@@ -220658,6 +220775,7 @@
 ./poc/cve/CVE-2023-1861_1.yaml
 ./poc/cve/CVE-2023-1861_1_2.yaml
 ./poc/cve/CVE-2023-1861_1_3.yaml
+./poc/cve/CVE-2023-1861_2.yaml
 ./poc/cve/CVE-2023-1861_3.yaml
 ./poc/cve/CVE-2023-1861_4.yaml
 ./poc/cve/CVE-2023-1865-701afd959d9e479b2e9017a99a0b5666.yaml
@@ -220713,6 +220831,7 @@
 ./poc/cve/CVE-2023-1868_1.yaml
 ./poc/cve/CVE-2023-1868_1_1.yaml
 ./poc/cve/CVE-2023-1868_1_2.yaml
+./poc/cve/CVE-2023-1868_2.yaml
 ./poc/cve/CVE-2023-1868_2_1.yaml
 ./poc/cve/CVE-2023-1868_3.yaml
 ./poc/cve/CVE-2023-1868_3_1.yaml
@@ -220892,6 +221011,7 @@
 ./poc/cve/CVE-2023-1895_1.yaml
 ./poc/cve/CVE-2023-1895_1_1.yaml
 ./poc/cve/CVE-2023-1895_1_2.yaml
+./poc/cve/CVE-2023-1895_2.yaml
 ./poc/cve/CVE-2023-1895_3.yaml
 ./poc/cve/CVE-2023-1895_3_1.yaml
 ./poc/cve/CVE-2023-1895_3_3.yaml
@@ -220906,6 +221026,7 @@
 ./poc/cve/CVE-2023-1905_1_1.yaml
 ./poc/cve/CVE-2023-1905_1_2.yaml
 ./poc/cve/CVE-2023-1905_1_3.yaml
+./poc/cve/CVE-2023-1905_2.yaml
 ./poc/cve/CVE-2023-1905_3.yaml
 ./poc/cve/CVE-2023-1905_4.yaml
 ./poc/cve/CVE-2023-1910-48d84e17fe26cae046734cac67af2e5a.yaml
@@ -220918,6 +221039,7 @@
 ./poc/cve/CVE-2023-1910_1_1.yaml
 ./poc/cve/CVE-2023-1910_1_2.yaml
 ./poc/cve/CVE-2023-1910_1_3.yaml
+./poc/cve/CVE-2023-1910_2.yaml
 ./poc/cve/CVE-2023-1910_3.yaml
 ./poc/cve/CVE-2023-1910_4.yaml
 ./poc/cve/CVE-2023-1911-blocksy_companion-d31aad1c-89d4-4f71-bfed-a795f7a4f209.yaml
@@ -220992,6 +221114,7 @@
 ./poc/cve/CVE-2023-1917_1_1.yaml
 ./poc/cve/CVE-2023-1917_1_2.yaml
 ./poc/cve/CVE-2023-1917_1_3.yaml
+./poc/cve/CVE-2023-1917_2.yaml
 ./poc/cve/CVE-2023-1917_4.yaml
 ./poc/cve/CVE-2023-1918-5bbfe520d79af1d86e3915b48bc95b03.yaml
 ./poc/cve/CVE-2023-1918-5bbfe520d79af1d86e3915b48bc95b03_1.yaml
@@ -221058,6 +221181,7 @@
 ./poc/cve/CVE-2023-1922_1_1.yaml
 ./poc/cve/CVE-2023-1922_1_2.yaml
 ./poc/cve/CVE-2023-1922_1_3.yaml
+./poc/cve/CVE-2023-1922_2.yaml
 ./poc/cve/CVE-2023-1922_2_1.yaml
 ./poc/cve/CVE-2023-1922_3.yaml
 ./poc/cve/CVE-2023-1922_3_1.yaml
@@ -221082,6 +221206,7 @@
 ./poc/cve/CVE-2023-1924_1_1.yaml
 ./poc/cve/CVE-2023-1924_1_2.yaml
 ./poc/cve/CVE-2023-1924_1_3.yaml
+./poc/cve/CVE-2023-1924_2.yaml
 ./poc/cve/CVE-2023-1924_3.yaml
 ./poc/cve/CVE-2023-1924_3_1.yaml
 ./poc/cve/CVE-2023-1924_3_2.yaml
@@ -221125,6 +221250,7 @@
 ./poc/cve/CVE-2023-1927_1.yaml
 ./poc/cve/CVE-2023-1927_1_2.yaml
 ./poc/cve/CVE-2023-1927_1_3.yaml
+./poc/cve/CVE-2023-1927_2.yaml
 ./poc/cve/CVE-2023-1927_2_1.yaml
 ./poc/cve/CVE-2023-1927_3.yaml
 ./poc/cve/CVE-2023-1927_3_1.yaml
@@ -221229,6 +221355,7 @@
 ./poc/cve/CVE-2023-1978_1_1.yaml
 ./poc/cve/CVE-2023-1978_1_2.yaml
 ./poc/cve/CVE-2023-1978_1_3.yaml
+./poc/cve/CVE-2023-1978_2.yaml
 ./poc/cve/CVE-2023-1978_3.yaml
 ./poc/cve/CVE-2023-1978_3_1.yaml
 ./poc/cve/CVE-2023-1978_3_2.yaml
@@ -221385,6 +221512,7 @@
 ./poc/cve/CVE-2023-2029_1.yaml
 ./poc/cve/CVE-2023-2029_1_1.yaml
 ./poc/cve/CVE-2023-2029_1_2.yaml
+./poc/cve/CVE-2023-2029_2.yaml
 ./poc/cve/CVE-2023-2029_3.yaml
 ./poc/cve/CVE-2023-2029_3_1.yaml
 ./poc/cve/CVE-2023-2029_3_2.yaml
@@ -221587,6 +221715,7 @@
 ./poc/cve/CVE-2023-2086_1_1.yaml
 ./poc/cve/CVE-2023-2086_1_2.yaml
 ./poc/cve/CVE-2023-2086_1_3.yaml
+./poc/cve/CVE-2023-2086_2.yaml
 ./poc/cve/CVE-2023-2086_2_1.yaml
 ./poc/cve/CVE-2023-2086_3.yaml
 ./poc/cve/CVE-2023-2087-1add201c31345d33e7b415c8cdd9d36e.yaml
@@ -221599,6 +221728,7 @@
 ./poc/cve/CVE-2023-2087_1_1.yaml
 ./poc/cve/CVE-2023-2087_1_2.yaml
 ./poc/cve/CVE-2023-2087_1_3.yaml
+./poc/cve/CVE-2023-2087_2.yaml
 ./poc/cve/CVE-2023-2087_2_1.yaml
 ./poc/cve/CVE-2023-20887.yaml
 ./poc/cve/CVE-2023-20887_1.yaml
@@ -221846,6 +221976,7 @@
 ./poc/cve/CVE-2023-2169_1_1.yaml
 ./poc/cve/CVE-2023-2169_1_2.yaml
 ./poc/cve/CVE-2023-2169_1_3.yaml
+./poc/cve/CVE-2023-2169_2.yaml
 ./poc/cve/CVE-2023-2169_2_1.yaml
 ./poc/cve/CVE-2023-2169_3.yaml
 ./poc/cve/CVE-2023-2169_3_1.yaml
@@ -221887,6 +222018,7 @@
 ./poc/cve/CVE-2023-2172_1_1.yaml
 ./poc/cve/CVE-2023-2172_1_2.yaml
 ./poc/cve/CVE-2023-2172_1_3.yaml
+./poc/cve/CVE-2023-2172_2.yaml
 ./poc/cve/CVE-2023-2172_2_1.yaml
 ./poc/cve/CVE-2023-2172_3.yaml
 ./poc/cve/CVE-2023-2172_3_1.yaml
@@ -221956,6 +222088,7 @@
 ./poc/cve/CVE-2023-2179_1_1.yaml
 ./poc/cve/CVE-2023-2179_1_2.yaml
 ./poc/cve/CVE-2023-2179_1_3.yaml
+./poc/cve/CVE-2023-2179_2.yaml
 ./poc/cve/CVE-2023-2179_3.yaml
 ./poc/cve/CVE-2023-2179_3_1.yaml
 ./poc/cve/CVE-2023-2179_3_2.yaml
@@ -222124,6 +222257,7 @@
 ./poc/cve/CVE-2023-2223_1_1.yaml
 ./poc/cve/CVE-2023-2223_1_2.yaml
 ./poc/cve/CVE-2023-2223_1_3.yaml
+./poc/cve/CVE-2023-2223_2.yaml
 ./poc/cve/CVE-2023-2223_2_1.yaml
 ./poc/cve/CVE-2023-2223_3.yaml
 ./poc/cve/CVE-2023-2223_3_2.yaml
@@ -222162,6 +222296,7 @@
 ./poc/cve/CVE-2023-2225_1_1.yaml
 ./poc/cve/CVE-2023-2225_1_2.yaml
 ./poc/cve/CVE-2023-2225_1_3.yaml
+./poc/cve/CVE-2023-2225_2.yaml
 ./poc/cve/CVE-2023-2225_2_1.yaml
 ./poc/cve/CVE-2023-2225_3.yaml
 ./poc/cve/CVE-2023-2225_3_1.yaml
@@ -222190,6 +222325,7 @@
 ./poc/cve/CVE-2023-2229_1_1.yaml
 ./poc/cve/CVE-2023-2229_1_2.yaml
 ./poc/cve/CVE-2023-2229_1_3.yaml
+./poc/cve/CVE-2023-2229_2.yaml
 ./poc/cve/CVE-2023-2229_2_1.yaml
 ./poc/cve/CVE-2023-2229_3.yaml
 ./poc/cve/CVE-2023-2237-07a5e78999730001523df8bc9641ccbd.yaml
@@ -222465,6 +222601,7 @@
 ./poc/cve/CVE-2023-22676_1_1.yaml
 ./poc/cve/CVE-2023-22676_1_2.yaml
 ./poc/cve/CVE-2023-22676_1_3.yaml
+./poc/cve/CVE-2023-22676_2.yaml
 ./poc/cve/CVE-2023-22676_2_1.yaml
 ./poc/cve/CVE-2023-22676_4.yaml
 ./poc/cve/CVE-2023-22677-213d022c930ae2f46f3a86306558fa9a.yaml
@@ -222487,6 +222624,7 @@
 ./poc/cve/CVE-2023-22678_1_1.yaml
 ./poc/cve/CVE-2023-22678_1_2.yaml
 ./poc/cve/CVE-2023-22678_1_3.yaml
+./poc/cve/CVE-2023-22678_2.yaml
 ./poc/cve/CVE-2023-22678_3.yaml
 ./poc/cve/CVE-2023-22679-ff2156a3595c40776517118c744ee098.yaml
 ./poc/cve/CVE-2023-22679-ff2156a3595c40776517118c744ee098_1.yaml
@@ -222510,6 +222648,7 @@
 ./poc/cve/CVE-2023-22680_1_1.yaml
 ./poc/cve/CVE-2023-22680_1_2.yaml
 ./poc/cve/CVE-2023-22680_1_3.yaml
+./poc/cve/CVE-2023-22680_2.yaml
 ./poc/cve/CVE-2023-22680_2_1.yaml
 ./poc/cve/CVE-2023-22680_3.yaml
 ./poc/cve/CVE-2023-22681-e894d83a3fb14e877c870215b3dbf265.yaml
@@ -222544,6 +222683,7 @@
 ./poc/cve/CVE-2023-22683_1.yaml
 ./poc/cve/CVE-2023-22683_1_1.yaml
 ./poc/cve/CVE-2023-22683_1_3.yaml
+./poc/cve/CVE-2023-22683_2.yaml
 ./poc/cve/CVE-2023-22683_3.yaml
 ./poc/cve/CVE-2023-22683_3_1.yaml
 ./poc/cve/CVE-2023-22683_3_2.yaml
@@ -222573,6 +222713,7 @@
 ./poc/cve/CVE-2023-22685_1_1.yaml
 ./poc/cve/CVE-2023-22685_1_2.yaml
 ./poc/cve/CVE-2023-22685_1_3.yaml
+./poc/cve/CVE-2023-22685_2.yaml
 ./poc/cve/CVE-2023-22685_2_1.yaml
 ./poc/cve/CVE-2023-22685_3.yaml
 ./poc/cve/CVE-2023-22685_3_1.yaml
@@ -222626,6 +222767,7 @@
 ./poc/cve/CVE-2023-22689_1.yaml
 ./poc/cve/CVE-2023-22689_1_1.yaml
 ./poc/cve/CVE-2023-22689_1_2.yaml
+./poc/cve/CVE-2023-22689_2.yaml
 ./poc/cve/CVE-2023-22689_3.yaml
 ./poc/cve/CVE-2023-22689_3_1.yaml
 ./poc/cve/CVE-2023-22689_3_3.yaml
@@ -222686,6 +222828,7 @@
 ./poc/cve/CVE-2023-22693_1_1.yaml
 ./poc/cve/CVE-2023-22693_1_2.yaml
 ./poc/cve/CVE-2023-22693_1_3.yaml
+./poc/cve/CVE-2023-22693_2.yaml
 ./poc/cve/CVE-2023-22693_3.yaml
 ./poc/cve/CVE-2023-22693_3_1.yaml
 ./poc/cve/CVE-2023-22693_3_2.yaml
@@ -222700,6 +222843,7 @@
 ./poc/cve/CVE-2023-22694_1.yaml
 ./poc/cve/CVE-2023-22694_1_2.yaml
 ./poc/cve/CVE-2023-22694_1_3.yaml
+./poc/cve/CVE-2023-22694_2.yaml
 ./poc/cve/CVE-2023-22694_2_1.yaml
 ./poc/cve/CVE-2023-22694_3.yaml
 ./poc/cve/CVE-2023-22694_3_3.yaml
@@ -222732,6 +222876,7 @@
 ./poc/cve/CVE-2023-22696_1_1.yaml
 ./poc/cve/CVE-2023-22696_1_2.yaml
 ./poc/cve/CVE-2023-22696_1_3.yaml
+./poc/cve/CVE-2023-22696_2.yaml
 ./poc/cve/CVE-2023-22696_3.yaml
 ./poc/cve/CVE-2023-22696_3_1.yaml
 ./poc/cve/CVE-2023-22696_3_2.yaml
@@ -222781,6 +222926,7 @@
 ./poc/cve/CVE-2023-22700_1_1.yaml
 ./poc/cve/CVE-2023-22700_1_2.yaml
 ./poc/cve/CVE-2023-22700_1_3.yaml
+./poc/cve/CVE-2023-22700_2.yaml
 ./poc/cve/CVE-2023-22700_2_1.yaml
 ./poc/cve/CVE-2023-22700_3.yaml
 ./poc/cve/CVE-2023-22701-a4d7b2e0c8e8eb7095e1ec80e7011294.yaml
@@ -222836,6 +222982,7 @@
 ./poc/cve/CVE-2023-22704_1_1.yaml
 ./poc/cve/CVE-2023-22704_1_2.yaml
 ./poc/cve/CVE-2023-22704_1_3.yaml
+./poc/cve/CVE-2023-22704_2.yaml
 ./poc/cve/CVE-2023-22704_3.yaml
 ./poc/cve/CVE-2023-22704_3_1.yaml
 ./poc/cve/CVE-2023-22704_3_2.yaml
@@ -222878,6 +223025,7 @@
 ./poc/cve/CVE-2023-22707_1_1.yaml
 ./poc/cve/CVE-2023-22707_1_2.yaml
 ./poc/cve/CVE-2023-22707_1_3.yaml
+./poc/cve/CVE-2023-22707_2.yaml
 ./poc/cve/CVE-2023-22707_2_1.yaml
 ./poc/cve/CVE-2023-22707_3.yaml
 ./poc/cve/CVE-2023-22707_3_1.yaml
@@ -222893,6 +223041,7 @@
 ./poc/cve/CVE-2023-22708_1_1.yaml
 ./poc/cve/CVE-2023-22708_1_2.yaml
 ./poc/cve/CVE-2023-22708_1_3.yaml
+./poc/cve/CVE-2023-22708_2.yaml
 ./poc/cve/CVE-2023-22708_3.yaml
 ./poc/cve/CVE-2023-22708_4.yaml
 ./poc/cve/CVE-2023-22709-2bf4003a6f82be0f6f055eb5db741f9a.yaml
@@ -222906,6 +223055,7 @@
 ./poc/cve/CVE-2023-22709_1_1.yaml
 ./poc/cve/CVE-2023-22709_1_2.yaml
 ./poc/cve/CVE-2023-22709_1_3.yaml
+./poc/cve/CVE-2023-22709_2.yaml
 ./poc/cve/CVE-2023-22709_4.yaml
 ./poc/cve/CVE-2023-2271-429084ee4d2b4c2da8ad0dca6d267569.yaml
 ./poc/cve/CVE-2023-2271-429084ee4d2b4c2da8ad0dca6d267569_1.yaml
@@ -222935,6 +223085,7 @@
 ./poc/cve/CVE-2023-22711.yaml
 ./poc/cve/CVE-2023-22711_1.yaml
 ./poc/cve/CVE-2023-22711_1_2.yaml
+./poc/cve/CVE-2023-22711_2.yaml
 ./poc/cve/CVE-2023-22711_2_1.yaml
 ./poc/cve/CVE-2023-22711_3.yaml
 ./poc/cve/CVE-2023-22711_3_1.yaml
@@ -223007,6 +223158,7 @@
 ./poc/cve/CVE-2023-22716_1_1.yaml
 ./poc/cve/CVE-2023-22716_1_2.yaml
 ./poc/cve/CVE-2023-22716_1_3.yaml
+./poc/cve/CVE-2023-22716_2.yaml
 ./poc/cve/CVE-2023-22716_2_1.yaml
 ./poc/cve/CVE-2023-22716_3.yaml
 ./poc/cve/CVE-2023-22716_3_1.yaml
@@ -223025,6 +223177,7 @@
 ./poc/cve/CVE-2023-22717_1_1.yaml
 ./poc/cve/CVE-2023-22717_1_2.yaml
 ./poc/cve/CVE-2023-22717_1_3.yaml
+./poc/cve/CVE-2023-22717_2.yaml
 ./poc/cve/CVE-2023-22717_3.yaml
 ./poc/cve/CVE-2023-22717_3_1.yaml
 ./poc/cve/CVE-2023-22717_3_2.yaml
@@ -223040,6 +223193,7 @@
 ./poc/cve/CVE-2023-22718_1_1.yaml
 ./poc/cve/CVE-2023-22718_1_2.yaml
 ./poc/cve/CVE-2023-22718_1_3.yaml
+./poc/cve/CVE-2023-22718_2.yaml
 ./poc/cve/CVE-2023-22718_3.yaml
 ./poc/cve/CVE-2023-22718_3_1.yaml
 ./poc/cve/CVE-2023-22718_3_2.yaml
@@ -223054,6 +223208,7 @@
 ./poc/cve/CVE-2023-22719_1_1.yaml
 ./poc/cve/CVE-2023-22719_1_2.yaml
 ./poc/cve/CVE-2023-22719_1_3.yaml
+./poc/cve/CVE-2023-22719_2.yaml
 ./poc/cve/CVE-2023-22719_2_1.yaml
 ./poc/cve/CVE-2023-22719_3.yaml
 ./poc/cve/CVE-2023-22719_3_1.yaml
@@ -223084,6 +223239,7 @@
 ./poc/cve/CVE-2023-22720_1_1.yaml
 ./poc/cve/CVE-2023-22720_1_2.yaml
 ./poc/cve/CVE-2023-22720_1_3.yaml
+./poc/cve/CVE-2023-22720_2.yaml
 ./poc/cve/CVE-2023-22720_3.yaml
 ./poc/cve/CVE-2023-22720_3_1.yaml
 ./poc/cve/CVE-2023-22720_3_2.yaml
@@ -223135,6 +223291,7 @@
 ./poc/cve/CVE-2023-2275_1_1.yaml
 ./poc/cve/CVE-2023-2275_1_2.yaml
 ./poc/cve/CVE-2023-2275_1_3.yaml
+./poc/cve/CVE-2023-2275_2.yaml
 ./poc/cve/CVE-2023-2275_2_1.yaml
 ./poc/cve/CVE-2023-2275_3.yaml
 ./poc/cve/CVE-2023-2275_3_1.yaml
@@ -223166,6 +223323,7 @@
 ./poc/cve/CVE-2023-2277_1_1.yaml
 ./poc/cve/CVE-2023-2277_1_2.yaml
 ./poc/cve/CVE-2023-2277_1_3.yaml
+./poc/cve/CVE-2023-2277_2.yaml
 ./poc/cve/CVE-2023-2277_4.yaml
 ./poc/cve/CVE-2023-2278-3dc969ce73279cb61f6318c35d3b7cf5.yaml
 ./poc/cve/CVE-2023-2278-3dc969ce73279cb61f6318c35d3b7cf5_1.yaml
@@ -223273,6 +223431,7 @@
 ./poc/cve/CVE-2023-2287_1_1.yaml
 ./poc/cve/CVE-2023-2287_1_2.yaml
 ./poc/cve/CVE-2023-2287_1_3.yaml
+./poc/cve/CVE-2023-2287_2.yaml
 ./poc/cve/CVE-2023-2287_2_1.yaml
 ./poc/cve/CVE-2023-2287_3.yaml
 ./poc/cve/CVE-2023-2287_3_1.yaml
@@ -223487,6 +223646,7 @@
 ./poc/cve/CVE-2023-2305_1_1.yaml
 ./poc/cve/CVE-2023-2305_1_2.yaml
 ./poc/cve/CVE-2023-2305_1_3.yaml
+./poc/cve/CVE-2023-2305_2.yaml
 ./poc/cve/CVE-2023-2305_2_1.yaml
 ./poc/cve/CVE-2023-2305_3.yaml
 ./poc/cve/CVE-2023-2305_3_1.yaml
@@ -223589,6 +223749,7 @@
 ./poc/cve/CVE-2023-2321_1_1.yaml
 ./poc/cve/CVE-2023-2321_1_2.yaml
 ./poc/cve/CVE-2023-2321_1_3.yaml
+./poc/cve/CVE-2023-2321_2.yaml
 ./poc/cve/CVE-2023-2321_2_1.yaml
 ./poc/cve/CVE-2023-2321_3.yaml
 ./poc/cve/CVE-2023-2321_3_1.yaml
@@ -223608,6 +223769,7 @@
 ./poc/cve/CVE-2023-2324_1_1.yaml
 ./poc/cve/CVE-2023-2324_1_2.yaml
 ./poc/cve/CVE-2023-2324_1_3.yaml
+./poc/cve/CVE-2023-2324_2.yaml
 ./poc/cve/CVE-2023-2324_3.yaml
 ./poc/cve/CVE-2023-2324_4.yaml
 ./poc/cve/CVE-2023-2326-c080edb4c8dda922e9ed6b11444f41ca.yaml
@@ -223618,6 +223780,7 @@
 ./poc/cve/CVE-2023-2326_1_1.yaml
 ./poc/cve/CVE-2023-2326_1_2.yaml
 ./poc/cve/CVE-2023-2326_1_3.yaml
+./poc/cve/CVE-2023-2326_2.yaml
 ./poc/cve/CVE-2023-2326_3.yaml
 ./poc/cve/CVE-2023-2326_3_1.yaml
 ./poc/cve/CVE-2023-2326_3_2.yaml
@@ -223786,6 +223949,7 @@
 ./poc/cve/CVE-2023-23490_1.yaml
 ./poc/cve/CVE-2023-23490_1_2.yaml
 ./poc/cve/CVE-2023-23490_1_3.yaml
+./poc/cve/CVE-2023-23490_2.yaml
 ./poc/cve/CVE-2023-23490_2_1.yaml
 ./poc/cve/CVE-2023-23490_3.yaml
 ./poc/cve/CVE-2023-23491-250de3e5d05a6f3a569a6b02bc070712.yaml
@@ -223993,6 +224157,7 @@
 ./poc/cve/CVE-2023-23639_1_1.yaml
 ./poc/cve/CVE-2023-23639_1_2.yaml
 ./poc/cve/CVE-2023-23639_1_3.yaml
+./poc/cve/CVE-2023-23639_2.yaml
 ./poc/cve/CVE-2023-23639_3.yaml
 ./poc/cve/CVE-2023-23639_3_1.yaml
 ./poc/cve/CVE-2023-23639_3_2.yaml
@@ -224023,6 +224188,7 @@
 ./poc/cve/CVE-2023-23641_1.yaml
 ./poc/cve/CVE-2023-23641_1_1.yaml
 ./poc/cve/CVE-2023-23641_1_2.yaml
+./poc/cve/CVE-2023-23641_2.yaml
 ./poc/cve/CVE-2023-23641_2_1.yaml
 ./poc/cve/CVE-2023-23641_4.yaml
 ./poc/cve/CVE-2023-23642-1558937979949eb82a0ea2cc019dab0f.yaml
@@ -224070,6 +224236,7 @@
 ./poc/cve/CVE-2023-23645_1_1.yaml
 ./poc/cve/CVE-2023-23645_1_2.yaml
 ./poc/cve/CVE-2023-23645_1_3.yaml
+./poc/cve/CVE-2023-23645_2.yaml
 ./poc/cve/CVE-2023-23645_3.yaml
 ./poc/cve/CVE-2023-23645_3_1.yaml
 ./poc/cve/CVE-2023-23645_3_2.yaml
@@ -224084,6 +224251,7 @@
 ./poc/cve/CVE-2023-23646_1.yaml
 ./poc/cve/CVE-2023-23646_1_1.yaml
 ./poc/cve/CVE-2023-23646_1_3.yaml
+./poc/cve/CVE-2023-23646_2.yaml
 ./poc/cve/CVE-2023-23646_3.yaml
 ./poc/cve/CVE-2023-23646_3_1.yaml
 ./poc/cve/CVE-2023-23646_3_2.yaml
@@ -224125,6 +224293,7 @@
 ./poc/cve/CVE-2023-23649_1.yaml
 ./poc/cve/CVE-2023-23649_1_1.yaml
 ./poc/cve/CVE-2023-23649_1_3.yaml
+./poc/cve/CVE-2023-23649_2.yaml
 ./poc/cve/CVE-2023-23649_2_1.yaml
 ./poc/cve/CVE-2023-23649_3.yaml
 ./poc/cve/CVE-2023-23649_3_1.yaml
@@ -224187,6 +224356,7 @@
 ./poc/cve/CVE-2023-23653_1.yaml
 ./poc/cve/CVE-2023-23653_1_1.yaml
 ./poc/cve/CVE-2023-23653_1_3.yaml
+./poc/cve/CVE-2023-23653_2.yaml
 ./poc/cve/CVE-2023-23653_2_1.yaml
 ./poc/cve/CVE-2023-23653_3.yaml
 ./poc/cve/CVE-2023-23653_3_1.yaml
@@ -224228,6 +224398,7 @@
 ./poc/cve/CVE-2023-23656_1_1.yaml
 ./poc/cve/CVE-2023-23656_1_2.yaml
 ./poc/cve/CVE-2023-23656_1_3.yaml
+./poc/cve/CVE-2023-23656_2.yaml
 ./poc/cve/CVE-2023-23656_2_1.yaml
 ./poc/cve/CVE-2023-23657-54faeed0004587db38db0abc2b7226fd.yaml
 ./poc/cve/CVE-2023-23657-54faeed0004587db38db0abc2b7226fd_1.yaml
@@ -224256,6 +224427,7 @@
 ./poc/cve/CVE-2023-23659_1_1.yaml
 ./poc/cve/CVE-2023-23659_1_2.yaml
 ./poc/cve/CVE-2023-23659_1_3.yaml
+./poc/cve/CVE-2023-23659_2.yaml
 ./poc/cve/CVE-2023-23659_2_1.yaml
 ./poc/cve/CVE-2023-23659_4.yaml
 ./poc/cve/CVE-2023-23660-af29b47997c2987b4562257c21b00824.yaml
@@ -224350,6 +224522,7 @@
 ./poc/cve/CVE-2023-23667_1.yaml
 ./poc/cve/CVE-2023-23667_1_1.yaml
 ./poc/cve/CVE-2023-23667_1_2.yaml
+./poc/cve/CVE-2023-23667_2.yaml
 ./poc/cve/CVE-2023-23667_2_1.yaml
 ./poc/cve/CVE-2023-23667_3.yaml
 ./poc/cve/CVE-2023-23667_3_1.yaml
@@ -224430,6 +224603,7 @@
 ./poc/cve/CVE-2023-23673-54dc01cb384ba3b9af7d52712abd462c_3.yaml
 ./poc/cve/CVE-2023-23673-i_recommend_this-cc74e973-90ab-4678-a035-82b4b2b85604.yaml
 ./poc/cve/CVE-2023-23673.yaml
+./poc/cve/CVE-2023-23673_1.yaml
 ./poc/cve/CVE-2023-23673_1_1.yaml
 ./poc/cve/CVE-2023-23673_2.yaml
 ./poc/cve/CVE-2023-23673_2_1.yaml
@@ -224483,6 +224657,7 @@
 ./poc/cve/CVE-2023-23677_1.yaml
 ./poc/cve/CVE-2023-23677_1_1.yaml
 ./poc/cve/CVE-2023-23677_1_2.yaml
+./poc/cve/CVE-2023-23677_2.yaml
 ./poc/cve/CVE-2023-23677_2_1.yaml
 ./poc/cve/CVE-2023-23677_3.yaml
 ./poc/cve/CVE-2023-23677_3_1.yaml
@@ -224530,6 +224705,7 @@
 ./poc/cve/CVE-2023-23680_1_1.yaml
 ./poc/cve/CVE-2023-23680_1_2.yaml
 ./poc/cve/CVE-2023-23680_1_3.yaml
+./poc/cve/CVE-2023-23680_2.yaml
 ./poc/cve/CVE-2023-23680_2_1.yaml
 ./poc/cve/CVE-2023-23680_3.yaml
 ./poc/cve/CVE-2023-23680_3_1.yaml
@@ -224544,6 +224720,7 @@
 ./poc/cve/CVE-2023-23681_1.yaml
 ./poc/cve/CVE-2023-23681_1_1.yaml
 ./poc/cve/CVE-2023-23681_1_3.yaml
+./poc/cve/CVE-2023-23681_2.yaml
 ./poc/cve/CVE-2023-23681_2_1.yaml
 ./poc/cve/CVE-2023-23681_3.yaml
 ./poc/cve/CVE-2023-23681_3_1.yaml
@@ -224560,6 +224737,7 @@
 ./poc/cve/CVE-2023-23682_1_1.yaml
 ./poc/cve/CVE-2023-23682_1_2.yaml
 ./poc/cve/CVE-2023-23682_1_3.yaml
+./poc/cve/CVE-2023-23682_2.yaml
 ./poc/cve/CVE-2023-23682_2_1.yaml
 ./poc/cve/CVE-2023-23682_3.yaml
 ./poc/cve/CVE-2023-23682_3_1.yaml
@@ -224603,6 +224781,7 @@
 ./poc/cve/CVE-2023-23685_1_1.yaml
 ./poc/cve/CVE-2023-23685_1_2.yaml
 ./poc/cve/CVE-2023-23685_1_3.yaml
+./poc/cve/CVE-2023-23685_2.yaml
 ./poc/cve/CVE-2023-23685_2_1.yaml
 ./poc/cve/CVE-2023-23686-12ef9c2ed9541a4ee4a0e538831fcc45.yaml
 ./poc/cve/CVE-2023-23686-12ef9c2ed9541a4ee4a0e538831fcc45_1.yaml
@@ -224624,6 +224803,7 @@
 ./poc/cve/CVE-2023-23687_1.yaml
 ./poc/cve/CVE-2023-23687_1_1.yaml
 ./poc/cve/CVE-2023-23687_1_2.yaml
+./poc/cve/CVE-2023-23687_2.yaml
 ./poc/cve/CVE-2023-23687_2_1.yaml
 ./poc/cve/CVE-2023-23687_3.yaml
 ./poc/cve/CVE-2023-23687_3_1.yaml
@@ -224669,6 +224849,7 @@
 ./poc/cve/CVE-2023-23700_1_1.yaml
 ./poc/cve/CVE-2023-23700_1_2.yaml
 ./poc/cve/CVE-2023-23700_1_3.yaml
+./poc/cve/CVE-2023-23700_2.yaml
 ./poc/cve/CVE-2023-23700_2_1.yaml
 ./poc/cve/CVE-2023-23700_4.yaml
 ./poc/cve/CVE-2023-23701-5e1a7977fb07b37cd95f1435d321f280.yaml
@@ -224734,6 +224915,7 @@
 ./poc/cve/CVE-2023-23705_1_1.yaml
 ./poc/cve/CVE-2023-23705_1_2.yaml
 ./poc/cve/CVE-2023-23705_1_3.yaml
+./poc/cve/CVE-2023-23705_2.yaml
 ./poc/cve/CVE-2023-23705_2_1.yaml
 ./poc/cve/CVE-2023-23705_3.yaml
 ./poc/cve/CVE-2023-23705_3_1.yaml
@@ -224818,6 +225000,7 @@
 ./poc/cve/CVE-2023-23711_1_1.yaml
 ./poc/cve/CVE-2023-23711_1_2.yaml
 ./poc/cve/CVE-2023-23711_1_3.yaml
+./poc/cve/CVE-2023-23711_2.yaml
 ./poc/cve/CVE-2023-23711_3.yaml
 ./poc/cve/CVE-2023-23712-9955347e9557335152ae09147c58f4ee.yaml
 ./poc/cve/CVE-2023-23712-9955347e9557335152ae09147c58f4ee_1.yaml
@@ -224929,6 +225112,7 @@
 ./poc/cve/CVE-2023-23719_1_1.yaml
 ./poc/cve/CVE-2023-23719_1_2.yaml
 ./poc/cve/CVE-2023-23719_1_3.yaml
+./poc/cve/CVE-2023-23719_2.yaml
 ./poc/cve/CVE-2023-23719_2_1.yaml
 ./poc/cve/CVE-2023-23719_4.yaml
 ./poc/cve/CVE-2023-23720-8678a918c609f3f2223283adcb9c2df3.yaml
@@ -224940,6 +225124,7 @@
 ./poc/cve/CVE-2023-23720_1.yaml
 ./poc/cve/CVE-2023-23720_1_2.yaml
 ./poc/cve/CVE-2023-23720_1_3.yaml
+./poc/cve/CVE-2023-23720_2.yaml
 ./poc/cve/CVE-2023-23720_3.yaml
 ./poc/cve/CVE-2023-23720_4.yaml
 ./poc/cve/CVE-2023-23721-20d6658972e6a354f6239873f8d54242.yaml
@@ -224966,6 +225151,7 @@
 ./poc/cve/CVE-2023-23722_1_1.yaml
 ./poc/cve/CVE-2023-23722_1_2.yaml
 ./poc/cve/CVE-2023-23722_1_3.yaml
+./poc/cve/CVE-2023-23722_2.yaml
 ./poc/cve/CVE-2023-23722_3.yaml
 ./poc/cve/CVE-2023-23723-14d2b8867b5e19718f781dd0497a9125.yaml
 ./poc/cve/CVE-2023-23723-14d2b8867b5e19718f781dd0497a9125_1.yaml
@@ -224976,6 +225162,7 @@
 ./poc/cve/CVE-2023-23723_1.yaml
 ./poc/cve/CVE-2023-23723_1_1.yaml
 ./poc/cve/CVE-2023-23723_1_2.yaml
+./poc/cve/CVE-2023-23723_2.yaml
 ./poc/cve/CVE-2023-23723_2_1.yaml
 ./poc/cve/CVE-2023-23723_4.yaml
 ./poc/cve/CVE-2023-23724-843676840e41c565fcf81224435726a9.yaml
@@ -225088,6 +225275,7 @@
 ./poc/cve/CVE-2023-23731_1_1.yaml
 ./poc/cve/CVE-2023-23731_1_2.yaml
 ./poc/cve/CVE-2023-23731_1_3.yaml
+./poc/cve/CVE-2023-23731_2.yaml
 ./poc/cve/CVE-2023-23731_2_1.yaml
 ./poc/cve/CVE-2023-23731_3.yaml
 ./poc/cve/CVE-2023-23732-6d2ec3756b3293f1f7eb556430ebce1a.yaml
@@ -225145,6 +225333,7 @@
 ./poc/cve/CVE-2023-23735_1_1.yaml
 ./poc/cve/CVE-2023-23735_1_2.yaml
 ./poc/cve/CVE-2023-23735_1_3.yaml
+./poc/cve/CVE-2023-23735_2.yaml
 ./poc/cve/CVE-2023-23735_3.yaml
 ./poc/cve/CVE-2023-23737-18b909e75d0e5dbd658afb82cf127284.yaml
 ./poc/cve/CVE-2023-23737-18b909e75d0e5dbd658afb82cf127284_1.yaml
@@ -225152,6 +225341,7 @@
 ./poc/cve/CVE-2023-23737-18b909e75d0e5dbd658afb82cf127284_3.yaml
 ./poc/cve/CVE-2023-23737-mainwp_broken_links_checker_extension-073a3b48-7c21-4511-a8e4-3443ef05fd0b.yaml
 ./poc/cve/CVE-2023-23737.yaml
+./poc/cve/CVE-2023-23737_1.yaml
 ./poc/cve/CVE-2023-23737_1_1.yaml
 ./poc/cve/CVE-2023-23737_2.yaml
 ./poc/cve/CVE-2023-23737_3.yaml
@@ -225285,6 +225475,7 @@
 ./poc/cve/CVE-2023-23787_1_1.yaml
 ./poc/cve/CVE-2023-23787_1_2.yaml
 ./poc/cve/CVE-2023-23787_1_3.yaml
+./poc/cve/CVE-2023-23787_2.yaml
 ./poc/cve/CVE-2023-23787_3.yaml
 ./poc/cve/CVE-2023-23787_4.yaml
 ./poc/cve/CVE-2023-23788-9e0826317a06745a698d00448dd9454b.yaml
@@ -225309,6 +225500,7 @@
 ./poc/cve/CVE-2023-23789_1_1.yaml
 ./poc/cve/CVE-2023-23789_1_2.yaml
 ./poc/cve/CVE-2023-23789_1_3.yaml
+./poc/cve/CVE-2023-23789_2.yaml
 ./poc/cve/CVE-2023-23789_2_1.yaml
 ./poc/cve/CVE-2023-23789_3.yaml
 ./poc/cve/CVE-2023-23789_3_1.yaml
@@ -225416,6 +225608,7 @@
 ./poc/cve/CVE-2023-23796_1.yaml
 ./poc/cve/CVE-2023-23796_1_1.yaml
 ./poc/cve/CVE-2023-23796_1_2.yaml
+./poc/cve/CVE-2023-23796_2.yaml
 ./poc/cve/CVE-2023-23796_2_1.yaml
 ./poc/cve/CVE-2023-23796_3.yaml
 ./poc/cve/CVE-2023-23796_3_1.yaml
@@ -225447,6 +225640,7 @@
 ./poc/cve/CVE-2023-23798_1_1.yaml
 ./poc/cve/CVE-2023-23798_1_2.yaml
 ./poc/cve/CVE-2023-23798_1_3.yaml
+./poc/cve/CVE-2023-23798_2.yaml
 ./poc/cve/CVE-2023-23798_3.yaml
 ./poc/cve/CVE-2023-23798_3_1.yaml
 ./poc/cve/CVE-2023-23798_3_2.yaml
@@ -225496,6 +225690,7 @@
 ./poc/cve/CVE-2023-23801_1_1.yaml
 ./poc/cve/CVE-2023-23801_1_2.yaml
 ./poc/cve/CVE-2023-23801_1_3.yaml
+./poc/cve/CVE-2023-23801_2.yaml
 ./poc/cve/CVE-2023-23801_3.yaml
 ./poc/cve/CVE-2023-23801_3_1.yaml
 ./poc/cve/CVE-2023-23801_3_2.yaml
@@ -225512,6 +225707,7 @@
 ./poc/cve/CVE-2023-23802_1_1.yaml
 ./poc/cve/CVE-2023-23802_1_2.yaml
 ./poc/cve/CVE-2023-23802_1_3.yaml
+./poc/cve/CVE-2023-23802_2.yaml
 ./poc/cve/CVE-2023-23802_3.yaml
 ./poc/cve/CVE-2023-23802_3_1.yaml
 ./poc/cve/CVE-2023-23802_3_2.yaml
@@ -225552,6 +225748,7 @@
 ./poc/cve/CVE-2023-23806_1_1.yaml
 ./poc/cve/CVE-2023-23806_1_2.yaml
 ./poc/cve/CVE-2023-23806_1_3.yaml
+./poc/cve/CVE-2023-23806_2.yaml
 ./poc/cve/CVE-2023-23806_2_1.yaml
 ./poc/cve/CVE-2023-23806_3.yaml
 ./poc/cve/CVE-2023-23807-34364335bf975f144297cc38a7ec2a08.yaml
@@ -225591,6 +225788,7 @@
 ./poc/cve/CVE-2023-23809_1_1.yaml
 ./poc/cve/CVE-2023-23809_1_2.yaml
 ./poc/cve/CVE-2023-23809_1_3.yaml
+./poc/cve/CVE-2023-23809_2.yaml
 ./poc/cve/CVE-2023-23809_2_1.yaml
 ./poc/cve/CVE-2023-23810-c8fa2539b20d9161d2eb66be34de89b1.yaml
 ./poc/cve/CVE-2023-23810-c8fa2539b20d9161d2eb66be34de89b1_1.yaml
@@ -225632,6 +225830,7 @@
 ./poc/cve/CVE-2023-23812_1_1.yaml
 ./poc/cve/CVE-2023-23812_1_2.yaml
 ./poc/cve/CVE-2023-23812_1_3.yaml
+./poc/cve/CVE-2023-23812_2.yaml
 ./poc/cve/CVE-2023-23812_2_1.yaml
 ./poc/cve/CVE-2023-23812_3.yaml
 ./poc/cve/CVE-2023-23812_3_1.yaml
@@ -225687,6 +225886,7 @@
 ./poc/cve/CVE-2023-23816_1_1.yaml
 ./poc/cve/CVE-2023-23816_1_2.yaml
 ./poc/cve/CVE-2023-23816_1_3.yaml
+./poc/cve/CVE-2023-23816_2.yaml
 ./poc/cve/CVE-2023-23816_2_1.yaml
 ./poc/cve/CVE-2023-23816_3.yaml
 ./poc/cve/CVE-2023-23816_3_1.yaml
@@ -225701,6 +225901,7 @@
 ./poc/cve/CVE-2023-23817_1.yaml
 ./poc/cve/CVE-2023-23817_1_2.yaml
 ./poc/cve/CVE-2023-23817_1_3.yaml
+./poc/cve/CVE-2023-23817_2.yaml
 ./poc/cve/CVE-2023-23817_3.yaml
 ./poc/cve/CVE-2023-23817_3_1.yaml
 ./poc/cve/CVE-2023-23817_3_2.yaml
@@ -225733,6 +225934,7 @@
 ./poc/cve/CVE-2023-23819_1_1.yaml
 ./poc/cve/CVE-2023-23819_1_2.yaml
 ./poc/cve/CVE-2023-23819_1_3.yaml
+./poc/cve/CVE-2023-23819_2.yaml
 ./poc/cve/CVE-2023-23819_2_1.yaml
 ./poc/cve/CVE-2023-23819_3.yaml
 ./poc/cve/CVE-2023-23820-ecb5b03dee9e6ad7359c7d5fc7dc3c9a.yaml
@@ -225756,6 +225958,7 @@
 ./poc/cve/CVE-2023-23821_1_1.yaml
 ./poc/cve/CVE-2023-23821_1_2.yaml
 ./poc/cve/CVE-2023-23821_1_3.yaml
+./poc/cve/CVE-2023-23821_2.yaml
 ./poc/cve/CVE-2023-23821_3.yaml
 ./poc/cve/CVE-2023-23822-fd3e9c4b2ddbe7c07e9bd6966ac124ae.yaml
 ./poc/cve/CVE-2023-23822-fd3e9c4b2ddbe7c07e9bd6966ac124ae_1.yaml
@@ -225767,6 +225970,7 @@
 ./poc/cve/CVE-2023-23822_1_1.yaml
 ./poc/cve/CVE-2023-23822_1_2.yaml
 ./poc/cve/CVE-2023-23822_1_3.yaml
+./poc/cve/CVE-2023-23822_2.yaml
 ./poc/cve/CVE-2023-23822_3.yaml
 ./poc/cve/CVE-2023-23822_3_1.yaml
 ./poc/cve/CVE-2023-23822_3_2.yaml
@@ -225796,6 +226000,7 @@
 ./poc/cve/CVE-2023-23824_1.yaml
 ./poc/cve/CVE-2023-23824_1_1.yaml
 ./poc/cve/CVE-2023-23824_1_2.yaml
+./poc/cve/CVE-2023-23824_2.yaml
 ./poc/cve/CVE-2023-23824_2_1.yaml
 ./poc/cve/CVE-2023-23825-c944377d2a1fb6e555e157460226226f.yaml
 ./poc/cve/CVE-2023-23825-c944377d2a1fb6e555e157460226226f_1.yaml
@@ -225817,6 +226022,7 @@
 ./poc/cve/CVE-2023-23826_1.yaml
 ./poc/cve/CVE-2023-23826_1_1.yaml
 ./poc/cve/CVE-2023-23826_1_2.yaml
+./poc/cve/CVE-2023-23826_2.yaml
 ./poc/cve/CVE-2023-23826_2_1.yaml
 ./poc/cve/CVE-2023-23826_3.yaml
 ./poc/cve/CVE-2023-23826_3_1.yaml
@@ -225862,6 +226068,7 @@
 ./poc/cve/CVE-2023-23829_1_1.yaml
 ./poc/cve/CVE-2023-23829_1_2.yaml
 ./poc/cve/CVE-2023-23829_1_3.yaml
+./poc/cve/CVE-2023-23829_2.yaml
 ./poc/cve/CVE-2023-23829_2_1.yaml
 ./poc/cve/CVE-2023-23829_4.yaml
 ./poc/cve/CVE-2023-23830-c49097b8ba7d920271aa9e2483d6746e.yaml
@@ -225874,6 +226081,7 @@
 ./poc/cve/CVE-2023-23830_1_1.yaml
 ./poc/cve/CVE-2023-23830_1_2.yaml
 ./poc/cve/CVE-2023-23830_1_3.yaml
+./poc/cve/CVE-2023-23830_2.yaml
 ./poc/cve/CVE-2023-23830_2_1.yaml
 ./poc/cve/CVE-2023-23830_3.yaml
 ./poc/cve/CVE-2023-23830_3_1.yaml
@@ -225902,6 +226110,7 @@
 ./poc/cve/CVE-2023-23832_1.yaml
 ./poc/cve/CVE-2023-23832_1_1.yaml
 ./poc/cve/CVE-2023-23832_1_2.yaml
+./poc/cve/CVE-2023-23832_2.yaml
 ./poc/cve/CVE-2023-23832_2_1.yaml
 ./poc/cve/CVE-2023-23832_4.yaml
 ./poc/cve/CVE-2023-23833-8487d58ca3c6e1fb06f0f5f1a172b582.yaml
@@ -225964,6 +226173,7 @@
 ./poc/cve/CVE-2023-23862_1_1.yaml
 ./poc/cve/CVE-2023-23862_1_2.yaml
 ./poc/cve/CVE-2023-23862_1_3.yaml
+./poc/cve/CVE-2023-23862_2.yaml
 ./poc/cve/CVE-2023-23862_2_1.yaml
 ./poc/cve/CVE-2023-23862_3.yaml
 ./poc/cve/CVE-2023-23862_3_1.yaml
@@ -226020,6 +226230,7 @@
 ./poc/cve/CVE-2023-23866_1.yaml
 ./poc/cve/CVE-2023-23866_1_1.yaml
 ./poc/cve/CVE-2023-23866_1_3.yaml
+./poc/cve/CVE-2023-23866_2.yaml
 ./poc/cve/CVE-2023-23866_2_1.yaml
 ./poc/cve/CVE-2023-23866_3.yaml
 ./poc/cve/CVE-2023-23866_3_1.yaml
@@ -226050,6 +226261,7 @@
 ./poc/cve/CVE-2023-23868_1.yaml
 ./poc/cve/CVE-2023-23868_1_1.yaml
 ./poc/cve/CVE-2023-23868_1_2.yaml
+./poc/cve/CVE-2023-23868_2.yaml
 ./poc/cve/CVE-2023-23868_2_1.yaml
 ./poc/cve/CVE-2023-23868_4.yaml
 ./poc/cve/CVE-2023-23869-469fb9a962cbd9953642727b9ae894f1.yaml
@@ -226074,6 +226286,7 @@
 ./poc/cve/CVE-2023-23870_1_1.yaml
 ./poc/cve/CVE-2023-23870_1_2.yaml
 ./poc/cve/CVE-2023-23870_1_3.yaml
+./poc/cve/CVE-2023-23870_2.yaml
 ./poc/cve/CVE-2023-23870_3.yaml
 ./poc/cve/CVE-2023-23870_3_1.yaml
 ./poc/cve/CVE-2023-23870_3_2.yaml
@@ -226216,6 +226429,7 @@
 ./poc/cve/CVE-2023-23881_1_1.yaml
 ./poc/cve/CVE-2023-23881_1_2.yaml
 ./poc/cve/CVE-2023-23881_1_3.yaml
+./poc/cve/CVE-2023-23881_2.yaml
 ./poc/cve/CVE-2023-23881_3.yaml
 ./poc/cve/CVE-2023-23882-1d119ea348847f74a51380abd6d78569.yaml
 ./poc/cve/CVE-2023-23882-1d119ea348847f74a51380abd6d78569_1.yaml
@@ -226257,6 +226471,7 @@
 ./poc/cve/CVE-2023-23884_1_1.yaml
 ./poc/cve/CVE-2023-23884_1_2.yaml
 ./poc/cve/CVE-2023-23884_1_3.yaml
+./poc/cve/CVE-2023-23884_2.yaml
 ./poc/cve/CVE-2023-23884_2_1.yaml
 ./poc/cve/CVE-2023-23884_4.yaml
 ./poc/cve/CVE-2023-23885-342de3858c2f29c70eb3a79d69b2e039.yaml
@@ -226379,6 +226594,7 @@
 ./poc/cve/CVE-2023-23893_1_1.yaml
 ./poc/cve/CVE-2023-23893_1_2.yaml
 ./poc/cve/CVE-2023-23893_1_3.yaml
+./poc/cve/CVE-2023-23893_2.yaml
 ./poc/cve/CVE-2023-23893_2_1.yaml
 ./poc/cve/CVE-2023-23893_3.yaml
 ./poc/cve/CVE-2023-23893_3_2.yaml
@@ -226405,6 +226621,7 @@
 ./poc/cve/CVE-2023-23895_1_1.yaml
 ./poc/cve/CVE-2023-23895_1_2.yaml
 ./poc/cve/CVE-2023-23895_1_3.yaml
+./poc/cve/CVE-2023-23895_2.yaml
 ./poc/cve/CVE-2023-23895_2_1.yaml
 ./poc/cve/CVE-2023-23896-fd1c48496505106f9ac1f1f8d8ab3fd1.yaml
 ./poc/cve/CVE-2023-23896-fd1c48496505106f9ac1f1f8d8ab3fd1_1.yaml
@@ -226520,6 +226737,7 @@
 ./poc/cve/CVE-2023-23971_1_1.yaml
 ./poc/cve/CVE-2023-23971_1_2.yaml
 ./poc/cve/CVE-2023-23971_1_3.yaml
+./poc/cve/CVE-2023-23971_2.yaml
 ./poc/cve/CVE-2023-23971_3.yaml
 ./poc/cve/CVE-2023-23971_3_1.yaml
 ./poc/cve/CVE-2023-23971_3_2.yaml
@@ -226536,6 +226754,7 @@
 ./poc/cve/CVE-2023-23972_1_1.yaml
 ./poc/cve/CVE-2023-23972_1_2.yaml
 ./poc/cve/CVE-2023-23972_1_3.yaml
+./poc/cve/CVE-2023-23972_2.yaml
 ./poc/cve/CVE-2023-23972_3.yaml
 ./poc/cve/CVE-2023-23972_4.yaml
 ./poc/cve/CVE-2023-23973-6c036c0e70ea547e9408009dd3e0e766.yaml
@@ -226623,6 +226842,7 @@
 ./poc/cve/CVE-2023-23978_1_1.yaml
 ./poc/cve/CVE-2023-23978_1_2.yaml
 ./poc/cve/CVE-2023-23978_1_3.yaml
+./poc/cve/CVE-2023-23978_2.yaml
 ./poc/cve/CVE-2023-23978_2_1.yaml
 ./poc/cve/CVE-2023-23979-362095fd07938605cd77643b8beee667.yaml
 ./poc/cve/CVE-2023-23979-362095fd07938605cd77643b8beee667_1.yaml
@@ -226657,6 +226877,7 @@
 ./poc/cve/CVE-2023-23980_1_1.yaml
 ./poc/cve/CVE-2023-23980_1_2.yaml
 ./poc/cve/CVE-2023-23980_1_3.yaml
+./poc/cve/CVE-2023-23980_2.yaml
 ./poc/cve/CVE-2023-23980_3.yaml
 ./poc/cve/CVE-2023-23980_3_1.yaml
 ./poc/cve/CVE-2023-23980_3_2.yaml
@@ -226671,6 +226892,7 @@
 ./poc/cve/CVE-2023-23981_1.yaml
 ./poc/cve/CVE-2023-23981_1_2.yaml
 ./poc/cve/CVE-2023-23981_1_3.yaml
+./poc/cve/CVE-2023-23981_2.yaml
 ./poc/cve/CVE-2023-23981_2_1.yaml
 ./poc/cve/CVE-2023-23981_4.yaml
 ./poc/cve/CVE-2023-23982-a3b441344e46b6afb86f50da08b3ba44.yaml
@@ -226683,6 +226905,7 @@
 ./poc/cve/CVE-2023-23982_1_1.yaml
 ./poc/cve/CVE-2023-23982_1_2.yaml
 ./poc/cve/CVE-2023-23982_1_3.yaml
+./poc/cve/CVE-2023-23982_2.yaml
 ./poc/cve/CVE-2023-23982_2_1.yaml
 ./poc/cve/CVE-2023-23982_4.yaml
 ./poc/cve/CVE-2023-23983-6d4b3e88ad8bdba15a1eeb9b0c2eab90.yaml
@@ -226720,6 +226943,7 @@
 ./poc/cve/CVE-2023-23985_1.yaml
 ./poc/cve/CVE-2023-23985_1_1.yaml
 ./poc/cve/CVE-2023-23985_1_3.yaml
+./poc/cve/CVE-2023-23985_2.yaml
 ./poc/cve/CVE-2023-23985_3.yaml
 ./poc/cve/CVE-2023-23985_3_1.yaml
 ./poc/cve/CVE-2023-23985_3_2.yaml
@@ -226734,6 +226958,7 @@
 ./poc/cve/CVE-2023-23986_1_1.yaml
 ./poc/cve/CVE-2023-23986_1_2.yaml
 ./poc/cve/CVE-2023-23986_1_3.yaml
+./poc/cve/CVE-2023-23986_2.yaml
 ./poc/cve/CVE-2023-23986_2_1.yaml
 ./poc/cve/CVE-2023-23986_4.yaml
 ./poc/cve/CVE-2023-23987-f742f916a30d25b2dea3e65e0680e6f2.yaml
@@ -226916,6 +227141,7 @@
 ./poc/cve/CVE-2023-2399_1.yaml
 ./poc/cve/CVE-2023-2399_1_1.yaml
 ./poc/cve/CVE-2023-2399_1_3.yaml
+./poc/cve/CVE-2023-2399_2.yaml
 ./poc/cve/CVE-2023-2399_2_1.yaml
 ./poc/cve/CVE-2023-2399_3.yaml
 ./poc/cve/CVE-2023-2399_3_1.yaml
@@ -226980,6 +227206,7 @@
 ./poc/cve/CVE-2023-24003_1_1.yaml
 ./poc/cve/CVE-2023-24003_1_2.yaml
 ./poc/cve/CVE-2023-24003_1_3.yaml
+./poc/cve/CVE-2023-24003_2.yaml
 ./poc/cve/CVE-2023-24003_2_1.yaml
 ./poc/cve/CVE-2023-24003_3.yaml
 ./poc/cve/CVE-2023-24003_3_1.yaml
@@ -227051,6 +227278,7 @@
 ./poc/cve/CVE-2023-24008_1.yaml
 ./poc/cve/CVE-2023-24008_1_1.yaml
 ./poc/cve/CVE-2023-24008_1_2.yaml
+./poc/cve/CVE-2023-24008_2.yaml
 ./poc/cve/CVE-2023-24008_3.yaml
 ./poc/cve/CVE-2023-24009-a50a4502408cd857b35d11059691372e.yaml
 ./poc/cve/CVE-2023-24009-a50a4502408cd857b35d11059691372e_1.yaml
@@ -227061,6 +227289,7 @@
 ./poc/cve/CVE-2023-24009_1_1.yaml
 ./poc/cve/CVE-2023-24009_1_2.yaml
 ./poc/cve/CVE-2023-24009_1_3.yaml
+./poc/cve/CVE-2023-24009_2.yaml
 ./poc/cve/CVE-2023-24009_3.yaml
 ./poc/cve/CVE-2023-2401-6b1915414cb3bd02a30cb28b5e305c3b.yaml
 ./poc/cve/CVE-2023-2401-6b1915414cb3bd02a30cb28b5e305c3b_1.yaml
@@ -227071,6 +227300,7 @@
 ./poc/cve/CVE-2023-2401_1.yaml
 ./poc/cve/CVE-2023-2401_1_1.yaml
 ./poc/cve/CVE-2023-2401_1_2.yaml
+./poc/cve/CVE-2023-2401_2.yaml
 ./poc/cve/CVE-2023-2401_3.yaml
 ./poc/cve/CVE-2023-2401_4.yaml
 ./poc/cve/CVE-2023-2402-4c90d8b8172934a37b9686c807e25bd4.yaml
@@ -227083,6 +227313,7 @@
 ./poc/cve/CVE-2023-2402_1_1.yaml
 ./poc/cve/CVE-2023-2402_1_2.yaml
 ./poc/cve/CVE-2023-2402_1_3.yaml
+./poc/cve/CVE-2023-2402_2.yaml
 ./poc/cve/CVE-2023-2402_2_1.yaml
 ./poc/cve/CVE-2023-2402_3.yaml
 ./poc/cve/CVE-2023-2402_3_1.yaml
@@ -227272,6 +227503,7 @@
 ./poc/cve/CVE-2023-2433-c213c7492bc49218ffd8a02e8dd922f7_3.yaml
 ./poc/cve/CVE-2023-2433-yet_another_related_posts_plugin-35bd7462-8dab-43b2-9941-fef6f826cfdc.yaml
 ./poc/cve/CVE-2023-2433.yaml
+./poc/cve/CVE-2023-2433_1.yaml
 ./poc/cve/CVE-2023-2433_1_1.yaml
 ./poc/cve/CVE-2023-2433_2.yaml
 ./poc/cve/CVE-2023-2433_2_1.yaml
@@ -227350,6 +227582,7 @@
 ./poc/cve/CVE-2023-24372_1_1.yaml
 ./poc/cve/CVE-2023-24372_1_2.yaml
 ./poc/cve/CVE-2023-24372_1_3.yaml
+./poc/cve/CVE-2023-24372_2.yaml
 ./poc/cve/CVE-2023-24372_2_1.yaml
 ./poc/cve/CVE-2023-24372_3.yaml
 ./poc/cve/CVE-2023-24372_3_1.yaml
@@ -227402,6 +227635,7 @@
 ./poc/cve/CVE-2023-24376_1.yaml
 ./poc/cve/CVE-2023-24376_1_1.yaml
 ./poc/cve/CVE-2023-24376_1_2.yaml
+./poc/cve/CVE-2023-24376_2.yaml
 ./poc/cve/CVE-2023-24376_3.yaml
 ./poc/cve/CVE-2023-24376_3_1.yaml
 ./poc/cve/CVE-2023-24376_3_2.yaml
@@ -227499,6 +227733,7 @@
 ./poc/cve/CVE-2023-24383_1_1.yaml
 ./poc/cve/CVE-2023-24383_1_2.yaml
 ./poc/cve/CVE-2023-24383_1_3.yaml
+./poc/cve/CVE-2023-24383_2.yaml
 ./poc/cve/CVE-2023-24383_3.yaml
 ./poc/cve/CVE-2023-24383_4.yaml
 ./poc/cve/CVE-2023-24384-99ff6e13c39578612845c867c5013eea.yaml
@@ -227518,6 +227753,7 @@
 ./poc/cve/CVE-2023-24385-bc06e068f4d7fa3b6ea03ee3fc058d9f_3.yaml
 ./poc/cve/CVE-2023-24385-media_library_assistant-a1603dc9-7f5e-47e1-8a81-27bb4df1aa4f.yaml
 ./poc/cve/CVE-2023-24385.yaml
+./poc/cve/CVE-2023-24385_1.yaml
 ./poc/cve/CVE-2023-24385_2.yaml
 ./poc/cve/CVE-2023-24385_2_1.yaml
 ./poc/cve/CVE-2023-24385_2_2.yaml
@@ -227563,6 +227799,7 @@
 ./poc/cve/CVE-2023-24388_1_1.yaml
 ./poc/cve/CVE-2023-24388_1_2.yaml
 ./poc/cve/CVE-2023-24388_1_3.yaml
+./poc/cve/CVE-2023-24388_2.yaml
 ./poc/cve/CVE-2023-24388_2_1.yaml
 ./poc/cve/CVE-2023-24388_3.yaml
 ./poc/cve/CVE-2023-24388_3_1.yaml
@@ -227586,6 +227823,7 @@
 ./poc/cve/CVE-2023-24389_3_2.yaml
 ./poc/cve/CVE-2023-24389_3_3.yaml
 ./poc/cve/CVE-2023-24389_4.yaml
+./poc/cve/CVE-2023-2438_1.yaml
 ./poc/cve/CVE-2023-2438_3.yaml
 ./poc/cve/CVE-2023-2439-ec676021ccd19270a76818870537346e.yaml
 ./poc/cve/CVE-2023-2439-ec676021ccd19270a76818870537346e_1.yaml
@@ -227601,6 +227839,7 @@
 ./poc/cve/CVE-2023-24390_1.yaml
 ./poc/cve/CVE-2023-24390_1_1.yaml
 ./poc/cve/CVE-2023-24390_1_3.yaml
+./poc/cve/CVE-2023-24390_2.yaml
 ./poc/cve/CVE-2023-24390_2_1.yaml
 ./poc/cve/CVE-2023-24390_3.yaml
 ./poc/cve/CVE-2023-24391-681af5fe33f73e747d04c52b39316168.yaml
@@ -227629,6 +227868,7 @@
 ./poc/cve/CVE-2023-24392_1_1.yaml
 ./poc/cve/CVE-2023-24392_1_2.yaml
 ./poc/cve/CVE-2023-24392_1_3.yaml
+./poc/cve/CVE-2023-24392_2.yaml
 ./poc/cve/CVE-2023-24392_2_1.yaml
 ./poc/cve/CVE-2023-24392_3.yaml
 ./poc/cve/CVE-2023-24393-7752f3adaffa0b1549519aa1471cffd6.yaml
@@ -227705,6 +227945,7 @@
 ./poc/cve/CVE-2023-24398_1_1.yaml
 ./poc/cve/CVE-2023-24398_1_2.yaml
 ./poc/cve/CVE-2023-24398_1_3.yaml
+./poc/cve/CVE-2023-24398_2.yaml
 ./poc/cve/CVE-2023-24398_2_1.yaml
 ./poc/cve/CVE-2023-24398_4.yaml
 ./poc/cve/CVE-2023-24399-8e984c98a6784cae7ef0dc18809b2095.yaml
@@ -227742,6 +227983,7 @@
 ./poc/cve/CVE-2023-24400_1.yaml
 ./poc/cve/CVE-2023-24400_1_1.yaml
 ./poc/cve/CVE-2023-24400_1_3.yaml
+./poc/cve/CVE-2023-24400_2.yaml
 ./poc/cve/CVE-2023-24400_2_1.yaml
 ./poc/cve/CVE-2023-24400_3.yaml
 ./poc/cve/CVE-2023-24400_3_1.yaml
@@ -227872,6 +228114,7 @@
 ./poc/cve/CVE-2023-24410-ddf6d2d55d5149874d4b46e3c6fd130f_2.yaml
 ./poc/cve/CVE-2023-24410-fluentform-954e7509-3ebf-429a-8c65-9825ea190d53.yaml
 ./poc/cve/CVE-2023-24410.yaml
+./poc/cve/CVE-2023-24410_1.yaml
 ./poc/cve/CVE-2023-24410_2.yaml
 ./poc/cve/CVE-2023-24410_2_1.yaml
 ./poc/cve/CVE-2023-24410_2_2.yaml
@@ -227949,6 +228192,7 @@
 ./poc/cve/CVE-2023-24416_1_1.yaml
 ./poc/cve/CVE-2023-24416_1_2.yaml
 ./poc/cve/CVE-2023-24416_1_3.yaml
+./poc/cve/CVE-2023-24416_2.yaml
 ./poc/cve/CVE-2023-24416_3.yaml
 ./poc/cve/CVE-2023-24416_4.yaml
 ./poc/cve/CVE-2023-24417-7970b7b73ac828e6fe593c935aa1c26e.yaml
@@ -227961,6 +228205,7 @@
 ./poc/cve/CVE-2023-24417_1_1.yaml
 ./poc/cve/CVE-2023-24417_1_2.yaml
 ./poc/cve/CVE-2023-24417_1_3.yaml
+./poc/cve/CVE-2023-24417_2.yaml
 ./poc/cve/CVE-2023-24417_3.yaml
 ./poc/cve/CVE-2023-24417_3_1.yaml
 ./poc/cve/CVE-2023-24417_3_2.yaml
@@ -227976,6 +228221,7 @@
 ./poc/cve/CVE-2023-24418_1_1.yaml
 ./poc/cve/CVE-2023-24418_1_2.yaml
 ./poc/cve/CVE-2023-24418_1_3.yaml
+./poc/cve/CVE-2023-24418_2.yaml
 ./poc/cve/CVE-2023-24418_3.yaml
 ./poc/cve/CVE-2023-24418_4.yaml
 ./poc/cve/CVE-2023-24419-5158f0f82701fd8029982d9ba7ebcf22.yaml
@@ -228104,6 +228350,7 @@
 ./poc/cve/CVE-2023-2450_1_1.yaml
 ./poc/cve/CVE-2023-2450_1_2.yaml
 ./poc/cve/CVE-2023-2450_1_3.yaml
+./poc/cve/CVE-2023-2450_2.yaml
 ./poc/cve/CVE-2023-2450_3.yaml
 ./poc/cve/CVE-2023-2450_4.yaml
 ./poc/cve/CVE-2023-2452-1237b7baa02c05a017d9336dd9f23add.yaml
@@ -228271,6 +228518,7 @@
 ./poc/cve/CVE-2023-2482_1.yaml
 ./poc/cve/CVE-2023-2482_1_1.yaml
 ./poc/cve/CVE-2023-2482_1_2.yaml
+./poc/cve/CVE-2023-2482_2.yaml
 ./poc/cve/CVE-2023-2482_3.yaml
 ./poc/cve/CVE-2023-2482_3_1.yaml
 ./poc/cve/CVE-2023-2482_3_3.yaml
@@ -228388,6 +228636,7 @@
 ./poc/cve/CVE-2023-2495_1.yaml
 ./poc/cve/CVE-2023-2495_1_2.yaml
 ./poc/cve/CVE-2023-2495_1_3.yaml
+./poc/cve/CVE-2023-2495_2.yaml
 ./poc/cve/CVE-2023-2495_2_1.yaml
 ./poc/cve/CVE-2023-2495_4.yaml
 ./poc/cve/CVE-2023-2496-c65a2fd160f67e5e34e68a8d5ab6547a.yaml
@@ -228424,6 +228673,7 @@
 ./poc/cve/CVE-2023-2498_1.yaml
 ./poc/cve/CVE-2023-2498_1_1.yaml
 ./poc/cve/CVE-2023-2498_1_3.yaml
+./poc/cve/CVE-2023-2498_2.yaml
 ./poc/cve/CVE-2023-2498_2_1.yaml
 ./poc/cve/CVE-2023-2498_3.yaml
 ./poc/cve/CVE-2023-2499-318033f9e978fc5288fda46153323e7b.yaml
@@ -228530,6 +228780,7 @@
 ./poc/cve/CVE-2023-25024_1.yaml
 ./poc/cve/CVE-2023-25024_1_1.yaml
 ./poc/cve/CVE-2023-25024_1_2.yaml
+./poc/cve/CVE-2023-25024_2.yaml
 ./poc/cve/CVE-2023-25024_2_1.yaml
 ./poc/cve/CVE-2023-25025-15a400d0600c577acb4c60d679a71b65.yaml
 ./poc/cve/CVE-2023-25025-15a400d0600c577acb4c60d679a71b65_1.yaml
@@ -228569,6 +228820,7 @@
 ./poc/cve/CVE-2023-25027_1_1.yaml
 ./poc/cve/CVE-2023-25027_1_2.yaml
 ./poc/cve/CVE-2023-25027_1_3.yaml
+./poc/cve/CVE-2023-25027_2.yaml
 ./poc/cve/CVE-2023-25027_2_1.yaml
 ./poc/cve/CVE-2023-25028-cc_custom_taxonmy-facfa21a-4136-4161-ac39-8b18948ec073.yaml
 ./poc/cve/CVE-2023-25028-f466bd761e508a56c84a4d0c3021701f.yaml
@@ -228647,6 +228899,7 @@
 ./poc/cve/CVE-2023-25034_1_1.yaml
 ./poc/cve/CVE-2023-25034_1_2.yaml
 ./poc/cve/CVE-2023-25034_1_3.yaml
+./poc/cve/CVE-2023-25034_2.yaml
 ./poc/cve/CVE-2023-25034_3.yaml
 ./poc/cve/CVE-2023-25034_3_1.yaml
 ./poc/cve/CVE-2023-25034_3_2.yaml
@@ -228670,6 +228923,7 @@
 ./poc/cve/CVE-2023-25036-b2d4c40e6fc11d9f299990cbd8fbaa07_3.yaml
 ./poc/cve/CVE-2023-25036-spoontalk_social_media_icons_widget-8bb5abff-d762-459a-b96c-5cbbb9f5a22e.yaml
 ./poc/cve/CVE-2023-25036.yaml
+./poc/cve/CVE-2023-25036_1.yaml
 ./poc/cve/CVE-2023-25036_2.yaml
 ./poc/cve/CVE-2023-25037-108056de40d8ccda7db4d75edfe5bab1.yaml
 ./poc/cve/CVE-2023-25037-108056de40d8ccda7db4d75edfe5bab1_1.yaml
@@ -228830,6 +229084,7 @@
 ./poc/cve/CVE-2023-25047_1_1.yaml
 ./poc/cve/CVE-2023-25047_1_2.yaml
 ./poc/cve/CVE-2023-25047_1_3.yaml
+./poc/cve/CVE-2023-25047_2.yaml
 ./poc/cve/CVE-2023-25047_2_1.yaml
 ./poc/cve/CVE-2023-25047_3.yaml
 ./poc/cve/CVE-2023-25047_3_1.yaml
@@ -228861,6 +229116,7 @@
 ./poc/cve/CVE-2023-25049_1.yaml
 ./poc/cve/CVE-2023-25049_1_2.yaml
 ./poc/cve/CVE-2023-25049_1_3.yaml
+./poc/cve/CVE-2023-25049_2.yaml
 ./poc/cve/CVE-2023-25049_3.yaml
 ./poc/cve/CVE-2023-25049_3_1.yaml
 ./poc/cve/CVE-2023-25049_3_2.yaml
@@ -228887,6 +229143,7 @@
 ./poc/cve/CVE-2023-25051_1_1.yaml
 ./poc/cve/CVE-2023-25051_1_2.yaml
 ./poc/cve/CVE-2023-25051_1_3.yaml
+./poc/cve/CVE-2023-25051_2.yaml
 ./poc/cve/CVE-2023-25051_2_1.yaml
 ./poc/cve/CVE-2023-25052-493590e0f1568b168288a42a1bd24fd6.yaml
 ./poc/cve/CVE-2023-25052-493590e0f1568b168288a42a1bd24fd6_1.yaml
@@ -228898,6 +229155,7 @@
 ./poc/cve/CVE-2023-25052_1_1.yaml
 ./poc/cve/CVE-2023-25052_1_2.yaml
 ./poc/cve/CVE-2023-25052_1_3.yaml
+./poc/cve/CVE-2023-25052_2.yaml
 ./poc/cve/CVE-2023-25052_2_1.yaml
 ./poc/cve/CVE-2023-25052_3.yaml
 ./poc/cve/CVE-2023-25052_3_1.yaml
@@ -228910,6 +229168,7 @@
 ./poc/cve/CVE-2023-25054-0a974613493fef16278350638d0e4cd9_3.yaml
 ./poc/cve/CVE-2023-25054-rsvpmaker-647cc71d-4d3a-4722-b498-baaee2450809.yaml
 ./poc/cve/CVE-2023-25054.yaml
+./poc/cve/CVE-2023-25054_1.yaml
 ./poc/cve/CVE-2023-25054_2.yaml
 ./poc/cve/CVE-2023-25054_2_1.yaml
 ./poc/cve/CVE-2023-25054_2_2.yaml
@@ -228925,6 +229184,7 @@
 ./poc/cve/CVE-2023-25055_1_1.yaml
 ./poc/cve/CVE-2023-25055_1_2.yaml
 ./poc/cve/CVE-2023-25055_1_3.yaml
+./poc/cve/CVE-2023-25055_2.yaml
 ./poc/cve/CVE-2023-25055_2_1.yaml
 ./poc/cve/CVE-2023-25055_4.yaml
 ./poc/cve/CVE-2023-25056-ca6a9f1f8a5552dc214af028f3703d1d.yaml
@@ -228963,6 +229223,7 @@
 ./poc/cve/CVE-2023-25058_1.yaml
 ./poc/cve/CVE-2023-25058_1_1.yaml
 ./poc/cve/CVE-2023-25058_1_2.yaml
+./poc/cve/CVE-2023-25058_2.yaml
 ./poc/cve/CVE-2023-25058_2_1.yaml
 ./poc/cve/CVE-2023-25058_3.yaml
 ./poc/cve/CVE-2023-25058_3_2.yaml
@@ -228989,6 +229250,7 @@
 ./poc/cve/CVE-2023-25060_1_1.yaml
 ./poc/cve/CVE-2023-25060_1_2.yaml
 ./poc/cve/CVE-2023-25060_1_3.yaml
+./poc/cve/CVE-2023-25060_2.yaml
 ./poc/cve/CVE-2023-25060_2_1.yaml
 ./poc/cve/CVE-2023-25060_3.yaml
 ./poc/cve/CVE-2023-25060_3_1.yaml
@@ -229050,6 +229312,7 @@
 ./poc/cve/CVE-2023-25064_1_1.yaml
 ./poc/cve/CVE-2023-25064_1_2.yaml
 ./poc/cve/CVE-2023-25064_1_3.yaml
+./poc/cve/CVE-2023-25064_2.yaml
 ./poc/cve/CVE-2023-25064_2_1.yaml
 ./poc/cve/CVE-2023-25064_3.yaml
 ./poc/cve/CVE-2023-25064_3_1.yaml
@@ -229080,6 +229343,7 @@
 ./poc/cve/CVE-2023-25066_1_1.yaml
 ./poc/cve/CVE-2023-25066_1_2.yaml
 ./poc/cve/CVE-2023-25066_1_3.yaml
+./poc/cve/CVE-2023-25066_2.yaml
 ./poc/cve/CVE-2023-25066_3.yaml
 ./poc/cve/CVE-2023-25066_3_1.yaml
 ./poc/cve/CVE-2023-25066_3_2.yaml
@@ -229093,6 +229357,7 @@
 ./poc/cve/CVE-2023-25067_1.yaml
 ./poc/cve/CVE-2023-25067_1_2.yaml
 ./poc/cve/CVE-2023-25067_1_3.yaml
+./poc/cve/CVE-2023-25067_2.yaml
 ./poc/cve/CVE-2023-25067_2_1.yaml
 ./poc/cve/CVE-2023-25067_3.yaml
 ./poc/cve/CVE-2023-25067_3_1.yaml
@@ -229106,6 +229371,7 @@
 ./poc/cve/CVE-2023-25068_1.yaml
 ./poc/cve/CVE-2023-25068_1_2.yaml
 ./poc/cve/CVE-2023-25068_1_3.yaml
+./poc/cve/CVE-2023-25068_2.yaml
 ./poc/cve/CVE-2023-25068_3.yaml
 ./poc/cve/CVE-2023-25068_3_1.yaml
 ./poc/cve/CVE-2023-25068_3_2.yaml
@@ -229165,6 +229431,7 @@
 ./poc/cve/CVE-2023-2517_1_1.yaml
 ./poc/cve/CVE-2023-2517_1_2.yaml
 ./poc/cve/CVE-2023-2517_1_3.yaml
+./poc/cve/CVE-2023-2517_2.yaml
 ./poc/cve/CVE-2023-2517_3.yaml
 ./poc/cve/CVE-2023-2517_3_1.yaml
 ./poc/cve/CVE-2023-2517_3_2.yaml
@@ -229312,6 +229579,7 @@
 ./poc/cve/CVE-2023-25442_1_1.yaml
 ./poc/cve/CVE-2023-25442_1_2.yaml
 ./poc/cve/CVE-2023-25442_1_3.yaml
+./poc/cve/CVE-2023-25442_2.yaml
 ./poc/cve/CVE-2023-25442_3.yaml
 ./poc/cve/CVE-2023-25442_4.yaml
 ./poc/cve/CVE-2023-25443-aeffa76cfd4d6259849976fe2b148166.yaml
@@ -229549,6 +229817,7 @@
 ./poc/cve/CVE-2023-25459_1_1.yaml
 ./poc/cve/CVE-2023-25459_1_2.yaml
 ./poc/cve/CVE-2023-25459_1_3.yaml
+./poc/cve/CVE-2023-25459_2.yaml
 ./poc/cve/CVE-2023-25459_2_1.yaml
 ./poc/cve/CVE-2023-25459_3.yaml
 ./poc/cve/CVE-2023-25459_3_1.yaml
@@ -229603,6 +229872,7 @@
 ./poc/cve/CVE-2023-25462_1.yaml
 ./poc/cve/CVE-2023-25462_1_2.yaml
 ./poc/cve/CVE-2023-25462_1_3.yaml
+./poc/cve/CVE-2023-25462_2.yaml
 ./poc/cve/CVE-2023-25462_2_1.yaml
 ./poc/cve/CVE-2023-25462_3.yaml
 ./poc/cve/CVE-2023-25463-3e9ed1a25eae30764ee29673258696ee.yaml
@@ -229611,6 +229881,7 @@
 ./poc/cve/CVE-2023-25463-3e9ed1a25eae30764ee29673258696ee_3.yaml
 ./poc/cve/CVE-2023-25463-wp_tell_a_friend_popup_form-2f760821-98d4-4154-a4ae-861283f991f8.yaml
 ./poc/cve/CVE-2023-25463.yaml
+./poc/cve/CVE-2023-25463_1.yaml
 ./poc/cve/CVE-2023-25463_2.yaml
 ./poc/cve/CVE-2023-25463_2_1.yaml
 ./poc/cve/CVE-2023-25463_2_2.yaml
@@ -229659,6 +229930,7 @@
 ./poc/cve/CVE-2023-25467_1.yaml
 ./poc/cve/CVE-2023-25467_1_2.yaml
 ./poc/cve/CVE-2023-25467_1_3.yaml
+./poc/cve/CVE-2023-25467_2.yaml
 ./poc/cve/CVE-2023-25467_3.yaml
 ./poc/cve/CVE-2023-25467_3_1.yaml
 ./poc/cve/CVE-2023-25467_3_2.yaml
@@ -229760,6 +230032,7 @@
 ./poc/cve/CVE-2023-25473.yaml
 ./poc/cve/CVE-2023-25473_1.yaml
 ./poc/cve/CVE-2023-25473_1_2.yaml
+./poc/cve/CVE-2023-25473_2.yaml
 ./poc/cve/CVE-2023-25473_3.yaml
 ./poc/cve/CVE-2023-25473_3_1.yaml
 ./poc/cve/CVE-2023-25473_3_2.yaml
@@ -229775,6 +230048,7 @@
 ./poc/cve/CVE-2023-25474_1_1.yaml
 ./poc/cve/CVE-2023-25474_1_2.yaml
 ./poc/cve/CVE-2023-25474_1_3.yaml
+./poc/cve/CVE-2023-25474_2.yaml
 ./poc/cve/CVE-2023-25474_3.yaml
 ./poc/cve/CVE-2023-25474_3_1.yaml
 ./poc/cve/CVE-2023-25474_3_2.yaml
@@ -229832,6 +230106,7 @@
 ./poc/cve/CVE-2023-25478_1_1.yaml
 ./poc/cve/CVE-2023-25478_1_2.yaml
 ./poc/cve/CVE-2023-25478_1_3.yaml
+./poc/cve/CVE-2023-25478_2.yaml
 ./poc/cve/CVE-2023-25478_3.yaml
 ./poc/cve/CVE-2023-25478_3_2.yaml
 ./poc/cve/CVE-2023-25478_3_3.yaml
@@ -229850,6 +230125,7 @@
 ./poc/cve/CVE-2023-2547_1.yaml
 ./poc/cve/CVE-2023-2547_1_2.yaml
 ./poc/cve/CVE-2023-2547_1_3.yaml
+./poc/cve/CVE-2023-2547_2.yaml
 ./poc/cve/CVE-2023-2547_3.yaml
 ./poc/cve/CVE-2023-2547_3_1.yaml
 ./poc/cve/CVE-2023-2547_3_2.yaml
@@ -229866,6 +230142,7 @@
 ./poc/cve/CVE-2023-25480-96ee03a416968a3ce1025385d69f094b_3.yaml
 ./poc/cve/CVE-2023-25480-post_and_page_builder-bf801042-5cd5-424f-a25a-858302285170.yaml
 ./poc/cve/CVE-2023-25480.yaml
+./poc/cve/CVE-2023-25480_1.yaml
 ./poc/cve/CVE-2023-25480_1_1.yaml
 ./poc/cve/CVE-2023-25480_2.yaml
 ./poc/cve/CVE-2023-25480_2_1.yaml
@@ -229896,6 +230173,7 @@
 ./poc/cve/CVE-2023-25482_1.yaml
 ./poc/cve/CVE-2023-25482_1_1.yaml
 ./poc/cve/CVE-2023-25482_1_2.yaml
+./poc/cve/CVE-2023-25482_2.yaml
 ./poc/cve/CVE-2023-25482_2_1.yaml
 ./poc/cve/CVE-2023-25483-97d757f6e127bbb7c335db76dc7524a3.yaml
 ./poc/cve/CVE-2023-25483-97d757f6e127bbb7c335db76dc7524a3_1.yaml
@@ -229934,6 +230212,7 @@
 ./poc/cve/CVE-2023-25485_1_1.yaml
 ./poc/cve/CVE-2023-25485_1_2.yaml
 ./poc/cve/CVE-2023-25485_1_3.yaml
+./poc/cve/CVE-2023-25485_2.yaml
 ./poc/cve/CVE-2023-25485_2_1.yaml
 ./poc/cve/CVE-2023-25485_3.yaml
 ./poc/cve/CVE-2023-25485_3_1.yaml
@@ -229994,6 +230273,7 @@
 ./poc/cve/CVE-2023-2548_1_1.yaml
 ./poc/cve/CVE-2023-2548_1_2.yaml
 ./poc/cve/CVE-2023-2548_1_3.yaml
+./poc/cve/CVE-2023-2548_2.yaml
 ./poc/cve/CVE-2023-2548_3.yaml
 ./poc/cve/CVE-2023-2548_3_1.yaml
 ./poc/cve/CVE-2023-2548_3_2.yaml
@@ -230013,6 +230293,7 @@
 ./poc/cve/CVE-2023-25490_1.yaml
 ./poc/cve/CVE-2023-25490_1_1.yaml
 ./poc/cve/CVE-2023-25490_1_3.yaml
+./poc/cve/CVE-2023-25490_2.yaml
 ./poc/cve/CVE-2023-25490_3.yaml
 ./poc/cve/CVE-2023-25491-24ad2924f4ac18a3f6fcd6529507182d.yaml
 ./poc/cve/CVE-2023-25491-24ad2924f4ac18a3f6fcd6529507182d_1.yaml
@@ -230024,6 +230305,7 @@
 ./poc/cve/CVE-2023-25491_1_1.yaml
 ./poc/cve/CVE-2023-25491_1_2.yaml
 ./poc/cve/CVE-2023-25491_1_3.yaml
+./poc/cve/CVE-2023-25491_2.yaml
 ./poc/cve/CVE-2023-25491_3.yaml
 ./poc/cve/CVE-2023-25491_3_2.yaml
 ./poc/cve/CVE-2023-25491_3_3.yaml
@@ -230106,6 +230388,7 @@
 ./poc/cve/CVE-2023-2558_1_1.yaml
 ./poc/cve/CVE-2023-2558_1_2.yaml
 ./poc/cve/CVE-2023-2558_1_3.yaml
+./poc/cve/CVE-2023-2558_2.yaml
 ./poc/cve/CVE-2023-2558_2_1.yaml
 ./poc/cve/CVE-2023-2558_3.yaml
 ./poc/cve/CVE-2023-2558_3_2.yaml
@@ -230137,6 +230420,7 @@
 ./poc/cve/CVE-2023-2562_1.yaml
 ./poc/cve/CVE-2023-2562_1_2.yaml
 ./poc/cve/CVE-2023-2562_1_3.yaml
+./poc/cve/CVE-2023-2562_2.yaml
 ./poc/cve/CVE-2023-2562_2_1.yaml
 ./poc/cve/CVE-2023-2562_4.yaml
 ./poc/cve/CVE-2023-2563-cc2cb66d0c21364cd10b813fda3c6a7d.yaml
@@ -230195,6 +230479,7 @@
 ./poc/cve/CVE-2023-25697_1_1.yaml
 ./poc/cve/CVE-2023-25697_1_2.yaml
 ./poc/cve/CVE-2023-25697_1_3.yaml
+./poc/cve/CVE-2023-25697_2.yaml
 ./poc/cve/CVE-2023-25697_2_1.yaml
 ./poc/cve/CVE-2023-25698-c398f0ff862a891c1ab878cf4c2f6e17.yaml
 ./poc/cve/CVE-2023-25698-c398f0ff862a891c1ab878cf4c2f6e17_1.yaml
@@ -230220,6 +230505,7 @@
 ./poc/cve/CVE-2023-25699_1.yaml
 ./poc/cve/CVE-2023-25699_1_1.yaml
 ./poc/cve/CVE-2023-25699_1_3.yaml
+./poc/cve/CVE-2023-25699_2.yaml
 ./poc/cve/CVE-2023-25699_2_1.yaml
 ./poc/cve/CVE-2023-25700-067e3963af8c1533e931b257c76004ee.yaml
 ./poc/cve/CVE-2023-25700-067e3963af8c1533e931b257c76004ee_2.yaml
@@ -230300,6 +230586,7 @@
 ./poc/cve/CVE-2023-25705_1.yaml
 ./poc/cve/CVE-2023-25705_1_1.yaml
 ./poc/cve/CVE-2023-25705_1_3.yaml
+./poc/cve/CVE-2023-25705_2.yaml
 ./poc/cve/CVE-2023-25705_2_1.yaml
 ./poc/cve/CVE-2023-25705_3.yaml
 ./poc/cve/CVE-2023-25705_3_1.yaml
@@ -230385,6 +230672,7 @@
 ./poc/cve/CVE-2023-25708_1_1.yaml
 ./poc/cve/CVE-2023-25708_1_2.yaml
 ./poc/cve/CVE-2023-25708_1_3.yaml
+./poc/cve/CVE-2023-25708_2.yaml
 ./poc/cve/CVE-2023-25708_2_1.yaml
 ./poc/cve/CVE-2023-25708_3.yaml
 ./poc/cve/CVE-2023-25708_3_1.yaml
@@ -230555,6 +230843,7 @@
 ./poc/cve/CVE-2023-2572_1_1.yaml
 ./poc/cve/CVE-2023-2572_1_2.yaml
 ./poc/cve/CVE-2023-2572_1_3.yaml
+./poc/cve/CVE-2023-2572_2.yaml
 ./poc/cve/CVE-2023-2572_3.yaml
 ./poc/cve/CVE-2023-2572_4.yaml
 ./poc/cve/CVE-2023-2578-3c8ed765631196c5a79ee79a808e2984.yaml
@@ -230657,6 +230946,7 @@
 ./poc/cve/CVE-2023-25787_1_1.yaml
 ./poc/cve/CVE-2023-25787_1_2.yaml
 ./poc/cve/CVE-2023-25787_1_3.yaml
+./poc/cve/CVE-2023-25787_2.yaml
 ./poc/cve/CVE-2023-25787_3.yaml
 ./poc/cve/CVE-2023-25787_3_1.yaml
 ./poc/cve/CVE-2023-25787_3_2.yaml
@@ -230668,6 +230958,7 @@
 ./poc/cve/CVE-2023-25788-e249a1a36bb074e980b05ee1c9c2fdd2_3.yaml
 ./poc/cve/CVE-2023-25788-saphali_woocommerce_lite-c58d9011-a082-48ca-b702-ef5563af2c66.yaml
 ./poc/cve/CVE-2023-25788.yaml
+./poc/cve/CVE-2023-25788_1.yaml
 ./poc/cve/CVE-2023-25788_2.yaml
 ./poc/cve/CVE-2023-25789-91c4753ceb13ddea877c099ea986b430.yaml
 ./poc/cve/CVE-2023-25789-91c4753ceb13ddea877c099ea986b430_1.yaml
@@ -230728,6 +231019,7 @@
 ./poc/cve/CVE-2023-25791_1.yaml
 ./poc/cve/CVE-2023-25791_1_1.yaml
 ./poc/cve/CVE-2023-25791_1_3.yaml
+./poc/cve/CVE-2023-25791_2.yaml
 ./poc/cve/CVE-2023-25791_2_1.yaml
 ./poc/cve/CVE-2023-25791_4.yaml
 ./poc/cve/CVE-2023-25792-f20fae685b7a401724bf4bb3ec240d21.yaml
@@ -230823,6 +231115,7 @@
 ./poc/cve/CVE-2023-25798_1_1.yaml
 ./poc/cve/CVE-2023-25798_1_2.yaml
 ./poc/cve/CVE-2023-25798_1_3.yaml
+./poc/cve/CVE-2023-25798_2.yaml
 ./poc/cve/CVE-2023-25798_2_1.yaml
 ./poc/cve/CVE-2023-25798_3.yaml
 ./poc/cve/CVE-2023-25799-b9f85639fdf6ca65248124605d5f074e.yaml
@@ -230921,6 +231214,7 @@
 ./poc/cve/CVE-2023-2592_1.yaml
 ./poc/cve/CVE-2023-2592_1_1.yaml
 ./poc/cve/CVE-2023-2592_1_2.yaml
+./poc/cve/CVE-2023-2592_2.yaml
 ./poc/cve/CVE-2023-2592_3.yaml
 ./poc/cve/CVE-2023-2592_3_2.yaml
 ./poc/cve/CVE-2023-2592_3_3.yaml
@@ -230936,6 +231230,7 @@
 ./poc/cve/CVE-2023-25958_1_1.yaml
 ./poc/cve/CVE-2023-25958_1_2.yaml
 ./poc/cve/CVE-2023-25958_1_3.yaml
+./poc/cve/CVE-2023-25958_2.yaml
 ./poc/cve/CVE-2023-25958_3.yaml
 ./poc/cve/CVE-2023-25958_4.yaml
 ./poc/cve/CVE-2023-25959-5a56afca1b65bb577ccdc6d15c82cb83.yaml
@@ -231038,6 +231333,7 @@
 ./poc/cve/CVE-2023-25966_1.yaml
 ./poc/cve/CVE-2023-25966_1_1.yaml
 ./poc/cve/CVE-2023-25966_1_2.yaml
+./poc/cve/CVE-2023-25966_2.yaml
 ./poc/cve/CVE-2023-25966_2_1.yaml
 ./poc/cve/CVE-2023-25966_3.yaml
 ./poc/cve/CVE-2023-25966_3_1.yaml
@@ -231054,6 +231350,7 @@
 ./poc/cve/CVE-2023-25967_1_1.yaml
 ./poc/cve/CVE-2023-25967_1_2.yaml
 ./poc/cve/CVE-2023-25967_1_3.yaml
+./poc/cve/CVE-2023-25967_2.yaml
 ./poc/cve/CVE-2023-25967_3.yaml
 ./poc/cve/CVE-2023-25967_3_1.yaml
 ./poc/cve/CVE-2023-25967_3_2.yaml
@@ -231193,6 +231490,7 @@
 ./poc/cve/CVE-2023-25975_1_1.yaml
 ./poc/cve/CVE-2023-25975_1_2.yaml
 ./poc/cve/CVE-2023-25975_1_3.yaml
+./poc/cve/CVE-2023-25975_2.yaml
 ./poc/cve/CVE-2023-25975_2_1.yaml
 ./poc/cve/CVE-2023-25976-cf7_zoho-8bb330be-f12c-475c-97b6-745a1e6edb58.yaml
 ./poc/cve/CVE-2023-25976-d8c1613f6eb92cf816112f60b1895862.yaml
@@ -231285,6 +231583,7 @@
 ./poc/cve/CVE-2023-25982_1.yaml
 ./poc/cve/CVE-2023-25982_1_1.yaml
 ./poc/cve/CVE-2023-25982_1_2.yaml
+./poc/cve/CVE-2023-25982_2.yaml
 ./poc/cve/CVE-2023-25982_3.yaml
 ./poc/cve/CVE-2023-25982_4.yaml
 ./poc/cve/CVE-2023-25983-c49adabea6f5a96e0ab5e5ec87366faa.yaml
@@ -231297,6 +231596,7 @@
 ./poc/cve/CVE-2023-25983_1_1.yaml
 ./poc/cve/CVE-2023-25983_1_2.yaml
 ./poc/cve/CVE-2023-25983_1_3.yaml
+./poc/cve/CVE-2023-25983_2.yaml
 ./poc/cve/CVE-2023-25983_2_1.yaml
 ./poc/cve/CVE-2023-25983_3.yaml
 ./poc/cve/CVE-2023-25983_3_1.yaml
@@ -231309,6 +231609,7 @@
 ./poc/cve/CVE-2023-25984-91d76b1d1118f3b9869e472f494c758f_3.yaml
 ./poc/cve/CVE-2023-25984-dovetail-52983bf6-908a-4287-b89e-cd09b4c48efe.yaml
 ./poc/cve/CVE-2023-25984.yaml
+./poc/cve/CVE-2023-25984_1.yaml
 ./poc/cve/CVE-2023-25984_2.yaml
 ./poc/cve/CVE-2023-25985-6623093b77cc2f6b02e938bb11bf08d5.yaml
 ./poc/cve/CVE-2023-25985-6623093b77cc2f6b02e938bb11bf08d5_1.yaml
@@ -231492,6 +231793,7 @@
 ./poc/cve/CVE-2023-25994_1.yaml
 ./poc/cve/CVE-2023-25994_1_1.yaml
 ./poc/cve/CVE-2023-25994_1_3.yaml
+./poc/cve/CVE-2023-25994_2.yaml
 ./poc/cve/CVE-2023-25994_2_1.yaml
 ./poc/cve/CVE-2023-25994_3.yaml
 ./poc/cve/CVE-2023-25994_3_1.yaml
@@ -231598,6 +231900,7 @@
 ./poc/cve/CVE-2023-2600_1_1.yaml
 ./poc/cve/CVE-2023-2600_1_2.yaml
 ./poc/cve/CVE-2023-2600_1_3.yaml
+./poc/cve/CVE-2023-2600_2.yaml
 ./poc/cve/CVE-2023-2600_3.yaml
 ./poc/cve/CVE-2023-2600_4.yaml
 ./poc/cve/CVE-2023-2601-bebe6c0205dd530786f9e8f75a0e15ad.yaml
@@ -231642,6 +231945,7 @@
 ./poc/cve/CVE-2023-26012_1.yaml
 ./poc/cve/CVE-2023-26012_1_2.yaml
 ./poc/cve/CVE-2023-26012_1_3.yaml
+./poc/cve/CVE-2023-26012_2.yaml
 ./poc/cve/CVE-2023-26012_3.yaml
 ./poc/cve/CVE-2023-26012_3_1.yaml
 ./poc/cve/CVE-2023-26012_3_2.yaml
@@ -231687,6 +231991,7 @@
 ./poc/cve/CVE-2023-26015_1.yaml
 ./poc/cve/CVE-2023-26015_1_1.yaml
 ./poc/cve/CVE-2023-26015_1_2.yaml
+./poc/cve/CVE-2023-26015_2.yaml
 ./poc/cve/CVE-2023-26015_2_1.yaml
 ./poc/cve/CVE-2023-26015_4.yaml
 ./poc/cve/CVE-2023-26016-e53674b2750916e53e86a90322c81289.yaml
@@ -231708,6 +232013,7 @@
 ./poc/cve/CVE-2023-26017_1.yaml
 ./poc/cve/CVE-2023-26017_1_1.yaml
 ./poc/cve/CVE-2023-26017_1_3.yaml
+./poc/cve/CVE-2023-26017_2.yaml
 ./poc/cve/CVE-2023-26017_2_1.yaml
 ./poc/cve/CVE-2023-26017_3.yaml
 ./poc/cve/CVE-2023-26017_3_1.yaml
@@ -231742,6 +232048,7 @@
 ./poc/cve/CVE-2023-2604_1_1.yaml
 ./poc/cve/CVE-2023-2604_1_2.yaml
 ./poc/cve/CVE-2023-2604_1_3.yaml
+./poc/cve/CVE-2023-2604_2.yaml
 ./poc/cve/CVE-2023-2604_4.yaml
 ./poc/cve/CVE-2023-2605-d80771feb270d81bb306cb5775ae7da7.yaml
 ./poc/cve/CVE-2023-2605-d80771feb270d81bb306cb5775ae7da7_1.yaml
@@ -231810,6 +232117,7 @@
 ./poc/cve/CVE-2023-2608_1_1.yaml
 ./poc/cve/CVE-2023-2608_1_2.yaml
 ./poc/cve/CVE-2023-2608_1_3.yaml
+./poc/cve/CVE-2023-2608_2.yaml
 ./poc/cve/CVE-2023-2608_2_1.yaml
 ./poc/cve/CVE-2023-26141.yaml
 ./poc/cve/CVE-2023-26141_1.yaml
@@ -231949,6 +232257,7 @@
 ./poc/cve/CVE-2023-2634_1_1.yaml
 ./poc/cve/CVE-2023-2634_1_2.yaml
 ./poc/cve/CVE-2023-2634_1_3.yaml
+./poc/cve/CVE-2023-2634_2.yaml
 ./poc/cve/CVE-2023-2634_2_1.yaml
 ./poc/cve/CVE-2023-2634_3.yaml
 ./poc/cve/CVE-2023-2634_3_1.yaml
@@ -232092,6 +232401,7 @@
 ./poc/cve/CVE-2023-26516_1_1.yaml
 ./poc/cve/CVE-2023-26516_1_2.yaml
 ./poc/cve/CVE-2023-26516_1_3.yaml
+./poc/cve/CVE-2023-26516_2.yaml
 ./poc/cve/CVE-2023-26516_3.yaml
 ./poc/cve/CVE-2023-26516_3_1.yaml
 ./poc/cve/CVE-2023-26516_3_2.yaml
@@ -232108,6 +232418,7 @@
 ./poc/cve/CVE-2023-26517_1_1.yaml
 ./poc/cve/CVE-2023-26517_1_2.yaml
 ./poc/cve/CVE-2023-26517_1_3.yaml
+./poc/cve/CVE-2023-26517_2.yaml
 ./poc/cve/CVE-2023-26517_2_1.yaml
 ./poc/cve/CVE-2023-26517_3.yaml
 ./poc/cve/CVE-2023-26518-99351f52cf4b2f88a53c6b1938aba217.yaml
@@ -232119,6 +232430,7 @@
 ./poc/cve/CVE-2023-26518_1_1.yaml
 ./poc/cve/CVE-2023-26518_1_2.yaml
 ./poc/cve/CVE-2023-26518_1_3.yaml
+./poc/cve/CVE-2023-26518_2.yaml
 ./poc/cve/CVE-2023-26518_2_1.yaml
 ./poc/cve/CVE-2023-26518_3.yaml
 ./poc/cve/CVE-2023-26518_3_1.yaml
@@ -232148,6 +232460,7 @@
 ./poc/cve/CVE-2023-26520_1_1.yaml
 ./poc/cve/CVE-2023-26520_1_2.yaml
 ./poc/cve/CVE-2023-26520_1_3.yaml
+./poc/cve/CVE-2023-26520_2.yaml
 ./poc/cve/CVE-2023-26520_2_1.yaml
 ./poc/cve/CVE-2023-26520_3.yaml
 ./poc/cve/CVE-2023-26520_3_1.yaml
@@ -232178,6 +232491,7 @@
 ./poc/cve/CVE-2023-26522_1.yaml
 ./poc/cve/CVE-2023-26522_1_2.yaml
 ./poc/cve/CVE-2023-26522_1_3.yaml
+./poc/cve/CVE-2023-26522_2.yaml
 ./poc/cve/CVE-2023-26522_3.yaml
 ./poc/cve/CVE-2023-26522_3_1.yaml
 ./poc/cve/CVE-2023-26522_3_2.yaml
@@ -232198,6 +232512,7 @@
 ./poc/cve/CVE-2023-26523_1_1.yaml
 ./poc/cve/CVE-2023-26523_1_2.yaml
 ./poc/cve/CVE-2023-26523_1_3.yaml
+./poc/cve/CVE-2023-26523_2.yaml
 ./poc/cve/CVE-2023-26523_3.yaml
 ./poc/cve/CVE-2023-26523_3_1.yaml
 ./poc/cve/CVE-2023-26523_3_2.yaml
@@ -232211,6 +232526,7 @@
 ./poc/cve/CVE-2023-26524.yaml
 ./poc/cve/CVE-2023-26524_1.yaml
 ./poc/cve/CVE-2023-26524_1_1.yaml
+./poc/cve/CVE-2023-26524_2.yaml
 ./poc/cve/CVE-2023-26524_4.yaml
 ./poc/cve/CVE-2023-26525-00e58057cc9b6b499ddf058828e3c98c.yaml
 ./poc/cve/CVE-2023-26525-00e58057cc9b6b499ddf058828e3c98c_1.yaml
@@ -232263,6 +232579,7 @@
 ./poc/cve/CVE-2023-26528_1_1.yaml
 ./poc/cve/CVE-2023-26528_1_2.yaml
 ./poc/cve/CVE-2023-26528_1_3.yaml
+./poc/cve/CVE-2023-26528_2.yaml
 ./poc/cve/CVE-2023-26528_2_1.yaml
 ./poc/cve/CVE-2023-26528_3.yaml
 ./poc/cve/CVE-2023-26528_3_1.yaml
@@ -232453,6 +232770,7 @@
 ./poc/cve/CVE-2023-26541_1.yaml
 ./poc/cve/CVE-2023-26541_1_1.yaml
 ./poc/cve/CVE-2023-26541_1_3.yaml
+./poc/cve/CVE-2023-26541_2.yaml
 ./poc/cve/CVE-2023-26541_2_1.yaml
 ./poc/cve/CVE-2023-26541_4.yaml
 ./poc/cve/CVE-2023-26542-04c227d312c2adddb6fb81df978c8a3e.yaml
@@ -232486,6 +232804,7 @@
 ./poc/cve/CVE-2023-2654_1_1.yaml
 ./poc/cve/CVE-2023-2654_1_2.yaml
 ./poc/cve/CVE-2023-2654_1_3.yaml
+./poc/cve/CVE-2023-2654_2.yaml
 ./poc/cve/CVE-2023-2654_3.yaml
 ./poc/cve/CVE-2023-2654_3_1.yaml
 ./poc/cve/CVE-2023-2654_3_2.yaml
@@ -232570,6 +232889,7 @@
 ./poc/cve/CVE-2023-2684_1_1.yaml
 ./poc/cve/CVE-2023-2684_1_2.yaml
 ./poc/cve/CVE-2023-2684_1_3.yaml
+./poc/cve/CVE-2023-2684_2.yaml
 ./poc/cve/CVE-2023-2684_2_1.yaml
 ./poc/cve/CVE-2023-26855.yaml
 ./poc/cve/CVE-2023-26855_1.yaml
@@ -232719,6 +233039,7 @@
 ./poc/cve/CVE-2023-2707-9c8822ce53cbb96a440beb3ef4d4d289_3.yaml
 ./poc/cve/CVE-2023-2707-gappointments-20a6a58f-b6c0-4132-932b-c6def8e9e7c0.yaml
 ./poc/cve/CVE-2023-2707.yaml
+./poc/cve/CVE-2023-2707_1.yaml
 ./poc/cve/CVE-2023-2707_1_1.yaml
 ./poc/cve/CVE-2023-2707_3.yaml
 ./poc/cve/CVE-2023-2708-31fc133dee102edd4b238459bd9c87b7.yaml
@@ -232731,6 +233052,7 @@
 ./poc/cve/CVE-2023-2708_1_1.yaml
 ./poc/cve/CVE-2023-2708_1_2.yaml
 ./poc/cve/CVE-2023-2708_1_3.yaml
+./poc/cve/CVE-2023-2708_2.yaml
 ./poc/cve/CVE-2023-2708_3.yaml
 ./poc/cve/CVE-2023-2708_3_1.yaml
 ./poc/cve/CVE-2023-2708_3_2.yaml
@@ -232784,6 +233106,7 @@
 ./poc/cve/CVE-2023-2714_1_1.yaml
 ./poc/cve/CVE-2023-2714_1_2.yaml
 ./poc/cve/CVE-2023-2714_1_3.yaml
+./poc/cve/CVE-2023-2714_2.yaml
 ./poc/cve/CVE-2023-2714_2_1.yaml
 ./poc/cve/CVE-2023-2714_3.yaml
 ./poc/cve/CVE-2023-2714_3_3.yaml
@@ -232841,6 +233164,7 @@
 ./poc/cve/CVE-2023-2716_1_1.yaml
 ./poc/cve/CVE-2023-2716_1_2.yaml
 ./poc/cve/CVE-2023-2716_1_3.yaml
+./poc/cve/CVE-2023-2716_2.yaml
 ./poc/cve/CVE-2023-2716_3.yaml
 ./poc/cve/CVE-2023-2716_3_1.yaml
 ./poc/cve/CVE-2023-2716_3_2.yaml
@@ -233101,6 +233425,7 @@
 ./poc/cve/CVE-2023-27414_1_1.yaml
 ./poc/cve/CVE-2023-27414_1_2.yaml
 ./poc/cve/CVE-2023-27414_1_3.yaml
+./poc/cve/CVE-2023-27414_2.yaml
 ./poc/cve/CVE-2023-27414_3.yaml
 ./poc/cve/CVE-2023-27414_3_1.yaml
 ./poc/cve/CVE-2023-27414_3_2.yaml
@@ -233116,6 +233441,7 @@
 ./poc/cve/CVE-2023-27415_1_1.yaml
 ./poc/cve/CVE-2023-27415_1_2.yaml
 ./poc/cve/CVE-2023-27415_1_3.yaml
+./poc/cve/CVE-2023-27415_2.yaml
 ./poc/cve/CVE-2023-27415_2_1.yaml
 ./poc/cve/CVE-2023-27415_4.yaml
 ./poc/cve/CVE-2023-27416-de2a5d1661ac333c6d246d9b3285bdab.yaml
@@ -233235,6 +233561,7 @@
 ./poc/cve/CVE-2023-27424_1.yaml
 ./poc/cve/CVE-2023-27424_1_1.yaml
 ./poc/cve/CVE-2023-27424_1_3.yaml
+./poc/cve/CVE-2023-27424_2.yaml
 ./poc/cve/CVE-2023-27424_3.yaml
 ./poc/cve/CVE-2023-27425-38f7c5cb7fab3148eca0e965d234b0b9.yaml
 ./poc/cve/CVE-2023-27425-38f7c5cb7fab3148eca0e965d234b0b9_1.yaml
@@ -233283,6 +233610,7 @@
 ./poc/cve/CVE-2023-27428-46dc808b963fc1c046653ba7f09c738b_3.yaml
 ./poc/cve/CVE-2023-27428-wp_users_media-8e125188-4aff-4c64-b4ec-a363db2431b7.yaml
 ./poc/cve/CVE-2023-27428.yaml
+./poc/cve/CVE-2023-27428_1.yaml
 ./poc/cve/CVE-2023-27428_1_1.yaml
 ./poc/cve/CVE-2023-27428_2.yaml
 ./poc/cve/CVE-2023-27428_2_1.yaml
@@ -233299,6 +233627,7 @@
 ./poc/cve/CVE-2023-27429_1_1.yaml
 ./poc/cve/CVE-2023-27429_1_2.yaml
 ./poc/cve/CVE-2023-27429_1_3.yaml
+./poc/cve/CVE-2023-27429_2.yaml
 ./poc/cve/CVE-2023-27429_3.yaml
 ./poc/cve/CVE-2023-27429_3_1.yaml
 ./poc/cve/CVE-2023-27429_3_2.yaml
@@ -233356,6 +233685,7 @@
 ./poc/cve/CVE-2023-27432_1.yaml
 ./poc/cve/CVE-2023-27432_1_1.yaml
 ./poc/cve/CVE-2023-27432_1_3.yaml
+./poc/cve/CVE-2023-27432_2.yaml
 ./poc/cve/CVE-2023-27432_2_1.yaml
 ./poc/cve/CVE-2023-27432_3.yaml
 ./poc/cve/CVE-2023-27432_3_1.yaml
@@ -233372,6 +233702,7 @@
 ./poc/cve/CVE-2023-27433-8ad97897642706324135ab1544abac6c_3.yaml
 ./poc/cve/CVE-2023-27433-make_paths_relative-85317781-7e77-4a78-af67-0a1dce39364c.yaml
 ./poc/cve/CVE-2023-27433.yaml
+./poc/cve/CVE-2023-27433_1.yaml
 ./poc/cve/CVE-2023-27433_1_1.yaml
 ./poc/cve/CVE-2023-27433_2.yaml
 ./poc/cve/CVE-2023-27433_2_1.yaml
@@ -233404,6 +233735,7 @@
 ./poc/cve/CVE-2023-27436_1_1.yaml
 ./poc/cve/CVE-2023-27436_1_2.yaml
 ./poc/cve/CVE-2023-27436_1_3.yaml
+./poc/cve/CVE-2023-27436_2.yaml
 ./poc/cve/CVE-2023-27436_3.yaml
 ./poc/cve/CVE-2023-27436_3_1.yaml
 ./poc/cve/CVE-2023-27436_3_2.yaml
@@ -233434,6 +233766,7 @@
 ./poc/cve/CVE-2023-27438_1_1.yaml
 ./poc/cve/CVE-2023-27438_1_2.yaml
 ./poc/cve/CVE-2023-27438_1_3.yaml
+./poc/cve/CVE-2023-27438_2.yaml
 ./poc/cve/CVE-2023-27438_2_1.yaml
 ./poc/cve/CVE-2023-27438_3.yaml
 ./poc/cve/CVE-2023-27438_3_1.yaml
@@ -233523,6 +233856,7 @@
 ./poc/cve/CVE-2023-27443_1_1.yaml
 ./poc/cve/CVE-2023-27443_1_2.yaml
 ./poc/cve/CVE-2023-27443_1_3.yaml
+./poc/cve/CVE-2023-27443_2.yaml
 ./poc/cve/CVE-2023-27443_3.yaml
 ./poc/cve/CVE-2023-27443_3_1.yaml
 ./poc/cve/CVE-2023-27443_3_2.yaml
@@ -233581,6 +233915,7 @@
 ./poc/cve/CVE-2023-27448-a397c7b15f4b95644f1857ec6838470b_3.yaml
 ./poc/cve/CVE-2023-27448-makestories_helper-d9f7130d-883a-4db4-9edf-f5526724de11.yaml
 ./poc/cve/CVE-2023-27448.yaml
+./poc/cve/CVE-2023-27448_1.yaml
 ./poc/cve/CVE-2023-27448_1_1.yaml
 ./poc/cve/CVE-2023-27448_2.yaml
 ./poc/cve/CVE-2023-27448_2_1.yaml
@@ -233602,6 +233937,7 @@
 ./poc/cve/CVE-2023-2744_1_1.yaml
 ./poc/cve/CVE-2023-2744_1_2.yaml
 ./poc/cve/CVE-2023-2744_1_3.yaml
+./poc/cve/CVE-2023-2744_2.yaml
 ./poc/cve/CVE-2023-2744_2_1.yaml
 ./poc/cve/CVE-2023-2744_3.yaml
 ./poc/cve/CVE-2023-2744_3_1.yaml
@@ -233648,6 +233984,7 @@
 ./poc/cve/CVE-2023-27452_1.yaml
 ./poc/cve/CVE-2023-27452_1_1.yaml
 ./poc/cve/CVE-2023-27452_1_3.yaml
+./poc/cve/CVE-2023-27452_2.yaml
 ./poc/cve/CVE-2023-27452_3.yaml
 ./poc/cve/CVE-2023-27452_3_1.yaml
 ./poc/cve/CVE-2023-27452_3_2.yaml
@@ -233691,6 +234028,7 @@
 ./poc/cve/CVE-2023-27455_1_1.yaml
 ./poc/cve/CVE-2023-27455_1_2.yaml
 ./poc/cve/CVE-2023-27455_1_3.yaml
+./poc/cve/CVE-2023-27455_2.yaml
 ./poc/cve/CVE-2023-27455_2_1.yaml
 ./poc/cve/CVE-2023-27455_3.yaml
 ./poc/cve/CVE-2023-27456-c3f4312a52f9b1bc8500d5f4efa1704d.yaml
@@ -233718,6 +234056,7 @@
 ./poc/cve/CVE-2023-27457_1_1.yaml
 ./poc/cve/CVE-2023-27457_1_2.yaml
 ./poc/cve/CVE-2023-27457_1_3.yaml
+./poc/cve/CVE-2023-27457_2.yaml
 ./poc/cve/CVE-2023-27457_2_1.yaml
 ./poc/cve/CVE-2023-27457_3.yaml
 ./poc/cve/CVE-2023-27457_3_1.yaml
@@ -233733,6 +234072,7 @@
 ./poc/cve/CVE-2023-27458_1_1.yaml
 ./poc/cve/CVE-2023-27458_1_2.yaml
 ./poc/cve/CVE-2023-27458_1_3.yaml
+./poc/cve/CVE-2023-27458_2.yaml
 ./poc/cve/CVE-2023-27458_2_1.yaml
 ./poc/cve/CVE-2023-27458_4.yaml
 ./poc/cve/CVE-2023-27459-58bf8c76eb1ddca23de1e413b00000af.yaml
@@ -233783,6 +234123,7 @@
 ./poc/cve/CVE-2023-27461_1.yaml
 ./poc/cve/CVE-2023-27461_1_1.yaml
 ./poc/cve/CVE-2023-27461_1_2.yaml
+./poc/cve/CVE-2023-27461_2.yaml
 ./poc/cve/CVE-2023-27461_2_1.yaml
 ./poc/cve/CVE-2023-27461_3.yaml
 ./poc/cve/CVE-2023-27461_3_1.yaml
@@ -233903,6 +234244,7 @@
 ./poc/cve/CVE-2023-27606_1.yaml
 ./poc/cve/CVE-2023-27606_1_2.yaml
 ./poc/cve/CVE-2023-27606_1_3.yaml
+./poc/cve/CVE-2023-27606_2.yaml
 ./poc/cve/CVE-2023-27606_3.yaml
 ./poc/cve/CVE-2023-27606_4.yaml
 ./poc/cve/CVE-2023-27607-57919e5f5838b22f3322526ccd2272ef.yaml
@@ -234001,6 +234343,7 @@
 ./poc/cve/CVE-2023-27613_1_1.yaml
 ./poc/cve/CVE-2023-27613_1_2.yaml
 ./poc/cve/CVE-2023-27613_1_3.yaml
+./poc/cve/CVE-2023-27613_2.yaml
 ./poc/cve/CVE-2023-27613_2_1.yaml
 ./poc/cve/CVE-2023-27613_4.yaml
 ./poc/cve/CVE-2023-27614-65684a323080fe325af4f2af8ca82277.yaml
@@ -234038,6 +234381,7 @@
 ./poc/cve/CVE-2023-27616-43fbe63f40386bc45397c5ea97d0812d_3.yaml
 ./poc/cve/CVE-2023-27616-rsvpmaker-aaf0e58c-0430-44fe-980f-8ea469802c86.yaml
 ./poc/cve/CVE-2023-27616.yaml
+./poc/cve/CVE-2023-27616_1.yaml
 ./poc/cve/CVE-2023-27616_2.yaml
 ./poc/cve/CVE-2023-27616_3.yaml
 ./poc/cve/CVE-2023-27617-d96bed921c30e55ee0cad46cf0abcf3d.yaml
@@ -234072,6 +234416,7 @@
 ./poc/cve/CVE-2023-27619_1.yaml
 ./poc/cve/CVE-2023-27619_1_2.yaml
 ./poc/cve/CVE-2023-27619_1_3.yaml
+./poc/cve/CVE-2023-27619_2.yaml
 ./poc/cve/CVE-2023-27619_2_1.yaml
 ./poc/cve/CVE-2023-2761_1.yaml
 ./poc/cve/CVE-2023-2761_1_1.yaml
@@ -234193,6 +234538,7 @@
 ./poc/cve/CVE-2023-27628-2a5fd011c4b6ffed20e69afd56faacae_3.yaml
 ./poc/cve/CVE-2023-27628-sitekit-7f0be29a-7896-4166-a2a6-64f99d845236.yaml
 ./poc/cve/CVE-2023-27628.yaml
+./poc/cve/CVE-2023-27628_1.yaml
 ./poc/cve/CVE-2023-27628_1_1.yaml
 ./poc/cve/CVE-2023-27628_2.yaml
 ./poc/cve/CVE-2023-27628_2_1.yaml
@@ -234220,6 +234566,7 @@
 ./poc/cve/CVE-2023-27630_1.yaml
 ./poc/cve/CVE-2023-27630_1_2.yaml
 ./poc/cve/CVE-2023-27630_1_3.yaml
+./poc/cve/CVE-2023-27630_2.yaml
 ./poc/cve/CVE-2023-27630_2_1.yaml
 ./poc/cve/CVE-2023-27630_3.yaml
 ./poc/cve/CVE-2023-27630_3_2.yaml
@@ -234264,6 +234611,7 @@
 ./poc/cve/CVE-2023-27633_1_1.yaml
 ./poc/cve/CVE-2023-27633_1_2.yaml
 ./poc/cve/CVE-2023-27633_1_3.yaml
+./poc/cve/CVE-2023-27633_2.yaml
 ./poc/cve/CVE-2023-27633_2_1.yaml
 ./poc/cve/CVE-2023-27633_3.yaml
 ./poc/cve/CVE-2023-27634-37fb4939866f9012fbd96711f7c493a8.yaml
@@ -234453,6 +234801,7 @@
 ./poc/cve/CVE-2023-27889_1.yaml
 ./poc/cve/CVE-2023-27889_1_2.yaml
 ./poc/cve/CVE-2023-27889_1_3.yaml
+./poc/cve/CVE-2023-27889_2.yaml
 ./poc/cve/CVE-2023-27889_3.yaml
 ./poc/cve/CVE-2023-27889_3_1.yaml
 ./poc/cve/CVE-2023-27889_3_2.yaml
@@ -234540,6 +234889,7 @@
 ./poc/cve/CVE-2023-2795_1_1.yaml
 ./poc/cve/CVE-2023-2795_1_2.yaml
 ./poc/cve/CVE-2023-2795_1_3.yaml
+./poc/cve/CVE-2023-2795_2.yaml
 ./poc/cve/CVE-2023-2795_3.yaml
 ./poc/cve/CVE-2023-2795_3_2.yaml
 ./poc/cve/CVE-2023-2795_3_3.yaml
@@ -234586,6 +234936,7 @@
 ./poc/cve/CVE-2023-2803-ce2441d7d07b2970612c4dfd0eecb837_3.yaml
 ./poc/cve/CVE-2023-2803-ultimate_addons_for_contact_form_7-1723a465-75ca-4fea-ad9c-d96ffb5625a8.yaml
 ./poc/cve/CVE-2023-2803.yaml
+./poc/cve/CVE-2023-2803_1.yaml
 ./poc/cve/CVE-2023-2803_2.yaml
 ./poc/cve/CVE-2023-2803_2_1.yaml
 ./poc/cve/CVE-2023-2803_2_2.yaml
@@ -234728,6 +235079,7 @@
 ./poc/cve/CVE-2023-28154_1_1.yaml
 ./poc/cve/CVE-2023-28154_1_2.yaml
 ./poc/cve/CVE-2023-28154_1_3.yaml
+./poc/cve/CVE-2023-28154_2.yaml
 ./poc/cve/CVE-2023-28154_3.yaml
 ./poc/cve/CVE-2023-28154_3_1.yaml
 ./poc/cve/CVE-2023-28154_3_2.yaml
@@ -234755,6 +235107,7 @@
 ./poc/cve/CVE-2023-28166_1_1.yaml
 ./poc/cve/CVE-2023-28166_1_2.yaml
 ./poc/cve/CVE-2023-28166_1_3.yaml
+./poc/cve/CVE-2023-28166_2.yaml
 ./poc/cve/CVE-2023-28166_3.yaml
 ./poc/cve/CVE-2023-28166_3_1.yaml
 ./poc/cve/CVE-2023-28166_3_2.yaml
@@ -234801,6 +235154,7 @@
 ./poc/cve/CVE-2023-28169_1_1.yaml
 ./poc/cve/CVE-2023-28169_1_2.yaml
 ./poc/cve/CVE-2023-28169_1_3.yaml
+./poc/cve/CVE-2023-28169_2.yaml
 ./poc/cve/CVE-2023-28169_2_1.yaml
 ./poc/cve/CVE-2023-28169_3.yaml
 ./poc/cve/CVE-2023-28170-3dac274111390979a9165522042fba57.yaml
@@ -234905,6 +235259,7 @@
 ./poc/cve/CVE-2023-2830-39e8eb757fad0869c7e1be1685d596a3_3.yaml
 ./poc/cve/CVE-2023-2830-testimonial_widgets-3ff59aa5-a2f2-4fe1-a0b6-d9b07b0fdb1a.yaml
 ./poc/cve/CVE-2023-2830.yaml
+./poc/cve/CVE-2023-2830_1.yaml
 ./poc/cve/CVE-2023-2830_2.yaml
 ./poc/cve/CVE-2023-2830_2_1.yaml
 ./poc/cve/CVE-2023-2830_2_2.yaml
@@ -234964,6 +235319,7 @@
 ./poc/cve/CVE-2023-2835_1.yaml
 ./poc/cve/CVE-2023-2835_1_1.yaml
 ./poc/cve/CVE-2023-2835_1_2.yaml
+./poc/cve/CVE-2023-2835_2.yaml
 ./poc/cve/CVE-2023-2835_2_1.yaml
 ./poc/cve/CVE-2023-2835_3.yaml
 ./poc/cve/CVE-2023-2835_3_1.yaml
@@ -234992,6 +235348,7 @@
 ./poc/cve/CVE-2023-2836_1.yaml
 ./poc/cve/CVE-2023-2836_1_1.yaml
 ./poc/cve/CVE-2023-2836_1_3.yaml
+./poc/cve/CVE-2023-2836_2.yaml
 ./poc/cve/CVE-2023-2836_2_1.yaml
 ./poc/cve/CVE-2023-2836_4.yaml
 ./poc/cve/CVE-2023-28375.yaml
@@ -235027,6 +235384,7 @@
 ./poc/cve/CVE-2023-28413_1_1.yaml
 ./poc/cve/CVE-2023-28413_1_2.yaml
 ./poc/cve/CVE-2023-28413_1_3.yaml
+./poc/cve/CVE-2023-28413_2.yaml
 ./poc/cve/CVE-2023-28413_2_1.yaml
 ./poc/cve/CVE-2023-28413_3.yaml
 ./poc/cve/CVE-2023-28414-3b7d73c08841433c812c1ed3b7be728f.yaml
@@ -235107,6 +235465,7 @@
 ./poc/cve/CVE-2023-28419_1.yaml
 ./poc/cve/CVE-2023-28419_1_1.yaml
 ./poc/cve/CVE-2023-28419_1_2.yaml
+./poc/cve/CVE-2023-28419_2.yaml
 ./poc/cve/CVE-2023-28419_2_1.yaml
 ./poc/cve/CVE-2023-28419_4.yaml
 ./poc/cve/CVE-2023-2841_1.yaml
@@ -235131,6 +235490,7 @@
 ./poc/cve/CVE-2023-28420_1.yaml
 ./poc/cve/CVE-2023-28420_1_2.yaml
 ./poc/cve/CVE-2023-28420_1_3.yaml
+./poc/cve/CVE-2023-28420_2.yaml
 ./poc/cve/CVE-2023-28420_2_1.yaml
 ./poc/cve/CVE-2023-28420_3.yaml
 ./poc/cve/CVE-2023-28420_3_1.yaml
@@ -235150,6 +235510,7 @@
 ./poc/cve/CVE-2023-28421_1.yaml
 ./poc/cve/CVE-2023-28421_1_1.yaml
 ./poc/cve/CVE-2023-28421_1_3.yaml
+./poc/cve/CVE-2023-28421_2.yaml
 ./poc/cve/CVE-2023-28421_2_1.yaml
 ./poc/cve/CVE-2023-28421_3.yaml
 ./poc/cve/CVE-2023-28421_3_1.yaml
@@ -235256,6 +235617,7 @@
 ./poc/cve/CVE-2023-28491_1.yaml
 ./poc/cve/CVE-2023-28491_1_1.yaml
 ./poc/cve/CVE-2023-28491_1_3.yaml
+./poc/cve/CVE-2023-28491_2.yaml
 ./poc/cve/CVE-2023-28491_3.yaml
 ./poc/cve/CVE-2023-28491_3_1.yaml
 ./poc/cve/CVE-2023-28491_3_2.yaml
@@ -235272,6 +235634,7 @@
 ./poc/cve/CVE-2023-28492_1_1.yaml
 ./poc/cve/CVE-2023-28492_1_2.yaml
 ./poc/cve/CVE-2023-28492_1_3.yaml
+./poc/cve/CVE-2023-28492_2.yaml
 ./poc/cve/CVE-2023-28492_4.yaml
 ./poc/cve/CVE-2023-28493-37a950371f823ead64d3891ca10a068c.yaml
 ./poc/cve/CVE-2023-28493-37a950371f823ead64d3891ca10a068c_1.yaml
@@ -235282,6 +235645,7 @@
 ./poc/cve/CVE-2023-28493_1.yaml
 ./poc/cve/CVE-2023-28493_1_2.yaml
 ./poc/cve/CVE-2023-28493_1_3.yaml
+./poc/cve/CVE-2023-28493_2.yaml
 ./poc/cve/CVE-2023-28493_2_1.yaml
 ./poc/cve/CVE-2023-28493_3.yaml
 ./poc/cve/CVE-2023-28493_3_1.yaml
@@ -235309,6 +235673,7 @@
 ./poc/cve/CVE-2023-28495_1_1.yaml
 ./poc/cve/CVE-2023-28495_1_2.yaml
 ./poc/cve/CVE-2023-28495_1_3.yaml
+./poc/cve/CVE-2023-28495_2.yaml
 ./poc/cve/CVE-2023-28495_4.yaml
 ./poc/cve/CVE-2023-28496-d9ce516183ee203dc003febc2b9ac2c8.yaml
 ./poc/cve/CVE-2023-28496-d9ce516183ee203dc003febc2b9ac2c8_2.yaml
@@ -235351,6 +235716,7 @@
 ./poc/cve/CVE-2023-28498_1.yaml
 ./poc/cve/CVE-2023-28498_1_2.yaml
 ./poc/cve/CVE-2023-28498_1_3.yaml
+./poc/cve/CVE-2023-28498_2.yaml
 ./poc/cve/CVE-2023-28498_3.yaml
 ./poc/cve/CVE-2023-28498_3_1.yaml
 ./poc/cve/CVE-2023-28498_3_2.yaml
@@ -235396,6 +235762,7 @@
 ./poc/cve/CVE-2023-28533_1.yaml
 ./poc/cve/CVE-2023-28533_1_2.yaml
 ./poc/cve/CVE-2023-28533_1_3.yaml
+./poc/cve/CVE-2023-28533_2.yaml
 ./poc/cve/CVE-2023-28533_3.yaml
 ./poc/cve/CVE-2023-28533_3_2.yaml
 ./poc/cve/CVE-2023-28533_3_3.yaml
@@ -235591,6 +235958,7 @@
 ./poc/cve/CVE-2023-28663_1_1.yaml
 ./poc/cve/CVE-2023-28663_1_2.yaml
 ./poc/cve/CVE-2023-28663_1_3.yaml
+./poc/cve/CVE-2023-28663_2.yaml
 ./poc/cve/CVE-2023-28663_2_1.yaml
 ./poc/cve/CVE-2023-28663_3.yaml
 ./poc/cve/CVE-2023-28663_3_2.yaml
@@ -235604,6 +235972,7 @@
 ./poc/cve/CVE-2023-28664.yaml
 ./poc/cve/CVE-2023-28664_1.yaml
 ./poc/cve/CVE-2023-28664_1_3.yaml
+./poc/cve/CVE-2023-28664_2.yaml
 ./poc/cve/CVE-2023-28664_2_1.yaml
 ./poc/cve/CVE-2023-28664_3.yaml
 ./poc/cve/CVE-2023-28665-857f1e1111dc7df16435cdfb7b2e713b.yaml
@@ -235687,6 +236056,7 @@
 ./poc/cve/CVE-2023-28688.yaml
 ./poc/cve/CVE-2023-28688_1.yaml
 ./poc/cve/CVE-2023-28688_1_3.yaml
+./poc/cve/CVE-2023-28688_2.yaml
 ./poc/cve/CVE-2023-28688_2_1.yaml
 ./poc/cve/CVE-2023-28688_3.yaml
 ./poc/cve/CVE-2023-28688_3_1.yaml
@@ -235724,6 +236094,7 @@
 ./poc/cve/CVE-2023-28690_1_1.yaml
 ./poc/cve/CVE-2023-28690_1_2.yaml
 ./poc/cve/CVE-2023-28690_1_3.yaml
+./poc/cve/CVE-2023-28690_2.yaml
 ./poc/cve/CVE-2023-28690_2_1.yaml
 ./poc/cve/CVE-2023-28692-7b4520e4d7b9d68b771f1aacff132c6a.yaml
 ./poc/cve/CVE-2023-28692-7b4520e4d7b9d68b771f1aacff132c6a_1.yaml
@@ -235817,6 +236188,7 @@
 ./poc/cve/CVE-2023-28747_1_1.yaml
 ./poc/cve/CVE-2023-28747_1_2.yaml
 ./poc/cve/CVE-2023-28747_1_3.yaml
+./poc/cve/CVE-2023-28747_2.yaml
 ./poc/cve/CVE-2023-28747_4.yaml
 ./poc/cve/CVE-2023-28748-2e68c4a08b0718764943bda3fb602d97.yaml
 ./poc/cve/CVE-2023-28748-2e68c4a08b0718764943bda3fb602d97_1.yaml
@@ -235824,6 +236196,7 @@
 ./poc/cve/CVE-2023-28748-2e68c4a08b0718764943bda3fb602d97_3.yaml
 ./poc/cve/CVE-2023-28748-copy_or_move_comments-e2b020c3-0eb9-4ff1-b94e-e32452695b5d.yaml
 ./poc/cve/CVE-2023-28748.yaml
+./poc/cve/CVE-2023-28748_1.yaml
 ./poc/cve/CVE-2023-28748_3.yaml
 ./poc/cve/CVE-2023-28749-3364bae4f901494af65d8b5a688ce38a.yaml
 ./poc/cve/CVE-2023-28749-3364bae4f901494af65d8b5a688ce38a_1.yaml
@@ -235834,6 +236207,7 @@
 ./poc/cve/CVE-2023-28749_1_1.yaml
 ./poc/cve/CVE-2023-28749_1_2.yaml
 ./poc/cve/CVE-2023-28749_1_3.yaml
+./poc/cve/CVE-2023-28749_2.yaml
 ./poc/cve/CVE-2023-28749_3.yaml
 ./poc/cve/CVE-2023-28750-3a2ace7405881d1c62f7db315801fd2d.yaml
 ./poc/cve/CVE-2023-28750-3a2ace7405881d1c62f7db315801fd2d_1.yaml
@@ -235925,6 +236299,7 @@
 ./poc/cve/CVE-2023-28777_1.yaml
 ./poc/cve/CVE-2023-28777_1_1.yaml
 ./poc/cve/CVE-2023-28777_1_2.yaml
+./poc/cve/CVE-2023-28777_2.yaml
 ./poc/cve/CVE-2023-28777_2_1.yaml
 ./poc/cve/CVE-2023-28777_3.yaml
 ./poc/cve/CVE-2023-28778-a2a233ace2bf80a553d9a73e20630eda.yaml
@@ -235937,6 +236312,7 @@
 ./poc/cve/CVE-2023-28778_1_1.yaml
 ./poc/cve/CVE-2023-28778_1_2.yaml
 ./poc/cve/CVE-2023-28778_1_3.yaml
+./poc/cve/CVE-2023-28778_2.yaml
 ./poc/cve/CVE-2023-28778_2_1.yaml
 ./poc/cve/CVE-2023-28778_3.yaml
 ./poc/cve/CVE-2023-28778_3_1.yaml
@@ -235981,6 +236357,7 @@
 ./poc/cve/CVE-2023-28781_1_1.yaml
 ./poc/cve/CVE-2023-28781_1_2.yaml
 ./poc/cve/CVE-2023-28781_1_3.yaml
+./poc/cve/CVE-2023-28781_2.yaml
 ./poc/cve/CVE-2023-28781_2_1.yaml
 ./poc/cve/CVE-2023-28781_4.yaml
 ./poc/cve/CVE-2023-28782-aa120db5e5749d63d35396f794d7183f.yaml
@@ -236010,6 +236387,7 @@
 ./poc/cve/CVE-2023-28783_1_1.yaml
 ./poc/cve/CVE-2023-28783_1_2.yaml
 ./poc/cve/CVE-2023-28783_1_3.yaml
+./poc/cve/CVE-2023-28783_2.yaml
 ./poc/cve/CVE-2023-28783_2_1.yaml
 ./poc/cve/CVE-2023-28783_3.yaml
 ./poc/cve/CVE-2023-28783_3_1.yaml
@@ -236080,6 +236458,7 @@
 ./poc/cve/CVE-2023-28788_1_1.yaml
 ./poc/cve/CVE-2023-28788_1_2.yaml
 ./poc/cve/CVE-2023-28788_1_3.yaml
+./poc/cve/CVE-2023-28788_2.yaml
 ./poc/cve/CVE-2023-28788_2_1.yaml
 ./poc/cve/CVE-2023-28788_3.yaml
 ./poc/cve/CVE-2023-28788_3_1.yaml
@@ -236164,6 +236543,7 @@
 ./poc/cve/CVE-2023-2892_1_1.yaml
 ./poc/cve/CVE-2023-2892_1_2.yaml
 ./poc/cve/CVE-2023-2892_1_3.yaml
+./poc/cve/CVE-2023-2892_2.yaml
 ./poc/cve/CVE-2023-2892_2_1.yaml
 ./poc/cve/CVE-2023-2892_4.yaml
 ./poc/cve/CVE-2023-2893-714fbc07e30bf173041f6df53033d341.yaml
@@ -236241,6 +236621,7 @@
 ./poc/cve/CVE-2023-2893_1_1.yaml
 ./poc/cve/CVE-2023-2893_1_2.yaml
 ./poc/cve/CVE-2023-2893_1_3.yaml
+./poc/cve/CVE-2023-2893_2.yaml
 ./poc/cve/CVE-2023-2893_3.yaml
 ./poc/cve/CVE-2023-2893_3_1.yaml
 ./poc/cve/CVE-2023-2893_3_2.yaml
@@ -236298,6 +236679,7 @@
 ./poc/cve/CVE-2023-2897_1_1.yaml
 ./poc/cve/CVE-2023-2897_1_2.yaml
 ./poc/cve/CVE-2023-2897_1_3.yaml
+./poc/cve/CVE-2023-2897_2.yaml
 ./poc/cve/CVE-2023-2897_3.yaml
 ./poc/cve/CVE-2023-2897_3_1.yaml
 ./poc/cve/CVE-2023-2897_3_2.yaml
@@ -236328,6 +236710,7 @@
 ./poc/cve/CVE-2023-28987_1.yaml
 ./poc/cve/CVE-2023-28987_1_1.yaml
 ./poc/cve/CVE-2023-28987_1_2.yaml
+./poc/cve/CVE-2023-28987_2.yaml
 ./poc/cve/CVE-2023-28987_4.yaml
 ./poc/cve/CVE-2023-28988-49c4b036ce707fe4b969dea3c41ad152.yaml
 ./poc/cve/CVE-2023-28988-49c4b036ce707fe4b969dea3c41ad152_1.yaml
@@ -236338,6 +236721,7 @@
 ./poc/cve/CVE-2023-28988_1.yaml
 ./poc/cve/CVE-2023-28988_1_1.yaml
 ./poc/cve/CVE-2023-28988_1_2.yaml
+./poc/cve/CVE-2023-28988_2.yaml
 ./poc/cve/CVE-2023-28988_3.yaml
 ./poc/cve/CVE-2023-28988_3_1.yaml
 ./poc/cve/CVE-2023-28988_3_2.yaml
@@ -236426,6 +236810,7 @@
 ./poc/cve/CVE-2023-28994_1.yaml
 ./poc/cve/CVE-2023-28994_1_1.yaml
 ./poc/cve/CVE-2023-28994_1_2.yaml
+./poc/cve/CVE-2023-28994_2.yaml
 ./poc/cve/CVE-2023-28994_3.yaml
 ./poc/cve/CVE-2023-28994_3_1.yaml
 ./poc/cve/CVE-2023-28994_3_2.yaml
@@ -236485,6 +236870,7 @@
 ./poc/cve/CVE-2023-29094_1_1.yaml
 ./poc/cve/CVE-2023-29094_1_2.yaml
 ./poc/cve/CVE-2023-29094_1_3.yaml
+./poc/cve/CVE-2023-29094_2.yaml
 ./poc/cve/CVE-2023-29094_4.yaml
 ./poc/cve/CVE-2023-29095-7a817a6b6e0aa6166b9262df7f2969cd.yaml
 ./poc/cve/CVE-2023-29095-7a817a6b6e0aa6166b9262df7f2969cd_1.yaml
@@ -236580,6 +236966,7 @@
 ./poc/cve/CVE-2023-29101_1.yaml
 ./poc/cve/CVE-2023-29101_1_1.yaml
 ./poc/cve/CVE-2023-29101_1_3.yaml
+./poc/cve/CVE-2023-29101_2.yaml
 ./poc/cve/CVE-2023-29101_2_1.yaml
 ./poc/cve/CVE-2023-29101_3.yaml
 ./poc/cve/CVE-2023-29101_3_1.yaml
@@ -236590,6 +236977,7 @@
 ./poc/cve/CVE-2023-29102-70b6838f4c6f5956d0b3da9cb52455c0_3.yaml
 ./poc/cve/CVE-2023-29102-olive_one_click_demo_import-4f3e3311-11d8-4e4f-9d99-36533fe44d56.yaml
 ./poc/cve/CVE-2023-29102.yaml
+./poc/cve/CVE-2023-29102_1.yaml
 ./poc/cve/CVE-2023-29102_1_1.yaml
 ./poc/cve/CVE-2023-29102_2.yaml
 ./poc/cve/CVE-2023-29102_2_1.yaml
@@ -236759,6 +237147,7 @@
 ./poc/cve/CVE-2023-29237-3c541a374ccc7b2ed4541c3d3428b727_3.yaml
 ./poc/cve/CVE-2023-29237-remove_duplicate_posts-02dcf609-e8ef-4ff5-a61e-6c513af04ca2.yaml
 ./poc/cve/CVE-2023-29237.yaml
+./poc/cve/CVE-2023-29237_1.yaml
 ./poc/cve/CVE-2023-29238-0b589cf96889fce7b7aa48961fb675c6.yaml
 ./poc/cve/CVE-2023-29238-0b589cf96889fce7b7aa48961fb675c6_1.yaml
 ./poc/cve/CVE-2023-29238-0b589cf96889fce7b7aa48961fb675c6_2.yaml
@@ -236835,6 +237224,7 @@
 ./poc/cve/CVE-2023-29384-4e4d7eeb2b2b51efec61337a12e31f09_3.yaml
 ./poc/cve/CVE-2023-29384-jobwp-88f4c567-eb57-4f98-afdc-65f8863b90c3.yaml
 ./poc/cve/CVE-2023-29384.yaml
+./poc/cve/CVE-2023-29384_1.yaml
 ./poc/cve/CVE-2023-29384_2.yaml
 ./poc/cve/CVE-2023-29384_2_1.yaml
 ./poc/cve/CVE-2023-29384_2_2.yaml
@@ -236864,6 +237254,7 @@
 ./poc/cve/CVE-2023-29386_1_1.yaml
 ./poc/cve/CVE-2023-29386_1_2.yaml
 ./poc/cve/CVE-2023-29386_1_3.yaml
+./poc/cve/CVE-2023-29386_2.yaml
 ./poc/cve/CVE-2023-29386_3.yaml
 ./poc/cve/CVE-2023-29386_4.yaml
 ./poc/cve/CVE-2023-29387-cc199db4a77105602d28c9c2265104ed.yaml
@@ -236929,6 +237320,7 @@
 ./poc/cve/CVE-2023-29424.yaml
 ./poc/cve/CVE-2023-29424_1.yaml
 ./poc/cve/CVE-2023-29424_1_1.yaml
+./poc/cve/CVE-2023-29424_2.yaml
 ./poc/cve/CVE-2023-29424_3.yaml
 ./poc/cve/CVE-2023-29424_4.yaml
 ./poc/cve/CVE-2023-29425-96ed8a1139470a0104f5e2ce508deeac.yaml
@@ -236940,6 +237332,7 @@
 ./poc/cve/CVE-2023-29425_1_1.yaml
 ./poc/cve/CVE-2023-29425_1_2.yaml
 ./poc/cve/CVE-2023-29425_1_3.yaml
+./poc/cve/CVE-2023-29425_2.yaml
 ./poc/cve/CVE-2023-29425_2_1.yaml
 ./poc/cve/CVE-2023-29425_3.yaml
 ./poc/cve/CVE-2023-29425_3_1.yaml
@@ -236965,6 +237358,7 @@
 ./poc/cve/CVE-2023-29427_1.yaml
 ./poc/cve/CVE-2023-29427_1_2.yaml
 ./poc/cve/CVE-2023-29427_1_3.yaml
+./poc/cve/CVE-2023-29427_2.yaml
 ./poc/cve/CVE-2023-29427_3.yaml
 ./poc/cve/CVE-2023-29428-6173f85b6a75251e0527106e9b3effc4.yaml
 ./poc/cve/CVE-2023-29428-6173f85b6a75251e0527106e9b3effc4_1.yaml
@@ -237096,6 +237490,7 @@
 ./poc/cve/CVE-2023-29436_1_1.yaml
 ./poc/cve/CVE-2023-29436_1_2.yaml
 ./poc/cve/CVE-2023-29436_1_3.yaml
+./poc/cve/CVE-2023-29436_2.yaml
 ./poc/cve/CVE-2023-29436_3.yaml
 ./poc/cve/CVE-2023-29436_3_1.yaml
 ./poc/cve/CVE-2023-29436_3_3.yaml
@@ -237127,6 +237522,7 @@
 ./poc/cve/CVE-2023-29438_1_1.yaml
 ./poc/cve/CVE-2023-29438_1_2.yaml
 ./poc/cve/CVE-2023-29438_1_3.yaml
+./poc/cve/CVE-2023-29438_2.yaml
 ./poc/cve/CVE-2023-29438_2_1.yaml
 ./poc/cve/CVE-2023-29438_3.yaml
 ./poc/cve/CVE-2023-29438_3_1.yaml
@@ -302913,6 +303309,7 @@
 ./poc/cve/CVE-2024-2239_2_2.yaml
 ./poc/cve/CVE-2024-2239_2_3.yaml
 ./poc/cve/CVE-2024-2239_4.yaml
+./poc/cve/CVE-2024-22415.yaml
 ./poc/cve/CVE-2024-2242-8b36c4ecd0a0c68d6b11572547227a00.yaml
 ./poc/cve/CVE-2024-2242-8b36c4ecd0a0c68d6b11572547227a00_1.yaml
 ./poc/cve/CVE-2024-2242-8b36c4ecd0a0c68d6b11572547227a00_2.yaml
@@ -316396,6 +316793,7 @@
 ./poc/cve/CVE-2024-3200-1f7bd90482b50c369b0d7292881d0068_1.yaml
 ./poc/cve/CVE-2024-3200-wpforo-f54cdad2-88db-4604-8064-fa6175176760.yaml
 ./poc/cve/CVE-2024-3200.yaml
+./poc/cve/CVE-2024-32005.yaml
 ./poc/cve/CVE-2024-3200_1.yaml
 ./poc/cve/CVE-2024-3200_1_1.yaml
 ./poc/cve/CVE-2024-3200_1_2.yaml
@@ -354590,6 +354988,7 @@
 ./poc/cve/CVE-2024-5349_3.yaml
 ./poc/cve/CVE-2024-5349_4.yaml
 ./poc/cve/CVE-2024-53504.yaml
+./poc/cve/CVE-2024-53507.yaml
 ./poc/cve/CVE-2024-53677.yaml
 ./poc/cve/CVE-2024-53704.yaml
 ./poc/cve/CVE-2024-53704_1.yaml
@@ -402918,6 +403317,7 @@
 ./poc/cve/CVE-2025-48954_1.yaml
 ./poc/cve/CVE-2025-48954_2.yaml
 ./poc/cve/CVE-2025-48954_3.yaml
+./poc/cve/CVE-2025-48957.yaml
 ./poc/cve/CVE-2025-49001.yaml
 ./poc/cve/CVE-2025-49002.yaml
 ./poc/cve/CVE-2025-49028-transmail-b088ac09-bb14-45d8-9771-9be4cf580c1c.yaml
@@ -414148,6 +414548,7 @@
 ./poc/cve/CVE-2026-109555-wp_staging-bf4d6205-3653-4678-86e0-4303a736bb72.yaml
 ./poc/cve/CVE-2026-109555-wp_staging_pro-bf4d6205-3653-4678-86e0-4303a736bb72.yaml
 ./poc/cve/CVE-2026-109586-wp_staging-9c84a5cc-fefa-4e2a-b403-cc4a2db7f8e7.yaml
+./poc/cve/CVE-2026-109586.yaml
 ./poc/cve/CVE-2026-109590-tour_booking_manager-2100f72a-ff75-4429-8dc6-be5b6e3c84cb.yaml
 ./poc/cve/CVE-2026-109591-ultimate_auction-fe60d4c3-a7ec-452b-b94d-4314ed8a2aad.yaml
 ./poc/cve/CVE-2026-109592-desktop_mode-a62e499d-6520-4bad-963a-ff7619daa5f8.yaml
@@ -414177,6 +414578,7 @@
 ./poc/cve/CVE-2026-1098-cm_css_columns-dabcc606-04ab-4fb0-bf3c-d3ad915b8904.yaml
 ./poc/cve/CVE-2026-109870-user_registration-505336a7-8645-44f2-83c3-96cc97d37c2c.yaml
 ./poc/cve/CVE-2026-109871-user_registration-9c918e5c-bc2a-48d8-8ed1-fad5f6c9fafa.yaml
+./poc/cve/CVE-2026-109872-trx_addons-30cada07-3fd6-474b-af32-07e56538476e.yaml
 ./poc/cve/CVE-2026-109873-user_registration-746e4fcc-4c12-4eb2-b0c6-46a48404f647.yaml
 ./poc/cve/CVE-2026-109878-elementor-a21897ff-42c2-4076-880a-3c420262780a.yaml
 ./poc/cve/CVE-2026-109883-elementor-e458ccae-7f42-4a8c-8020-01046d80c3fa.yaml
@@ -414903,6 +415305,7 @@
 ./poc/cve/CVE-2026-1165-ays_popup_box-585a9eb4-f394-4cb2-9050-659171a994d9.yaml
 ./poc/cve/CVE-2026-116509-quiz_master_next-cbca9065-6f0a-4fb3-ba54-ebd8a7c44af1.yaml
 ./poc/cve/CVE-2026-116512-wedevs_project_manager-d3e300b3-39cc-4681-a8e8-02d9743f97ff.yaml
+./poc/cve/CVE-2026-116512.yaml
 ./poc/cve/CVE-2026-116518-elasticpress-4e3af605-3f95-4dd2-a028-a38519afc296.yaml
 ./poc/cve/CVE-2026-116519-geo_mashup-a8c4fcfd-fa59-41f6-a852-02220bf995ff.yaml
 ./poc/cve/CVE-2026-116520-password_protect_page-c549ba14-276e-46ab-8019-97430a566d8c.yaml
@@ -415712,6 +416115,7 @@
 ./poc/cve/CVE-2026-1228-timeline_block_block-cecebfd0-c2af-4150-8793-299cdbeaa7b9.yaml
 ./poc/cve/CVE-2026-12281-shibboleth-cb55be41-c3aa-4f1e-9330-a31181a3a264.yaml
 ./poc/cve/CVE-2026-123044-contentpen-b909953d-3c0b-4805-b0fb-3b5b5c0379da.yaml
+./poc/cve/CVE-2026-123044.yaml
 ./poc/cve/CVE-2026-123046-seojuice-e6757e60-851a-4a80-9907-e3f19a764672.yaml
 ./poc/cve/CVE-2026-123064-wp_base_booking_of_appointments_services_and_events-35b1976f-88cb-4457-8d03-bcf7788f1385.yaml
 ./poc/cve/CVE-2026-123068-front_editor-53d743e4-ce33-4429-8f8c-5eb0446cb8ac.yaml
@@ -417187,6 +417591,7 @@
 ./poc/cve/CVE-2026-136599-cubewp_framework-e83984da-7098-4bbb-90ac-e1b89ffafb7b.yaml
 ./poc/cve/CVE-2026-136607-geodirectory-d70bc72a-fb6e-4c41-9d5c-c351aaa98a3d.yaml
 ./poc/cve/CVE-2026-136610-pixelines_email_protector-f1554c03-0750-44e1-b005-35796ca3fead.yaml
+./poc/cve/CVE-2026-136716.yaml
 ./poc/cve/CVE-2026-1368-video_conferencing_with_zoom_api-512e042e-c280-4966-b41c-ce589ca035af.yaml
 ./poc/cve/CVE-2026-1368.yaml
 ./poc/cve/CVE-2026-136859-wp_spell_check-e9c4e451-78e2-479e-b228-96a54bec31dd.yaml
@@ -417296,6 +417701,7 @@
 ./poc/cve/CVE-2026-1401-tune_library-cd600810-b1bc-4025-b441-5c90da7240de.yaml
 ./poc/cve/CVE-2026-140273-ameliabooking-e00e1d88-a98e-46b2-8b08-4a38c9e174b5.yaml
 ./poc/cve/CVE-2026-14029-groundhogg-fb7fd98d-de1d-4b06-b769-92df40bc1873.yaml
+./poc/cve/CVE-2026-140348.yaml
 ./poc/cve/CVE-2026-1404-ultimate_member-ba62b804-f101-4e29-8304-fb2b7dad333c.yaml
 ./poc/cve/CVE-2026-1405-slider_future-34b52ca2-c05f-49b7-846f-a67136d7d379.yaml
 ./poc/cve/CVE-2026-1405.yaml
@@ -417422,6 +417828,7 @@
 ./poc/cve/CVE-2026-14489-whmcs_bridge-c4fe6dcc-93c8-4956-85ae-a1125bc84509.yaml
 ./poc/cve/CVE-2026-14490-demi_backup_migration-63922c28-0cb5-4abe-85ee-20b2cc6f015d.yaml
 ./poc/cve/CVE-2026-14491-local_sync-4d3a5a4b-bd29-418c-a204-f0ed9afb03fb.yaml
+./poc/cve/CVE-2026-14491.yaml
 ./poc/cve/CVE-2026-14492-local_sync-26edb085-4737-46a1-be76-b4b955d19aa0.yaml
 ./poc/cve/CVE-2026-14494-sigmaforms_pro-44d63454-87f0-49e3-ac04-2fa83882500d.yaml
 ./poc/cve/CVE-2026-14495-dologin-16bce371-b524-48eb-8537-3f9df802abd3.yaml
@@ -418477,6 +418884,7 @@
 ./poc/cve/CVE-2026-19253-cache_enabler-243e3d0d-3a4f-4817-84ac-0346c2d69152.yaml
 ./poc/cve/CVE-2026-19256-change_wp_admin_login-4bede27c-0bc2-4ca6-ad90-89667e4560a6.yaml
 ./poc/cve/CVE-2026-1926-subscriptions_for_woocommerce-eabfdf29-eca9-4e4b-b809-23a83f5a91ac.yaml
+./poc/cve/CVE-2026-19264.yaml
 ./poc/cve/CVE-2026-1927-greenshift_animation_and_page_builder_blocks-6e2128db-ca9f-4211-8bc5-01a2cc1cba64.yaml
 ./poc/cve/CVE-2026-1928-seo_by_rank_math-cd4395be-7b4c-46b0-be00-7dedc6691f4a.yaml
 ./poc/cve/CVE-2026-1929-advanced_woo_labels-bbae9c33-becb-4c9d-917f-0d8fe8312d0c.yaml
@@ -423289,6 +423697,7 @@
 ./poc/cve/CVE-2026-7232-formcraft3-6b30089a-2267-47b9-b0a5-d6eeadfe51d2.yaml
 ./poc/cve/CVE-2026-7249-location_weather-d472011d-1623-4791-9d56-715d90fe0469.yaml
 ./poc/cve/CVE-2026-7252-wp_optimize-cc815ef2-dd02-4faa-b202-dd1552f889db.yaml
+./poc/cve/CVE-2026-72529.yaml
 ./poc/cve/CVE-2026-7284-easy_elements-32b6ccfe-a659-41e4-9cec-146f4f910071.yaml
 ./poc/cve/CVE-2026-72867.yaml
 ./poc/cve/CVE-2026-72898.yaml
@@ -423633,6 +424042,7 @@
 ./poc/cve/CVE-2026-7726-layouts_for_wpbakery-2beaf82f-3709-48de-bcc2-535479c4fafe.yaml
 ./poc/cve/CVE-2026-77263-iubenda_cookie_law_solution-f8d18aaa-c8f4-4688-841d-2a77b71b60b0.yaml
 ./poc/cve/CVE-2026-77264-automation_web_platform-7e473896-d94c-4f6a-a96c-bb90902532cc.yaml
+./poc/cve/CVE-2026-77295.yaml
 ./poc/cve/CVE-2026-77318.yaml
 ./poc/cve/CVE-2026-77365-optimole_wp-b8634a78-e0d3-4e2e-87d8-4277f56511c6.yaml
 ./poc/cve/CVE-2026-77367.yaml
@@ -424623,6 +425033,7 @@
 ./poc/cve/CVE-2026-8875-easy_prism_syntax_highlighter-aa690c4d-15c4-43bc-b8f7-017b7741c5cd.yaml
 ./poc/cve/CVE-2026-88764-simple_membership-1bfb0bab-20d0-4172-b912-7f209cad4c3b.yaml
 ./poc/cve/CVE-2026-8877-responsive_video_embedder-00f5cf90-cc63-4e51-b1be-1152abefc59d.yaml
+./poc/cve/CVE-2026-88771.yaml
 ./poc/cve/CVE-2026-88782-kubio-b73923c9-4b2e-413f-bf6d-698d0d0e5231.yaml
 ./poc/cve/CVE-2026-88783-kubio-7a04ede7-4ce6-4714-a776-3aa949a92ae2.yaml
 ./poc/cve/CVE-2026-88784-weglot-52c19956-89ff-4909-8fed-470fdedcf994.yaml
@@ -444709,6 +445120,7 @@
 ./poc/default/bonita-default-login_2.yaml
 ./poc/default/bonita-default-login_3.yaml
 ./poc/default/bonita-default-login_4.yaml
+./poc/default/bookstack-default-login.yaml
 ./poc/default/brickcom-camera-default-login.yaml
 ./poc/default/businessintelligence-default-login-814.yaml
 ./poc/default/businessintelligence-default-login-814_1.yaml
@@ -449061,6 +449473,7 @@
 ./poc/default/telecom-gateway-default-password.yaml
 ./poc/default/telecom-gateway-default-password.yml
 ./poc/default/telecom-gateway-default-password_3.yaml
+./poc/default/thehive-default-login.yaml
 ./poc/default/timekeeper-default-login.yaml
 ./poc/default/timekeeper-default-login_1.yaml
 ./poc/default/timekeeper-default-login_1_1.yaml
@@ -454388,6 +454801,7 @@
 ./poc/detect/hikvision-detection-7955_1_1.yaml
 ./poc/detect/hikvision-detection-7955_1_2.yaml
 ./poc/detect/hikvision-detection-7955_1_3.yaml
+./poc/detect/hikvision-detection-7955_2.yaml
 ./poc/detect/hikvision-detection.yaml
 ./poc/detect/hipcam-detect.yaml
 ./poc/detect/hipcam-detect_2.yaml
@@ -456608,6 +457022,7 @@
 ./poc/detect/node-red-detect-9138_2.yaml
 ./poc/detect/node-red-detect-9138_3.yaml
 ./poc/detect/node-red-detect-9139.yaml
+./poc/detect/node-red-detect-9139_1.yaml
 ./poc/detect/node-red-detect-9139_1_1.yaml
 ./poc/detect/node-red-detect-9139_3.yaml
 ./poc/detect/node-red-detect.yaml
@@ -465193,6 +465608,7 @@
 ./poc/exposed/dashboard-exposed_2.yaml
 ./poc/exposed/dashboard-exposed_3.yaml
 ./poc/exposed/dashboard-exposed_4.yaml
+./poc/exposed/dask-dashboard-exposure.yaml
 ./poc/exposed/database-create-json-exposure.yaml
 ./poc/exposed/database.json-exposure.yaml
 ./poc/exposed/database.json-exposure_1.yaml
@@ -494687,6 +495103,7 @@
 ./poc/microsoft/74cms-ajax-common-php-sqli_1.yaml
 ./poc/microsoft/74cms-ajax-common-php-sqli_2.yaml
 ./poc/microsoft/74cms-ajax-personal-controller-class-php-sqlinject.yaml
+./poc/microsoft/74cms-ajax-personal-controller-class-php-sqlinject_1.yaml
 ./poc/microsoft/74cms-front-desk-getshell.yaml
 ./poc/microsoft/74cms-front-desk-getshell_1.yaml
 ./poc/microsoft/74cms-front-desk-getshell_1_1.yaml
@@ -510107,6 +510524,7 @@
 ./poc/nodejs/node-red-detect-9138_2.yaml
 ./poc/nodejs/node-red-detect-9138_3.yaml
 ./poc/nodejs/node-red-detect-9139.yaml
+./poc/nodejs/node-red-detect-9139_1.yaml
 ./poc/nodejs/node-red-detect-9139_1_1.yaml
 ./poc/nodejs/node-red-detect-9139_3.yaml
 ./poc/nodejs/node-red-detect.yaml
@@ -516664,6 +517082,7 @@
 ./poc/other/1178643585_2.yaml
 ./poc/other/1178874337.yaml
 ./poc/other/1178874337_1.yaml
+./poc/other/1178874337_2.yaml
 ./poc/other/1178895696.yaml
 ./poc/other/1178895696_1.yaml
 ./poc/other/1178895696_2.yaml
@@ -517215,6 +517634,7 @@
 ./poc/other/122967401_1.yaml
 ./poc/other/122967401_2.yaml
 ./poc/other/123-chat-videochat-1050a0dc63f69ad77a3b1dd0233cad1d.yaml
+./poc/other/123-chat-videochat-1050a0dc63f69ad77a3b1dd0233cad1d_1.yaml
 ./poc/other/123-chat-videochat-1050a0dc63f69ad77a3b1dd0233cad1d_2.yaml
 ./poc/other/123-chat-videochat-3b042f0cc8525fd614c12399e0317116.yaml
 ./poc/other/123-chat-videochat-3b042f0cc8525fd614c12399e0317116_1.yaml
@@ -519907,6 +520327,7 @@
 ./poc/other/1494721819_1.yaml
 ./poc/other/1494721819_2.yaml
 ./poc/other/1495007198.yaml
+./poc/other/1495007198_1.yaml
 ./poc/other/1495007198_2.yaml
 ./poc/other/1495383892.yaml
 ./poc/other/1495383892_1.yaml
@@ -520452,6 +520873,7 @@
 ./poc/other/1557606356_2.yaml
 ./poc/other/155762407.yaml
 ./poc/other/155762407_1.yaml
+./poc/other/155762407_2.yaml
 ./poc/other/1558012841.yaml
 ./poc/other/1558964815.yaml
 ./poc/other/1558964815_1.yaml
@@ -522203,6 +522625,7 @@
 ./poc/other/1729729138_2.yaml
 ./poc/other/1730172751.yaml
 ./poc/other/1730172751_1.yaml
+./poc/other/1730172751_2.yaml
 ./poc/other/1730193068.yaml
 ./poc/other/1730193068_1.yaml
 ./poc/other/1730193068_2.yaml
@@ -525657,6 +526080,7 @@
 ./poc/other/2049263440_2.yaml
 ./poc/other/2049287136.yaml
 ./poc/other/2049287136_1.yaml
+./poc/other/2049287136_2.yaml
 ./poc/other/2049359605.yaml
 ./poc/other/2049359605_1.yaml
 ./poc/other/2049359605_2.yaml
@@ -528060,6 +528484,7 @@
 ./poc/other/2312871189_2.yaml
 ./poc/other/231290542.yaml
 ./poc/other/231290542_1.yaml
+./poc/other/231290542_2.yaml
 ./poc/other/2313352096.yaml
 ./poc/other/2313352096_1.yaml
 ./poc/other/2313352096_2.yaml
@@ -528480,6 +528905,7 @@
 ./poc/other/2359266431_1.yaml
 ./poc/other/2359266431_2.yaml
 ./poc/other/2359402748.yaml
+./poc/other/2359402748_1.yaml
 ./poc/other/2359402748_2.yaml
 ./poc/other/2359698120.yaml
 ./poc/other/2359894200.yaml
@@ -529014,6 +529440,7 @@
 ./poc/other/2411568314_1.yaml
 ./poc/other/2411568314_2.yaml
 ./poc/other/2411987802.yaml
+./poc/other/2411987802_1.yaml
 ./poc/other/2411987802_2.yaml
 ./poc/other/2412085122.yaml
 ./poc/other/2412085122_1.yaml
@@ -533053,6 +533480,7 @@
 ./poc/other/28379602_2.yaml
 ./poc/other/283828119.yaml
 ./poc/other/283828119_1.yaml
+./poc/other/283828119_2.yaml
 ./poc/other/2838435716.yaml
 ./poc/other/2838435716_1.yaml
 ./poc/other/2838435716_2.yaml
@@ -534482,6 +534910,7 @@
 ./poc/other/2980072474_2.yaml
 ./poc/other/2980089605.yaml
 ./poc/other/2980089605_1.yaml
+./poc/other/2980089605_2.yaml
 ./poc/other/2980633305.yaml
 ./poc/other/2980633305_1.yaml
 ./poc/other/2980633305_2.yaml
@@ -535474,6 +535903,7 @@
 ./poc/other/307744699_2.yaml
 ./poc/other/307753328.yaml
 ./poc/other/307753328_1.yaml
+./poc/other/307753328_2.yaml
 ./poc/other/3077826589.yaml
 ./poc/other/3077859229.yaml
 ./poc/other/3077859229_1.yaml
@@ -539442,6 +539872,7 @@
 ./poc/other/3492582479.yaml
 ./poc/other/3492754116.yaml
 ./poc/other/3492754116_1.yaml
+./poc/other/3492754116_2.yaml
 ./poc/other/3493613492.yaml
 ./poc/other/3493777230.yaml
 ./poc/other/3493777230_1.yaml
@@ -540221,6 +540652,7 @@
 ./poc/other/3571902229_2.yaml
 ./poc/other/357195102.yaml
 ./poc/other/357195102_1.yaml
+./poc/other/357195102_2.yaml
 ./poc/other/357279525.yaml
 ./poc/other/357279525_1.yaml
 ./poc/other/357279525_2.yaml
@@ -541553,6 +541985,7 @@
 ./poc/other/3701968981_2.yaml
 ./poc/other/3702328642.yaml
 ./poc/other/3702328642_1.yaml
+./poc/other/3702328642_2.yaml
 ./poc/other/3702709695.yaml
 ./poc/other/3702709695_1.yaml
 ./poc/other/3702709695_2.yaml
@@ -552004,6 +552437,7 @@
 ./poc/other/86489534_2.yaml
 ./poc/other/86540086.yaml
 ./poc/other/86540086_1.yaml
+./poc/other/86540086_2.yaml
 ./poc/other/865500031.yaml
 ./poc/other/865500031_1.yaml
 ./poc/other/865500031_2.yaml
@@ -552146,6 +552580,7 @@
 ./poc/other/880360068_1.yaml
 ./poc/other/880360068_2.yaml
 ./poc/other/880420720.yaml
+./poc/other/880420720_1.yaml
 ./poc/other/880420720_2.yaml
 ./poc/other/880478303.yaml
 ./poc/other/880478303_1.yaml
@@ -601282,6 +601717,7 @@
 ./poc/other/crafts-and-arts-c72a9e11e01a72eae1d02c081157d82c_3.yaml
 ./poc/other/crafts-and-arts.yaml
 ./poc/other/crafts_and_arts-149fbc16-c35d-4f4b-9bae-13c05451de54.yaml
+./poc/other/crafty-controller-panel.yaml
 ./poc/other/crash-on-audit-fail.yaml
 ./poc/other/crash-on-audit-fail_1.yaml
 ./poc/other/crash-on-audit-fail_3.yaml
@@ -679666,6 +680102,7 @@
 ./poc/other/navidrome-admin-install_1.yaml
 ./poc/other/navidrome-admin-install_2.yaml
 ./poc/other/navidrome-admin-install_3.yaml
+./poc/other/navidrome-panel.yaml
 ./poc/other/navidrome.yaml
 ./poc/other/navidrome_1.yaml
 ./poc/other/navidrome_2.yaml
@@ -682874,6 +683311,7 @@
 ./poc/other/nifi-detech-9131_1_1.yaml
 ./poc/other/nifi-detech-9131_2.yaml
 ./poc/other/nifi-detech-9132.yaml
+./poc/other/nifi-detech-9132_1.yaml
 ./poc/other/nifi-detech-9132_2.yaml
 ./poc/other/nifi-detech.yaml
 ./poc/other/nifi-detech_1.yaml
@@ -707081,6 +707519,8 @@
 ./poc/other/read_more_excerpt_link-27c3d563-4ed5-47a1-ae2c-ff765fb56cb7.yaml
 ./poc/other/read_offline-7f20352f-386f-45ab-b719-8a70f5c11b02.yaml
 ./poc/other/readabler-baaa9688-dfdc-4ab2-b033-fe2b13a42e77.yaml
+./poc/other/readeck-installer.yaml
+./poc/other/readeck-panel.yaml
 ./poc/other/readme-creator-4d0255d24d282dc743c68ae59a66cf6e.yaml
 ./poc/other/readme-creator-4d0255d24d282dc743c68ae59a66cf6e_1.yaml
 ./poc/other/readme-creator-4d0255d24d282dc743c68ae59a66cf6e_2.yaml
@@ -746265,6 +746705,7 @@
 ./poc/other/trx_addons-1a623ee6ca6936e1c73994b5a69cbcf1_1.yaml
 ./poc/other/trx_addons-1a623ee6ca6936e1c73994b5a69cbcf1_2.yaml
 ./poc/other/trx_addons-1a623ee6ca6936e1c73994b5a69cbcf1_3.yaml
+./poc/other/trx_addons-30cada07-3fd6-474b-af32-07e56538476e.yaml
 ./poc/other/trx_addons-44dab041-9c61-4830-b4e7-7d80ebc7210d.yaml
 ./poc/other/trx_addons-7c1372bd-821d-439c-9b11-dfa5f08dd0dd.yaml
 ./poc/other/trx_addons-7c2c52e4-a1a5-490c-8245-c659f231df4f.yaml
@@ -773459,6 +773900,7 @@
 ./poc/php/74cms-ajax-common-php-sqli_1.yaml
 ./poc/php/74cms-ajax-common-php-sqli_2.yaml
 ./poc/php/74cms-ajax-personal-controller-class-php-sqlinject.yaml
+./poc/php/74cms-ajax-personal-controller-class-php-sqlinject_1.yaml
 ./poc/php/ApPHP-MicroBlog-rc-1.yaml
 ./poc/php/ApPHP-MicroBlog-rc.yaml
 ./poc/php/ApPHP-MicroBlog-rce (copy 1).yaml
@@ -812919,6 +813361,7 @@
 ./poc/sql/74cms-ajax-common-php-sqli_1.yaml
 ./poc/sql/74cms-ajax-common-php-sqli_2.yaml
 ./poc/sql/74cms-ajax-personal-controller-class-php-sqlinject.yaml
+./poc/sql/74cms-ajax-personal-controller-class-php-sqlinject_1.yaml
 ./poc/sql/74cms-show-sqli.yaml
 ./poc/sql/74cms-show-sqli_1.yaml
 ./poc/sql/74cms-show-sqli_2.yaml
@@ -861414,6 +861857,7 @@
 ./poc/sql_injection/74cms-ajax-common-php-sqli_1.yaml
 ./poc/sql_injection/74cms-ajax-common-php-sqli_2.yaml
 ./poc/sql_injection/74cms-ajax-personal-controller-class-php-sqlinject.yaml
+./poc/sql_injection/74cms-ajax-personal-controller-class-php-sqlinject_1.yaml
 ./poc/sql_injection/74cms-show-sqli.yaml
 ./poc/sql_injection/74cms-show-sqli_1.yaml
 ./poc/sql_injection/74cms-show-sqli_2.yaml
