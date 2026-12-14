@@ -130806,6 +130806,7 @@
 ./poc/cve/CVE-2020-22570_1.yaml
 ./poc/cve/CVE-2020-22570_2.yaml
 ./poc/cve/CVE-2020-22570_3.yaml
+./poc/cve/CVE-2020-22623.yaml
 ./poc/cve/CVE-2020-22761.yaml
 ./poc/cve/CVE-2020-22761_1.yaml
 ./poc/cve/CVE-2020-22761_2.yaml
@@ -235644,6 +235645,7 @@
 ./poc/cve/CVE-2023-28432_5.yaml
 ./poc/cve/CVE-2023-28432_6.yaml
 ./poc/cve/CVE-2023-28432_7.yaml
+./poc/cve/CVE-2023-28434.yaml
 ./poc/cve/CVE-2023-2843_1.yaml
 ./poc/cve/CVE-2023-2843_2.yaml
 ./poc/cve/CVE-2023-2843_2_1.yaml
@@ -237669,6 +237671,7 @@
 ./poc/cve/CVE-2023-2948_3.yaml
 ./poc/cve/CVE-2023-2948_4.yaml
 ./poc/cve/CVE-2023-2949.yaml
+./poc/cve/CVE-2023-29492.yaml
 ./poc/cve/CVE-2023-2949_1.yaml
 ./poc/cve/CVE-2023-2949_1_1.yaml
 ./poc/cve/CVE-2023-2949_1_2.yaml
@@ -271637,6 +271640,7 @@
 ./poc/cve/CVE-2023-5439_1_1.yaml
 ./poc/cve/CVE-2023-5439_2.yaml
 ./poc/cve/CVE-2023-54413-sitepress_multilingual_cms-2b2302d9-426c-415b-a7d3-3a9de95d87d1.yaml
+./poc/cve/CVE-2023-54419.yaml
 ./poc/cve/CVE-2023-5448-336009ad04d334812bbad0f8a94c1c6a.yaml
 ./poc/cve/CVE-2023-5448-336009ad04d334812bbad0f8a94c1c6a_1.yaml
 ./poc/cve/CVE-2023-5448-336009ad04d334812bbad0f8a94c1c6a_2.yaml
@@ -342951,6 +342955,7 @@
 ./poc/cve/CVE-2024-45488_1.yaml
 ./poc/cve/CVE-2024-45488_2.yaml
 ./poc/cve/CVE-2024-45488_3.yaml
+./poc/cve/CVE-2024-45506.yaml
 ./poc/cve/CVE-2024-45507.yaml
 ./poc/cve/CVE-2024-45507_1.yaml
 ./poc/cve/CVE-2024-45507_1_1.yaml
@@ -418706,6 +418711,7 @@
 ./poc/cve/CVE-2026-1461-simple_membership-4e4df9a6-8f7d-428b-a596-0751ca047169.yaml
 ./poc/cve/CVE-2026-1463-nextgen_gallery-2d7bc556-cdaf-42a7-8801-ad2e4945a137.yaml
 ./poc/cve/CVE-2026-146591-wordpress_simple_paypal_shopping_cart-dd13117d-0881-4358-a8ef-350a9baf1abe.yaml
+./poc/cve/CVE-2026-146603.yaml
 ./poc/cve/CVE-2026-146615-marqueex-1d8c3bd3-9dbc-46b7-b0a4-8a230770bb52.yaml
 ./poc/cve/CVE-2026-146616-xagio_seo-7b743baf-ba08-4297-9397-d011ea95fb88.yaml
 ./poc/cve/CVE-2026-146617-marqueex-0a20d56d-cdfd-47c0-b9b2-f4904dc6fe38.yaml
@@ -423153,6 +423159,7 @@
 ./poc/cve/CVE-2026-54197-getgenie-274563e0-7480-460b-bd95-daa64ad45d83.yaml
 ./poc/cve/CVE-2026-54198-media_library_assistant-4414cabb-765d-4ba9-be7a-acaf9ea6e45f.yaml
 ./poc/cve/CVE-2026-54236.yaml
+./poc/cve/CVE-2026-54237.yaml
 ./poc/cve/CVE-2026-5425-social_photo_feed_widget-2584097a-8955-41c7-b009-c6502fe8b99b.yaml
 ./poc/cve/CVE-2026-5427-kubio-d8096f3c-e1a9-424f-af10-3e80212db985.yaml
 ./poc/cve/CVE-2026-5428-royal_elementor_addons-ba7b8fe5-aa49-4a70-89c9-1b95a30b1142.yaml
@@ -424552,6 +424559,7 @@
 ./poc/cve/CVE-2026-6826.yaml
 ./poc/cve/CVE-2026-6828-fluentform-ce2d2594-e856-4249-9467-01c0fe1c0c71.yaml
 ./poc/cve/CVE-2026-6831-advanced_cf7_db-b3c5fe0b-8a22-4df2-9adf-b6a7fe1a8a8c.yaml
+./poc/cve/CVE-2026-68524.yaml
 ./poc/cve/CVE-2026-6854-my_calendar-aa1ed81c-04cb-4ccd-8c30-b1d943730909.yaml
 ./poc/cve/CVE-2026-6854.yaml
 ./poc/cve/CVE-2026-68564-notificationx_pro-0adad1bc-8803-4c20-ae9f-ab8b66d1e6df.yaml
@@ -485860,6 +485868,7 @@
 ./poc/java/jolokia-tomcat-creds-leak_1.yaml
 ./poc/java/jolokia-tomcat-creds-leak_1_1.yaml
 ./poc/java/jolokia-tomcat-creds-leak_3.yaml
+./poc/java/jreport.yaml
 ./poc/java/jsf-detect.yaml
 ./poc/java/jsf-detect_1.yaml
 ./poc/java/jsf-detect_1_1.yaml
@@ -510711,6 +510720,7 @@
 ./poc/nginx/nginxwebui-runcmd-rce_1_1.yaml
 ./poc/nginx/nginxwebui-runcmd-rce_2.yaml
 ./poc/nginx/nginxwebui-runcmd-rce_3.yaml
+./poc/nginx/nginxwebui.yaml
 ./poc/nginx/phpstudy-nginx-wrong-resolve.yaml
 ./poc/nginx/phpstudy-nginx-wrong-resolve.yml
 ./poc/nginx/phpstudy-nginx-wrong-resolve_1.yaml
@@ -644738,6 +644748,7 @@
 ./poc/other/haproxy-status_3.yaml
 ./poc/other/haproxy-status_4.yaml
 ./poc/other/haproxy-status_5.yaml
+./poc/other/haproxy.yaml
 ./poc/other/hara-0fe89884-b428-4caf-b67a-5aaa41fafa9d.yaml
 ./poc/other/hara-4f74991b-8b24-40c0-a550-0f7971e148fb.yaml
 ./poc/other/hara-56758c67-5df2-4e28-8095-a73151f9cb8c.yaml
@@ -685893,6 +685904,7 @@
 ./poc/other/novell-zenworks_1.yaml
 ./poc/other/novell-zenworks_2.yaml
 ./poc/other/novell-zenworks_3.yaml
+./poc/other/novi_survey.yaml
 ./poc/other/novnc-workflow.yaml
 ./poc/other/novnc-workflow_1.yaml
 ./poc/other/novnc-workflow_2.yaml
@@ -760703,6 +760715,7 @@
 ./poc/other/wava_payment-018fafb9-0e86-47b2-b747-04aab1c1d5e0.yaml
 ./poc/other/wava_payment-2771669b-ad17-4948-866d-0c3b63a6e545.yaml
 ./poc/other/wava_payment-ace265dd-0ef4-4fda-bc70-c74e10daae7c.yaml
+./poc/other/wavelog.yaml
 ./poc/other/waveplayer-60656eff-7851-4b6e-97f4-840c299b1e4e.yaml
 ./poc/other/waveride-8886e9f8-81d6-458a-b029-f62d4baaf189.yaml
 ./poc/other/wavetop-days.yaml
@@ -773964,6 +773977,7 @@
 ./poc/other/zita_site_library-6d9f5901-dc11-4877-b753-deb9c03f4a4e.yaml
 ./poc/other/zita_site_library-cc1c76ee-078d-4c9a-a4d3-063d9147d7e8.yaml
 ./poc/other/zitadel-panel.yaml
+./poc/other/zitadel.yaml
 ./poc/other/ziteboard-online-whiteboard-c16785a982491df1b520c7d29fd557a1.yaml
 ./poc/other/ziteboard-online-whiteboard-c16785a982491df1b520c7d29fd557a1_1.yaml
 ./poc/other/ziteboard-online-whiteboard-c16785a982491df1b520c7d29fd557a1_2.yaml
@@ -879976,6 +879990,7 @@
 ./poc/web/nginxwebui-runcmd-rce_1_1.yaml
 ./poc/web/nginxwebui-runcmd-rce_2.yaml
 ./poc/web/nginxwebui-runcmd-rce_3.yaml
+./poc/web/nginxwebui.yaml
 ./poc/web/ni-web-based-panel.yaml
 ./poc/web/ni-web-based-panel_1.yaml
 ./poc/web/ni-web-based-panel_2.yaml
