@@ -420726,6 +420726,7 @@
 ./poc/cve/CVE-2026-22683.yaml
 ./poc/cve/CVE-2026-2269-uncanny_automator-80848de3-a772-4078-aa04-29e1d6e3ff73.yaml
 ./poc/cve/CVE-2026-22739.yaml
+./poc/cve/CVE-2026-22765.yaml
 ./poc/cve/CVE-2026-2277-rexcrawler-2a17f466-bc4b-4668-8ff9-e8b316e3b5b7.yaml
 ./poc/cve/CVE-2026-22777.yaml
 ./poc/cve/CVE-2026-22778.yaml
@@ -770859,6 +770860,7 @@
 ./poc/other/wykop_1.yaml
 ./poc/other/wykop_2.yaml
 ./poc/other/wykop_3.yaml
+./poc/other/wyse_management_suite.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66_1.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66_2.yaml
