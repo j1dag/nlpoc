@@ -419068,6 +419068,7 @@
 ./poc/cve/CVE-2026-147720-error_log_viewer-678ee169-ee90-446e-af70-d210173e35b6.yaml
 ./poc/cve/CVE-2026-147721-woo_product_bundle-8619d270-d2ed-4c5d-95aa-b8d5490e18c7.yaml
 ./poc/cve/CVE-2026-147722-wpglobus-47505a4a-206a-48ac-b92e-f90487713e67.yaml
+./poc/cve/CVE-2026-147724-bricksforge-5bd39b84-0798-4b15-93fa-701bcaa99dac.yaml
 ./poc/cve/CVE-2026-147726-fusion_builder-5be00dfe-c7d4-4dfb-ad54-7076ba7914b5.yaml
 ./poc/cve/CVE-2026-147758-fakerpress-c3e507ac-1a84-4dc8-ad93-df201e10db36.yaml
 ./poc/cve/CVE-2026-147764-smart_slider_3-7313dbc0-19f2-42de-9dd8-82401a70f621.yaml
@@ -584215,6 +584216,7 @@
 ./poc/other/bricksforge-571faec1fdd767019d712c71c4190b53_1.yaml
 ./poc/other/bricksforge-571faec1fdd767019d712c71c4190b53_2.yaml
 ./poc/other/bricksforge-571faec1fdd767019d712c71c4190b53_3.yaml
+./poc/other/bricksforge-5bd39b84-0798-4b15-93fa-701bcaa99dac.yaml
 ./poc/other/bricksforge-701a037d-bbd5-436d-bfc8-394c9dcf6bab.yaml
 ./poc/other/bricksforge-73445d8f-1f9c-4ba7-9e3c-3e6221f3b23e.yaml
 ./poc/other/bricksforge-7ced687c-8595-4a56-b0dd-d8783b49fd1b.yaml
@@ -602260,6 +602262,7 @@
 ./poc/other/corsa_3.yaml
 ./poc/other/corsa_4.yaml
 ./poc/other/cortex-1a3056b4-06ab-430b-9c67-b915d6cbaf06.yaml
+./poc/other/corteza.yaml
 ./poc/other/coru-lfmember-02420b7fc7bd1f03dcdd2e55e29af502.yaml
 ./poc/other/coru-lfmember-02420b7fc7bd1f03dcdd2e55e29af502_1.yaml
 ./poc/other/coru-lfmember-02420b7fc7bd1f03dcdd2e55e29af502_2.yaml
@@ -688606,6 +688609,7 @@
 ./poc/other/onetrust-geolocation-csp-bypass_1.yaml
 ./poc/other/onetrust-geolocation-csp-bypass_2.yaml
 ./poc/other/onetrust-geolocation-csp-bypass_3.yaml
+./poc/other/oneview.yaml
 ./poc/other/ongkoskirim_id-d7f2b39f-d2e1-459d-b02d-6d064c471ed2.yaml
 ./poc/other/onimai-rat-c2.yaml
 ./poc/other/onimai-rat-c2_1.yaml
