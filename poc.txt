@@ -418651,6 +418651,7 @@
 ./poc/cve/CVE-2026-141108-compath_choir_rehearsal-bbbfcaf2-c861-4808-a79a-607093f0a660.yaml
 ./poc/cve/CVE-2026-141109-twincart_generic_file_feed-41629d18-4efd-423e-bfb9-d058a5d0719e.yaml
 ./poc/cve/CVE-2026-141270-serbian_transliteration-71512077-480d-41b1-9616-0800f80a31d8.yaml
+./poc/cve/CVE-2026-141275.yaml
 ./poc/cve/CVE-2026-141314-zephyr_project_manager-1ea89e31-2cc0-4801-bee6-8752dc4861fd.yaml
 ./poc/cve/CVE-2026-141366-dokan_lite-14c2d231-0c44-489c-9468-a98b197a95df.yaml
 ./poc/cve/CVE-2026-141368-advanced_product_fields_for_woocommerce-86c040cc-b5b5-486a-b99b-3d0723ed6e4e.yaml
