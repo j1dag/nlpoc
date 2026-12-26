@@ -5351,6 +5351,7 @@
 ./poc/api/cart_rest_api_for_woocommerce-720305e1-d5a6-4a61-aa5f-7118fef326b6.yaml
 ./poc/api/cart_rest_api_for_woocommerce-98e8e09c-f2fe-40ab-b1ce-62a1627b6b65.yaml
 ./poc/api/cart_rest_api_for_woocommerce-98e8e09c-f2fe-40ab-b1ce-62a1627b6b65_1.yaml
+./poc/api/catdv-server-info-api-exposed.yaml
 ./poc/api/cf7_to_zapier-caa5b9aa-e98c-48fc-9e63-0a1380465918.yaml
 ./poc/api/chartbeat-api-csp-bypass.yaml
 ./poc/api/chartbeat-api-csp-bypass_1.yaml
@@ -5863,6 +5864,7 @@
 ./poc/api/firebase-api-key.yaml
 ./poc/api/firebase-api-key_1.yaml
 ./poc/api/firebase-api-key_2.yaml
+./poc/api/firecrawl-api-exposed.yaml
 ./poc/api/flickr-api-csp-bypass.yaml
 ./poc/api/flickr-api-csp-bypass_1.yaml
 ./poc/api/flickr-api-csp-bypass_2.yaml
@@ -14424,6 +14426,7 @@
 ./poc/auth/casdoor-users-password_2_3.yaml
 ./poc/auth/casdoor-users-password_3.yaml
 ./poc/auth/casdoor-users-password_4.yaml
+./poc/auth/cassandra-unauthenticated-access.yaml
 ./poc/auth/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang-0726a99adb09c186380cdec5e29ed862.yaml
 ./poc/auth/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang-0726a99adb09c186380cdec5e29ed862_1.yaml
 ./poc/auth/casso-tu-dong-xac-nhan-thanh-toan-chuyen-khoan-ngan-hang-0726a99adb09c186380cdec5e29ed862_2.yaml
@@ -18308,6 +18311,7 @@
 ./poc/auth/exposed-keycloak-config_1.yaml
 ./poc/auth/exposed-keycloak-config_2.yaml
 ./poc/auth/exposed-keycloak-config_3.yaml
+./poc/auth/exposed-keystore-database.yaml
 ./poc/auth/exposed-vnc-no-auth.yaml
 ./poc/auth/exposed-vnc-no-auth_1.yaml
 ./poc/auth/exposed-vnc-no-auth_2.yaml
@@ -47667,6 +47671,7 @@
 ./poc/config/exposed-config-ini_1_1.yaml
 ./poc/config/exposed-config-ini_2.yaml
 ./poc/config/exposed-config-ini_3.yaml
+./poc/config/exposed-cursor-config.yaml
 ./poc/config/exposed-filezilla-config.yaml
 ./poc/config/exposed-git-config.yaml
 ./poc/config/exposed-git-config_1.yaml
@@ -467052,6 +467057,7 @@
 ./poc/exposed/casbin-get-users-account-password-disclosure.yaml
 ./poc/exposed/casbin-get-users-account-password-disclosure_1.yaml
 ./poc/exposed/casbin-get-users-account-password-disclosure_2.yaml
+./poc/exposed/catdv-server-info-api-exposed.yaml
 ./poc/exposed/caucho-resin-info-disclosure 1.yaml
 ./poc/exposed/caucho-resin-info-disclosure 2.yaml
 ./poc/exposed/caucho-resin-info-disclosure-1.yaml
@@ -467767,6 +467773,7 @@
 ./poc/exposed/exposed-content-providers.yaml
 ./poc/exposed/exposed-content-providers_2.yaml
 ./poc/exposed/exposed-content-providers_3.yaml
+./poc/exposed/exposed-cursor-config.yaml
 ./poc/exposed/exposed-darcs-7296.yaml
 ./poc/exposed/exposed-darcs-7296_1.yaml
 ./poc/exposed/exposed-darcs-7296_2.yaml
@@ -467945,6 +467952,7 @@
 ./poc/exposed/exposed-graphql_1.yaml
 ./poc/exposed/exposed-graphql_2.yaml
 ./poc/exposed/exposed-graphql_3.yaml
+./poc/exposed/exposed-har-file.yaml
 ./poc/exposed/exposed-hg-7311.yaml
 ./poc/exposed/exposed-hg-7311_1.yaml
 ./poc/exposed/exposed-hg-7312.yaml
@@ -468008,6 +468016,7 @@
 ./poc/exposed/exposed-keycloak-config_1.yaml
 ./poc/exposed/exposed-keycloak-config_2.yaml
 ./poc/exposed/exposed-keycloak-config_3.yaml
+./poc/exposed/exposed-keystore-database.yaml
 ./poc/exposed/exposed-kibana 1.yaml
 ./poc/exposed/exposed-kibana 2.yaml
 ./poc/exposed/exposed-kibana-1.yaml
@@ -468065,6 +468074,7 @@
 ./poc/exposed/exposed-mysql-initial_1.yaml
 ./poc/exposed/exposed-mysql-initial_1_1.yaml
 ./poc/exposed/exposed-mysql-initial_2.yaml
+./poc/exposed/exposed-nohup-log.yaml
 ./poc/exposed/exposed-nomad-7325.yaml
 ./poc/exposed/exposed-nomad-7325_1.yaml
 ./poc/exposed/exposed-nomad-7326.yaml
@@ -468283,6 +468293,7 @@
 ./poc/exposed/exposed-symfony-profiler.yaml
 ./poc/exposed/exposed-symfony-profiler_2.yaml
 ./poc/exposed/exposed-symfony-profiler_3.yaml
+./poc/exposed/exposed-tfplan-file.yaml
 ./poc/exposed/exposed-user-info-error-messages (2).yaml
 ./poc/exposed/exposed-user-info-error-messages.yaml
 ./poc/exposed/exposed-user-info-error-messages_2.yaml
@@ -468432,6 +468443,7 @@
 ./poc/exposed/firebase-messaging-sw-js-exposure_1.yaml
 ./poc/exposed/firebase-messaging-sw-js-exposure_2.yaml
 ./poc/exposed/firebase-messaging-sw-js-exposure_3.yaml
+./poc/exposed/firecrawl-api-exposed.yaml
 ./poc/exposed/flask-config-exposure.yaml
 ./poc/exposed/flask-debug-exposure.yaml
 ./poc/exposed/flink-exposure-7509.yaml
@@ -469433,6 +469445,7 @@
 ./poc/exposed/linux-bashrc-disclosure_1_1.yaml
 ./poc/exposed/linux-bashrc-disclosure_2.yaml
 ./poc/exposed/litellm-unauth-model-exposure.yaml
+./poc/exposed/llama-swap-ui-exposed.yaml
 ./poc/exposed/locust-exposure.yaml
 ./poc/exposed/locust-exposure_1.yaml
 ./poc/exposed/locust-exposure_1_1.yaml
@@ -469556,6 +469569,7 @@
 ./poc/exposed/maven-repo-exposure.yaml
 ./poc/exposed/maven-settings-xml-exposure.yaml
 ./poc/exposed/mcp-streamable-http-exposure.yaml
+./poc/exposed/mcpjungle-dashboard-exposed.yaml
 ./poc/exposed/memtracker-exposure.yaml
 ./poc/exposed/metabase-installer-exposure.yaml
 ./poc/exposed/mfp-unauth-exposure.yaml
@@ -471028,6 +471042,7 @@
 ./poc/exposed/webpack-sourcemap-disclosure_3.yaml
 ./poc/exposed/weglot-api-key-exposure.yaml
 ./poc/exposed/werkzeug-debug-console-exposed.yaml
+./poc/exposed/wetty-web-terminal-exposed.yaml
 ./poc/exposed/wget-hsts-list-exposure.yaml
 ./poc/exposed/wget-hsts-list-exposure_1.yaml
 ./poc/exposed/wget-hsts-list-exposure_1_1.yaml
@@ -677470,6 +677485,7 @@
 ./poc/other/missing-mfa_1.yaml
 ./poc/other/missing-mfa_2.yaml
 ./poc/other/missing-mfa_3.yaml
+./poc/other/missing-mta-sts-record.yaml
 ./poc/other/missing-or-weak-code-obfuscation.yaml
 ./poc/other/missing-or-weak-code-obfuscation_2.yaml
 ./poc/other/missing-or-weak-code-obfuscation_3.yaml
@@ -677481,6 +677497,7 @@
 ./poc/other/missing-sri_2_3.yaml
 ./poc/other/missing-sri_3.yaml
 ./poc/other/missing-sri_4.yaml
+./poc/other/missing-tls-rpt-record.yaml
 ./poc/other/missing-x-content-type-options.yaml
 ./poc/other/missing-x-content-type-options_1.yaml
 ./poc/other/missing-x-content-type-options_2.yaml
@@ -687397,6 +687414,7 @@
 ./poc/other/nugget-by-ingot_3.yaml
 ./poc/other/nugget-by-ingot_4.yaml
 ./poc/other/nugget_by_ingot-3fda31fa-efc9-44b9-99ba-9e3e23aa2ee0.yaml
+./poc/other/nukeviet.yaml
 ./poc/other/number-chat-ff9293ba28748efa2ab9a2fe77385468.yaml
 ./poc/other/number-chat-ff9293ba28748efa2ab9a2fe77385468_1.yaml
 ./poc/other/number-chat-ff9293ba28748efa2ab9a2fe77385468_2.yaml
@@ -719251,6 +719269,7 @@
 ./poc/other/scratch_1.yaml
 ./poc/other/scratch_2.yaml
 ./poc/other/scratch_3.yaml
+./poc/other/screenconnect-server-outdated.yaml
 ./poc/other/screenconnect.yaml
 ./poc/other/screenconnect_1.yaml
 ./poc/other/screenconnect_2.yaml
@@ -843935,6 +843954,7 @@
 ./poc/sql/exposed-adb_2_1.yaml
 ./poc/sql/exposed-adb_3.yaml
 ./poc/sql/exposed-adb_4.yaml
+./poc/sql/exposed-keystore-database.yaml
 ./poc/sql/exposed-mysql-initial-7321.yaml
 ./poc/sql/exposed-mysql-initial-7321_1.yaml
 ./poc/sql/exposed-mysql-initial-7322.yaml
@@ -885139,6 +885159,7 @@
 ./poc/web/webwinkelkeur_2.yaml
 ./poc/web/webwinkelkeur_3.yaml
 ./poc/web/webwinkelkeur_4.yaml
+./poc/web/wetty-web-terminal-exposed.yaml
 ./poc/web/whatweb.yaml
 ./poc/web/whatweb_1.yaml
 ./poc/web/whatweb_2.yaml
