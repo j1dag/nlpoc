@@ -414873,6 +414873,7 @@
 ./poc/cve/CVE-2026-110292-payplug-86fd7044-7ffb-41a8-bba4-f7dd01710689.yaml
 ./poc/cve/CVE-2026-1103-aiktp-84846d95-792d-4569-b0eb-876d82d0beee.yaml
 ./poc/cve/CVE-2026-110305-acf_extended-47eb0b74-66b0-4d7a-a57f-503de1b02abd.yaml
+./poc/cve/CVE-2026-110355.yaml
 ./poc/cve/CVE-2026-110360-ajax_search_lite-a9b6b136-50f3-4c82-8a6c-23277aef0b92.yaml
 ./poc/cve/CVE-2026-110361-infinite_uploads-859426fa-1c1a-4f82-a5a7-f94e11ee1d42.yaml
 ./poc/cve/CVE-2026-110362-planetstudio_payment_gateway-951570f4-9895-4b97-bf6f-4cfa722ba397.yaml
@@ -415853,6 +415854,7 @@
 ./poc/cve/CVE-2026-119152-latepoint-61d820ce-73e5-4db0-b3dd-b327edb0a5ad.yaml
 ./poc/cve/CVE-2026-119153-swift_performance_lite-06312a69-3781-4844-bfc1-4ed9f7c5ed87.yaml
 ./poc/cve/CVE-2026-119155-wpforo-3d6cc723-5c58-4c36-af29-da101174293c.yaml
+./poc/cve/CVE-2026-119155.yaml
 ./poc/cve/CVE-2026-119156-download_manager-1cfe8902-9ddf-4dac-80ca-17589b737cd5.yaml
 ./poc/cve/CVE-2026-119157-capability_manager_enhanced-68c1e42d-4b6d-481d-8b93-bbc07f3b8fa6.yaml
 ./poc/cve/CVE-2026-119158-pie_register-dd9a4fa5-17b0-41dc-94f9-b07ada23a6e1.yaml
@@ -416947,6 +416949,7 @@
 ./poc/cve/CVE-2026-127002-rsvp-e2321240-d1cd-45ec-8389-0a158b12bd59.yaml
 ./poc/cve/CVE-2026-127003-rsvp-d738de6a-a76a-4b66-a59f-223e6561b500.yaml
 ./poc/cve/CVE-2026-127006-cartasi_x_pay-f03caa58-cff8-44c5-8e0d-fc9f9d6fc84b.yaml
+./poc/cve/CVE-2026-127006.yaml
 ./poc/cve/CVE-2026-127007-cartasi_x_pay-4ca5ad0e-79ce-4acc-bd4c-45e591da5d3d.yaml
 ./poc/cve/CVE-2026-127011-foxtool-07a99e43-77a1-4d29-a768-24ad776a8922.yaml
 ./poc/cve/CVE-2026-127021-flamix_bitrix24_and_woo_products_sync-d8cab5d9-b59e-41cd-8d1f-75c2399b76c2.yaml
@@ -424811,6 +424814,7 @@
 ./poc/cve/CVE-2026-64638-wordpress-278da117-fe04-45d6-86d4-e71fe6536032.yaml
 ./poc/cve/CVE-2026-64638.yaml
 ./poc/cve/CVE-2026-64849.yaml
+./poc/cve/CVE-2026-64854.yaml
 ./poc/cve/CVE-2026-64858.yaml
 ./poc/cve/CVE-2026-6495-ajax_load_more-1baa699e-b071-490c-b932-2dea603165e1.yaml
 ./poc/cve/CVE-2026-6495.yaml
@@ -427366,6 +427370,7 @@
 ./poc/cve/CVE-2026-94573-repeater_for_elementor-ea28fc6c-50d6-406b-9205-3f1bec577644.yaml
 ./poc/cve/CVE-2026-94589-extensions_for_cf7-fa3193c4-dd3e-4d9e-be42-769c7358beae.yaml
 ./poc/cve/CVE-2026-94590-sell_downloads-8fdb3f8e-083a-4271-b490-465ded618bb5.yaml
+./poc/cve/CVE-2026-94599.yaml
 ./poc/cve/CVE-2026-94632-blockstrap_page_builder_blocks-44995410-b015-4732-a046-034c3dbdd221.yaml
 ./poc/cve/CVE-2026-94641-userswp-8044951e-be32-4cc8-ac3f-dde21ea932af.yaml
 ./poc/cve/CVE-2026-94661-jet_blog-1637e069-ab26-4d25-88b6-e8e66560fd49.yaml
@@ -427447,6 +427452,7 @@
 ./poc/cve/CVE-2026-95810-easy_form_builder-aaeef32a-0bef-4d25-84a2-b4f460096774.yaml
 ./poc/cve/CVE-2026-95816-smart_forms-ace194b6-c794-417c-9870-db8ebaa4cf7a.yaml
 ./poc/cve/CVE-2026-95817-dofollow_case_by_case-2e426151-a8cb-48b9-9fa4-170fc3371629.yaml
+./poc/cve/CVE-2026-95858.yaml
 ./poc/cve/CVE-2026-9586.yaml
 ./poc/cve/CVE-2026-95864-themify_builder-fc021ee6-694a-426b-b399-8dd015fd99d2.yaml
 ./poc/cve/CVE-2026-95865-beaver_builder_lite_version-1dfb9957-1326-474d-94bc-3472901c112b.yaml
