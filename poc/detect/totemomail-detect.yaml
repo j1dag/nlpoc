@@ -6,7 +6,7 @@ info:
   severity: info
   tags: totemomail,panel
 
-requests:
+http:
   - method: GET
     path:
       - "{{BaseURL}}/responsiveUI/webmail/folder.xhtml"
@@ -15,7 +15,7 @@ requests:
     matchers:
       - type: word
         words:
-          - "<title>WebMail login: totemomail® WebMail</title>"
+          - "<title>WebMail login: totemomailÂ® WebMail</title>"
         part: body
 
       - type: status

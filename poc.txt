@@ -228906,6 +228906,7 @@
 ./poc/cve/CVE-2023-25025-15a400d0600c577acb4c60d679a71b65_3.yaml
 ./poc/cve/CVE-2023-25025-wp_copyprotect-f6461a8f-297e-49ad-aa9b-9379f0984423.yaml
 ./poc/cve/CVE-2023-25025.yaml
+./poc/cve/CVE-2023-25025_1.yaml
 ./poc/cve/CVE-2023-25025_1_1.yaml
 ./poc/cve/CVE-2023-25025_2.yaml
 ./poc/cve/CVE-2023-25025_2_1.yaml
@@ -419114,6 +419115,7 @@
 ./poc/cve/CVE-2026-146741-redux_framework-14b94874-ccdc-43ef-af26-d59a0f5b8fe8.yaml
 ./poc/cve/CVE-2026-146759-stockpack-d7416405-f8a0-40c4-83ba-c2041886f377.yaml
 ./poc/cve/CVE-2026-1470.yaml
+./poc/cve/CVE-2026-147263-email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/cve/CVE-2026-147295-top_10-90a0daa1-276d-4308-ba2b-839ebfc1fe65.yaml
 ./poc/cve/CVE-2026-147296-spin_wheel-64513d86-b712-47cf-80b3-a2c570686b20.yaml
 ./poc/cve/CVE-2026-147297-zoloblocks-53ecf0f8-8ce5-4e56-a5a9-f7e39f7abc4f.yaml
@@ -419762,6 +419764,7 @@
 ./poc/cve/CVE-2026-15649-powerkit-f86c6ada-112b-4b1f-b1ac-7dd4920953c8.yaml
 ./poc/cve/CVE-2026-1565-wp_user_frontend-2c358cbe-7600-43a1-94a3-1530cdb5a9f3.yaml
 ./poc/cve/CVE-2026-15650-rt_mega_menu-024d5962-0e8f-43cb-90dc-c282a5e436f2.yaml
+./poc/cve/CVE-2026-156503-translatepress_multilingual-56fc4123-f880-4372-9fb9-ba00bb00084b.yaml
 ./poc/cve/CVE-2026-15651-wp_tripadvisor_review_slider-a0d38788-5f90-4ab1-8df1-1c67c1052e6d.yaml
 ./poc/cve/CVE-2026-15652-easy_accordion_free-eb0fb0a7-b9f7-42db-b826-fc09090bd817.yaml
 ./poc/cve/CVE-2026-15653-visualizer-914554fd-1525-4925-bce4-2df4a8df5dbf.yaml
@@ -496872,6 +496875,7 @@
 ./poc/microsoft/74cms-front-desk-getshell_2.yaml
 ./poc/microsoft/74cms-help-reflective-xss.yaml
 ./poc/microsoft/74cms-help-reflective-xss_1.yaml
+./poc/microsoft/74cms-help-reflective-xss_2.yaml
 ./poc/microsoft/74cms-local_file_include.yaml
 ./poc/microsoft/74cms-local_file_include_1.yaml
 ./poc/microsoft/74cms-local_file_include_1_1.yaml
@@ -496925,6 +496929,7 @@
 ./poc/microsoft/74cms-workflow_2.yaml
 ./poc/microsoft/74cms-xss.yaml
 ./poc/microsoft/74cms-xss_1.yaml
+./poc/microsoft/74cms-xss_1_1.yaml
 ./poc/microsoft/74cms-xss_2.yaml
 ./poc/microsoft/74cms.yaml
 ./poc/microsoft/74cms_1.yaml
@@ -516732,6 +516737,7 @@
 ./poc/other/001-prime-strategy-translate-accelerator-d41d8cd98f00b204e9800998ecf8427e_2.yaml
 ./poc/other/001-prime-strategy-translate-accelerator-d48103ed59fd647aae8b2238dfa99a5c.yaml
 ./poc/other/001-prime-strategy-translate-accelerator-d48103ed59fd647aae8b2238dfa99a5c_1.yaml
+./poc/other/001-prime-strategy-translate-accelerator-d48103ed59fd647aae8b2238dfa99a5c_2.yaml
 ./poc/other/001-prime-strategy-translate-accelerator-e6abe268634eb1f6d5b818f180e845c0.yaml
 ./poc/other/001-prime-strategy-translate-accelerator-e6abe268634eb1f6d5b818f180e845c0_1.yaml
 ./poc/other/001-prime-strategy-translate-accelerator-e6abe268634eb1f6d5b818f180e845c0_2.yaml
@@ -519504,6 +519510,7 @@
 ./poc/other/1228964945_2.yaml
 ./poc/other/1228974543.yaml
 ./poc/other/1228974543_1.yaml
+./poc/other/1228974543_2.yaml
 ./poc/other/1229104532.yaml
 ./poc/other/1229104532_1.yaml
 ./poc/other/1229104532_2.yaml
@@ -522685,6 +522692,7 @@
 ./poc/other/1546768992_1.yaml
 ./poc/other/1546768992_2.yaml
 ./poc/other/1548111019.yaml
+./poc/other/1548111019_1.yaml
 ./poc/other/1548111019_2.yaml
 ./poc/other/1548144737.yaml
 ./poc/other/1548144737_1.yaml
@@ -527102,6 +527110,7 @@
 ./poc/other/1caitong_2.yaml
 ./poc/other/1g-music-share-14143b0b009a969c29e3c96eace81c32.yaml
 ./poc/other/1g-music-share-14143b0b009a969c29e3c96eace81c32_1.yaml
+./poc/other/1g-music-share-14143b0b009a969c29e3c96eace81c32_2.yaml
 ./poc/other/1g-music-share-72ece997411467dae94698274ae434e2.yaml
 ./poc/other/1g-music-share-72ece997411467dae94698274ae434e2_1.yaml
 ./poc/other/1g-music-share-72ece997411467dae94698274ae434e2_2.yaml
@@ -538231,6 +538240,7 @@
 ./poc/other/3117293477_2.yaml
 ./poc/other/3117412474.yaml
 ./poc/other/3117412474_1.yaml
+./poc/other/3117412474_2.yaml
 ./poc/other/3117503048.yaml
 ./poc/other/3117503048_1.yaml
 ./poc/other/3117503048_2.yaml
@@ -546377,6 +546387,7 @@
 ./poc/other/3973665500_1.yaml
 ./poc/other/3973665500_2.yaml
 ./poc/other/397380701.yaml
+./poc/other/397380701_1.yaml
 ./poc/other/397380701_2.yaml
 ./poc/other/3974473806.yaml
 ./poc/other/3974473806_1.yaml
@@ -546760,6 +546771,7 @@
 ./poc/other/3dprint-lite-f94d4444c3631fd35d25ed35a445cc8b.yaml
 ./poc/other/3dprint-lite-f94d4444c3631fd35d25ed35a445cc8b_1.yaml
 ./poc/other/3dprint-lite-plugin-d41d8cd98f00b204e9800998ecf8427e.yaml
+./poc/other/3dprint-lite-plugin-d41d8cd98f00b204e9800998ecf8427e_1.yaml
 ./poc/other/3dprint-lite-plugin-d41d8cd98f00b204e9800998ecf8427e_2.yaml
 ./poc/other/3dprint-lite-plugin.yaml
 ./poc/other/3dprint-lite-plugin_1.yaml
@@ -546789,6 +546801,7 @@
 ./poc/other/3dtoday_2.yaml
 ./poc/other/3g-wireless-gateway-3.yaml
 ./poc/other/3g-wireless-gateway-3_1.yaml
+./poc/other/3g-wireless-gateway-3_2.yaml
 ./poc/other/3g-wireless-gateway-4.yaml
 ./poc/other/3g-wireless-gateway-4_1.yaml
 ./poc/other/3g-wireless-gateway-4_2.yaml
@@ -547254,6 +547267,7 @@
 ./poc/other/404-to-301-c16fa7037df71916ee44f9c83531e3be_2.yaml
 ./poc/other/404-to-301-d41d8cd98f00b204e9800998ecf8427e.yaml
 ./poc/other/404-to-301-d41d8cd98f00b204e9800998ecf8427e_1.yaml
+./poc/other/404-to-301-d41d8cd98f00b204e9800998ecf8427e_2.yaml
 ./poc/other/404-to-301-eeed05b3dfcc86f6e3424c8596a2156f.yaml
 ./poc/other/404-to-301-eeed05b3dfcc86f6e3424c8596a2156f_1.yaml
 ./poc/other/404-to-301-eeed05b3dfcc86f6e3424c8596a2156f_2.yaml
@@ -549546,6 +549560,7 @@
 ./poc/other/4267412560_1.yaml
 ./poc/other/4267412560_2.yaml
 ./poc/other/4268054439.yaml
+./poc/other/4268054439_1.yaml
 ./poc/other/4268054439_2.yaml
 ./poc/other/4268882690.yaml
 ./poc/other/4268882690_1.yaml
@@ -551169,6 +551184,7 @@
 ./poc/other/549095084_1.yaml
 ./poc/other/549095084_2.yaml
 ./poc/other/55 - T20.yml
+./poc/other/55 - T20_1.yml
 ./poc/other/55 - T20_2.yml
 ./poc/other/55.yaml
 ./poc/other/550008569.yaml
@@ -553741,6 +553757,7 @@
 ./poc/other/8-degree-notification-bar_1_1.yaml
 ./poc/other/8-degree-notification-bar_1_2.yaml
 ./poc/other/8-degree-notification-bar_2.yaml
+./poc/other/8-degree-notification-bar_3.yaml
 ./poc/other/8.2.1.yaml
 ./poc/other/8.2.1_1.yaml
 ./poc/other/8.2.1_2.yaml
@@ -748656,6 +748673,7 @@
 ./poc/other/translatepress_multilingual-2f751942-17be-48e5-9ec8-9204b784d45d.yaml
 ./poc/other/translatepress_multilingual-416e39c1-863a-42a1-8c6c-43ea87f29191.yaml
 ./poc/other/translatepress_multilingual-4f4ebf09-b089-4118-a0ee-399243253f9c.yaml
+./poc/other/translatepress_multilingual-56fc4123-f880-4372-9fb9-ba00bb00084b.yaml
 ./poc/other/translatepress_multilingual-571fd575-ff03-465f-9e3c-574e93586396.yaml
 ./poc/other/translatepress_multilingual-5aa613cb-a90b-4444-8066-5781cefda1be.yaml
 ./poc/other/translatepress_multilingual-5ca0e369-45a1-4601-bd9b-33a0bb5ca062.yaml
@@ -833423,6 +833441,7 @@
 ./poc/sql/CVE-2026-14602-remote_api-5f3d8928-1257-4e65-9fcf-24d303acdb9e.yaml
 ./poc/sql/CVE-2026-146615-marqueex-1d8c3bd3-9dbc-46b7-b0a4-8a230770bb52.yaml
 ./poc/sql/CVE-2026-146704-business_directory_plugin-40c348d1-00ae-4dba-ac98-66109bb20926.yaml
+./poc/sql/CVE-2026-147263-email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/sql/CVE-2026-147758-fakerpress-c3e507ac-1a84-4dc8-ad93-df201e10db36.yaml
 ./poc/sql/CVE-2026-147764-smart_slider_3-7313dbc0-19f2-42de-9dd8-82401a70f621.yaml
 ./poc/sql/CVE-2026-14782-ameliabooking-b3a58e68-d1f1-4d4f-ac64-bc6cb7dbdbfc.yaml
@@ -841222,6 +841241,7 @@
 ./poc/sql/database-error-6770_1_2.yaml
 ./poc/sql/database-error-6770_1_3.yaml
 ./poc/sql/database-error-6770_2.yaml
+./poc/sql/database-error-6770_3.yaml
 ./poc/sql/database-error-6771.yaml
 ./poc/sql/database-error-6771_1.yaml
 ./poc/sql/database-error-6771_1_1.yaml
@@ -843306,6 +843326,7 @@
 ./poc/sql/email_customizer_for_woocommerce_with_drag_drop_builder-e74e1a7c-4fe6-4041-8c4c-13389dacb9db.yaml
 ./poc/sql/email_encoder_bundle-f77fd946-b3fa-4f5d-87c5-bfdb1ef9cdd4.yaml
 ./poc/sql/email_header_footer-39fb0499-9ab4-4a2f-b0db-ece86bcf4d42.yaml
+./poc/sql/email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/sql/email_newsletter-74f8af2b-69fb-41db-b978-62709322aed3.yaml
 ./poc/sql/email_notification_on_login-4fb5bd77-2841-4d41-aaa7-387bdb1f50b1.yaml
 ./poc/sql/email_posts_to_subscribers-7730d670-d270-4755-bc9a-550498a28edb.yaml
@@ -879914,6 +879935,7 @@
 ./poc/web/dynamicweb-panel-7144_1_1.yaml
 ./poc/web/dynamicweb-panel-7144_1_2.yaml
 ./poc/web/dynamicweb-panel-7144_1_3.yaml
+./poc/web/dynamicweb-panel-7144_2.yaml
 ./poc/web/dynamicweb-panel.yaml
 ./poc/web/dynamicweb-panel_1.yaml
 ./poc/web/dynamicweb-panel_1_1.yaml
@@ -885562,6 +885584,7 @@
 ./poc/wordpress/123contactform-for-wordpress-0b1619884e220c574ca164cfe0032c46_2.yaml
 ./poc/wordpress/123contactform-for-wordpress-46d8ece8c33a034f0d831490b9e6e81a.yaml
 ./poc/wordpress/123contactform-for-wordpress-46d8ece8c33a034f0d831490b9e6e81a_1.yaml
+./poc/wordpress/123contactform-for-wordpress-46d8ece8c33a034f0d831490b9e6e81a_2.yaml
 ./poc/wordpress/123contactform-for-wordpress-544ee35ac173fdf0d1331a8e02b0fcd5.yaml
 ./poc/wordpress/123contactform-for-wordpress-544ee35ac173fdf0d1331a8e02b0fcd5_1.yaml
 ./poc/wordpress/123contactform-for-wordpress-544ee35ac173fdf0d1331a8e02b0fcd5_2.yaml
@@ -941602,8 +941625,10 @@
 ./poc/xss/404-to-301-xss_4.yaml
 ./poc/xss/74cms-help-reflective-xss.yaml
 ./poc/xss/74cms-help-reflective-xss_1.yaml
+./poc/xss/74cms-help-reflective-xss_2.yaml
 ./poc/xss/74cms-xss.yaml
 ./poc/xss/74cms-xss_1.yaml
+./poc/xss/74cms-xss_1_1.yaml
 ./poc/xss/74cms-xss_2.yaml
 ./poc/xss/BXSS.yaml
 ./poc/xss/BlueCMS_v1-guest-book-XSS.yaml
